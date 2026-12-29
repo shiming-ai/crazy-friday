@@ -1,0 +1,66 @@
+#market24 .studio32{position:relative;isolation:isolate;padding:24px;border-radius:18px;background:radial-gradient(ellipse at 93% 18%,#1c4133,transparent 52%),linear-gradient(140deg,#121715,#101613);border:1px solid #2a3931;margin:0 0 20px;overflow:hidden}
+.studio32 svg{position:absolute;right:4%;top:2px;z-index:-1;filter:drop-shadow(0 10px 10px #1a884727)}
+#market24 .studio32 small{font:12px monospace;color:#94e7bd}
+#market24 .studio32 h3{font-size:clamp(20px,2.2vw,28px);line-height:1.3;color:#f5faf7;letter-spacing:-.03em;margin:10px 0 24px}
+#proof24 .pick19{margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:#090e0c;padding:3px;border-radius:12px}
+#proof24 .pick19 button{display:block;min-width:0;margin:0;padding:0;line-height:40px;font-weight:500;font-size:14px;height:42px;border:none;color:#b9c9c1;background:transparent;border-radius:9px}
+#proof24 .pick19 button[aria-pressed=true]{background:#19362a;color:#9bf7c8;box-shadow:inset 0 0 0 1px #305642;font-weight:650}
+#proof24 #caption19{margin:16px 0 0;color:#b9c6bf;font-size:15px;line-height:1.6;max-width:36em}
+#caption19 b{display:block;color:#f4f8f6;margin-bottom:4px}
+#founder.wrap{display:grid;grid-template-columns:1fr 1.24fr;align-items:center;gap:5%;padding-block:clamp(40px,6vw,84px);scroll-margin-top:70px}
+#founder h2{font-size:clamp(30px,3.5vw,52px);letter-spacing:-.04em;margin:16px 0;line-height:1.15}
+#founder i{color:#86eeb5;font-style:normal}
+#founder .founderIntro{font-size:16px;color:#b9c5c0;line-height:1.75;margin:0 0 14px}
+#founder .work32{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}
+.work32 a{display:flex;flex-direction:column;justify-content:center;gap:6px;padding:18px;border-radius:15px;background:#111715;border:1px solid #223029;text-decoration:none;color:white}
+.work32 a:first-child{grid-column:1/-1;min-height:215px;background:linear-gradient(90deg,#060c09 0%,#050a08bf 36%,transparent 83%),url(007.webp) center 50%/cover}
+.work32 small{font:500 13px/1.5 Arial,sans-serif;color:#99eac0}
+.work32 span{font-size:14px;color:#e1e9e4}
+.work32 strong{font-size:16px;font-weight:600}
+.work32 a:first-child strong{font-size:32px;letter-spacing:-.04em}
+.work32 a:hover{border-color:#82e9b3}
+@media(max-width:800px){
+#founder.wrap{grid-template-columns:1fr;gap:24px}
+#founder h2{font-size:clamp(23px,6.6vw,34px)}
+#founder .founderIntro{font-size:15px}
+#market24 .studio32{padding:16px}
+.studio32 svg{right:0;top:0;width:30%;height:115px}
+.work32 a{padding:14px 12px}
+.work32 a:first-child{min-height:175px}
+.work32 strong,.work32 span{font-size:14px}
+#proof24 .pick19 button{font-size:13px}
+}
+#founder.wrap>div.work32:last-child{width:100%;max-width:none}#founder.wrap>div:first-child{width:100%}.work32 strong{white-space:nowrap}
+body>header{background:#080b0af7;color:#f5f9f6;border-bottom:1px solid #202a25}
+body>header .dark{background:#18221e;color:#c1fadd;box-shadow:inset 0 0 0 1px #2b4136}
+body>header .logo img{filter:brightness(1.35) saturate(.7)}
+body>header nav a:hover,body>header #quick30:hover{color:#82edb8}
+main #open{scroll-margin-top:70px;border-block:1px solid #212c26}
+#market24 .hero24{border:1px solid #264137;background:linear-gradient(115deg,#111815,#0d261d)}
+#market24 .art24{filter:saturate(.83);mask-image:linear-gradient(to right,transparent,#000 30%),linear-gradient(to bottom,transparent,#000 18%,#000 80%,transparent);mask-composite:intersect}
+#market24 .pitch24{background:none}
+#market24 .pitch24 h3{white-space:nowrap;text-wrap:nowrap}
+#market24 #see24,#market24 #trycheck{border-radius:11px;min-height:44px;display:inline-flex;align-items:center;gap:8px}
+#market24 #orbit button{box-shadow:inset 0 0 0 1px #202923}
+#market24 #orbit button[aria-pressed=true]{box-shadow:inset 0 0 0 1px #376249}
+#market24 .dev24>details>summary:after{font:21px monospace}
+#market24 .dev24>details>summary{min-height:50px}
+#market24 .act24{padding-bottom:12px}
+#market24 .studio32{box-shadow:inset 0 1px 0 #ffffff0d}
+#market24 .studio32 svg{filter:drop-shadow(0 8px 14px #020d08a1)}
+#market24 .studio32 #caption19{min-height:5em}
+#market24 #learn,#market24 .act24 a{display:inline-flex;align-items:center;min-height:44px}
+#market24 .read24{padding-bottom:16px}
+#market24 #orbit button,#proof24 .pick19 button{transition:color .16s,background-color .16s}
+@media(max-width:680px){
+#market24 .pitch24{background:linear-gradient(90deg,#101916 32%,transparent 90%);width:62%}
+#market24 .art24{width:64%;height:66%;right:-7%}
+#market24 #see24{padding:9px 13px}
+#market24 .act24{gap:14px;flex-wrap:wrap}
+#market24 .hero24{min-height:164px}
+}
+@media(max-width:680px){
+#market24 .hero24{width:100%;min-height:0;aspect-ratio:1.76}
+#market24 .pitch24{min-height:0}
+}
+main #open,main #proof24{scroll-margin-top:0}

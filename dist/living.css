@@ -1,0 +1,16 @@
+#studio26 #scout34{min-width:0;flex:1;justify-content:flex-end;position:relative;min-height:54px;padding:0;white-space:nowrap}
+#studio26 #scout34 svg{position:absolute;width:min(80px,calc(100% - 41px));height:auto;right:42px;overflow:visible;filter:drop-shadow(0 4px 4px #0007);animation:walk35 11s linear infinite}
+#scout34 .step35{transform-origin:center;animation:legs35 .52s ease-in-out alternate infinite}
+#scout34 .back35{animation-delay:-.52s}
+@keyframes legs35{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+@keyframes walk35{0%,100%{right:42px;transform:rotate(180deg)}40%,44%{right:calc(100% - min(80px,100% - 41px));transform:rotate(188deg)}50%{right:calc(100% - min(80px,100% - 41px));transform:rotate(360deg)}89%,94%{right:42px;transform:rotate(360deg)}}
+@media(max-width:420px){#studio26 .head28 b:before{display:none}#studio26 #fresh28{margin-left:2px;padding-inline:0}#studio26 #scout34 svg{animation-duration:7s;transform:rotate(-10deg)}}
+@media(max-width:360px){#scout34 span{display:none}#studio26 #scout34 svg{width:76px;right:5px}}
+@media(prefers-reduced-motion:reduce){#studio26 #scout34 svg,#scout34 .step35{animation:none}}
+body .sample35:not([hidden]){display:block;text-align:left;background:linear-gradient(115deg,#14251f,#0b1311);border:1px solid #263e35;border-radius:16px;padding:16px 18px;margin:18px 0;color:white;min-width:0}
+.sample35>div{display:flex;align-items:center;justify-content:space-between;color:#9eebc7;font:12px/1.6 system-ui}
+.sample35 button{font-size:13px;padding:5px 0;background:none;color:#a4dfc4;white-space:nowrap;border:none}
+.sample35 strong{display:block;font:600 17px/1.55 system-ui;margin:10px 0}
+body .sample35 details{border:0;padding:0;margin:0;color:#c5d4cf;font:14px/1.7 system-ui}
+body .sample35 summary{display:list-item;padding:6px 0;font:14px/1.6 system-ui;color:#94eac0;cursor:pointer;border:0}
+body .sample35 summary:after{display:none}

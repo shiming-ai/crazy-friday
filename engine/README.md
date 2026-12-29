@@ -1,0 +1,94 @@
+# AI营 · 商业情报引擎（V51）
+
+Crazy Friday 首页「AI 营 · 每日商业情报」的数据与自动化底座。每天北京时间 **08:00 / 12:30 / 19:30** 各发布 10 条，每天 30 条；全流程无人值守。
+
+## 1. 每天自动做什么
+
+```
+每班次 pipeline.py（单批）：
+  1) collect   全球信息源并发抓取（20 个源，见 radar.py RSS_SOURCES）
+  2) verify    对候选 URL 做真实 HTTP 访问（状态码 / 最终地址 / 页标题匹配），不过核验不进池
+  3) compose   模型成稿：按 9 项商业拆解写 10 条（每 4 条一组请求，不足 10 自动补稿，最少 6 条）
+  4) validate  字段完整性 + 最小信息量 + 唯一链接 + 来源核验 + 跨日去重（重复推荐=0）
+  5) store     写 data/archive/YYYY-MM-DD.json（只追加不覆盖）、data/db/opportunities.jsonl、used_urls.json
+  6) build     校验全部归档 → ../dist/editions.json、archive/*.json、archive/index.json、search.json
+  7) proposals 当日三批齐全后，取评分最高 3 条生成产品创意草案（data/db/proposals/，仅本地草稿，需创始人授权）
+  8) publish   调平台 publish.js 发布静态站
+  9) accept    本地一致性 + 线上 editions.json 回读校验，写 data/runs/*.json
+```
+
+失败处理：任一步失败 → 不写归档、不覆盖上一版前端数据，退出码非 0；调度器按下班退避重试（90s → 10min → 30min，最多 3 次）。旧批次永不删除。
+
+## 2. 每条情报的字段（9 项商业拆解）
+
+| 字段 | 含义 |
+| --- | --- |
+| `event` | 具体事件（谁、何时、做了什么） |
+| `source{name,url,published}` | 原始来源与链接（必须是线索池原始 URL，且已通过 HTTP 核验） |
+| `insight` | 信息差与商业价值 |
+| `customer` | 目标客户与真实需求 |
+| `tools[{name,entry,use}]` | 具体工具与入口 |
+| `cost` / `time` / `level` | 启动成本、上手时间、门槛 |
+| `pricing` | 可测试的收费方式（具体报价与交付物） |
+| `channels[]` | 获客渠道 |
+| `steps[]` | 今天就能做的 3-5 步 |
+| `risk` | 风险与最小验证方法 |
+| `metric` / `why` / `score` / `cat` | 关键数据 / 一句话价值 / 编辑评分 / 赛道 |
+
+校验（`radar.validate`）会拦下：字段缺失、文本过短、步骤<3、工具为空、链接重复/非 http、未通过核验、评分越界、赛道非法、未来批次混入。
+
+## 3. 常驻调度器
+
+```bash
+cd /workspace/projects/09-crazy-friday-v51/engine
+python3 scripts/scheduler.py --daemon            # 常驻：每 10 秒检查班次
+python3 scripts/scheduler.py --once              # 只跑一轮（补跑/测试）
+python3 scripts/scheduler.py --selftest --at "2026-12-29T08:00:05+08:00"
+```
+
+- 时区固定 `Asia/Shanghai`；班次 `08:00 am / 12:30 noon / 19:30 pm`（`radar.slot_dt`）。
+- 幂等：当天该批次已归档 → 跳过；`RADAR_BOOTSTRAP="2026-12-29:am"` 可让缺失的当日批次立即补跑一次。
+- 补跑窗口：到点后 8 小时内缺失自动补发；**不会提前发布未来批次**。
+- 心跳：`data/health.json`（pid、下一班时间、今日已发/待发、最近一次运行）。
+- 状态：`data/scheduler_state.json`（各批次尝试次数/结果）；日志：`data/logs/scheduler.log`。
+- 执行记录：`data/runs/<UTC时间>-<日期>-<批次>.json` + `data/runs/history.jsonl`。
+
+## 4. 备用云端方案（GitHub Actions）
+
+`.github/workflows/radar.yml` 与调度器共用同一套 `pipeline.py`，cron 为 UTC `00:00 / 04:30 / 11:30`。把仓库推到 GitHub 并配置 `MODELADD_API_KEY` secret 即可启用；与服务器调度器二选一即可（同时开启时依靠幂等与归档跳过，不会重复发布）。
+
+## 5. 情报推送（每批 Top3）
+
+每批发布并通过线上验收后，`pipeline.py` 自动调用 `notify.py`：把该批 Top3（按评分）推到已配置的通道，同时把摘要写入 `data/db/digest/YYYY-MM-DD-<slot>.md`（当天汇总 `YYYY-MM-DD.md`）。推送失败不影响发布结果，记录在 `data/runs/<run>.json` 的 `notify` 字段。
+
+| 通道 | 配置项（`config/push.json`） | 环境变量 |
+|---|---|---|
+| 企业微信机器人 | `wecom.webhook` | `WECOM_WEBHOOK` |
+| 飞书机器人 | `feishu.webhook` | `FEISHU_WEBHOOK` |
+| 钉钉机器人 | `dingtalk.webhook` + `secret`（可选加签） | `DINGTALK_WEBHOOK` / `DINGTALK_SECRET` |
+| Server酱（微信） | `serverchan.sendkey` | `SERVERCHAN_KEY` |
+| PushPlus（微信） | `pushplus.token` | `PUSHPLUS_TOKEN` |
+| 邮件 SMTP | `email.host/port/user/password/to` | `SMTP_HOST` `SMTP_PORT` `SMTP_USER` `SMTP_PASS` `SMTP_TO` `SMTP_SSL` |
+
+- 配置模板：`config/push.example.json`，复制为 `config/push.json`（`chmod 600`），**不要提交到仓库**；环境变量优先于文件。
+- 未配置任何通道时只落盘摘要，不报错。
+- 测试：`python3 scripts/notify.py --test`；只预览不发送：`python3 scripts/notify.py --date 2026-12-29 --slot am --dry-run`；重发：加 `--force`。
+- 去重：已发送记录在 `data/db/digest/.sent.json`，同批重复调用自动跳过。
+- 推送链接：`read.html?date=&id=&sharecode=`（独立阅读）与首页 `?date=&slot=&sharecode=`（直达对应批次）。
+
+## 6. 凭证与安全
+
+- 模型密钥只从环境变量 `MODELADD_API_KEY` 或本机 `~/.workbuddy/models.json` 读取；**不写入仓库、归档、前端或执行记录**。
+- 情报只收录公开来源，不抓取付费会员内容、不绕过登录与付费墙。
+- 产品创意草案只写本地 `data/db/proposals/`，状态固定为 `draft-pending-approval`，不自动发布、不产生费用。
+
+## 7. 验收与回滚
+
+```bash
+python3 scripts/radar.py --build            # 校验并重建前端数据
+cat data/health.json                        # 调度器心跳
+tail -n 20 data/logs/scheduler.log          # 调度日志
+ls data/runs | tail                         # 最近执行记录
+```
+
+回滚：升级前完整备份在 `/workspace/backups/20261229-0340-pre-v51-baseline.tar.gz`（V50+3D+播报 / 合作空间 V50 / 04 雷达 v0.3）；历史每日归档各自独立文件，可直接回退 `dist/editions.json` 到任意一天。

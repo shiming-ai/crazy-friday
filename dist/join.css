@@ -1,0 +1,57 @@
+#join{background:#070b0a;color:#f8fcf9;scroll-margin-top:68px;border-block:1px solid #1e2824}
+#join .wrap{padding-block:clamp(38px,5vw,72px)}
+#join .title29,.menu29,#join summary,.links29{display:flex;align-items:center;gap:14px}
+#join .tag29{font:600 12px monospace;letter-spacing:.16em;color:#92eabc}
+#join .title29{justify-content:space-between;align-items:flex-end;margin-bottom:24px}
+#join h2{font-size:clamp(27px,3vw,40px);letter-spacing:-.035em;margin:7px 0 0;line-height:1.15}
+#join a,#join button{color:#a6f5cb;text-decoration:none;font-family:inherit;cursor:pointer}
+#join a{font-size:14px;padding:10px 0}
+#projects29{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+#projects29 button{--x:0%;border:1px solid #2b3531;text-align:left;position:relative;isolation:isolate;overflow:hidden;background:#0c1110;aspect-ratio:1.5;border-radius:15px;padding:clamp(12px,1.3vw,20px);display:flex;flex-direction:column;justify-content:flex-end;align-items:start}
+#projects29 button span{position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#040807 1%,#040807c4 22%,transparent 73%),url(partners.webp) var(--x) 34%/300% auto no-repeat;transition:transform .32s}
+#projects29 .beetle{--x:50%}#projects29 .desk{--x:100%}
+#projects29 .news span{background:linear-gradient(0deg,#040807,#040807b5 24%,transparent 76%),url(daily.webp) 50% 41%/300% auto no-repeat}
+#projects29 button b{font:650 clamp(17px,1.6vw,22px)/1.2 Arial,sans-serif;letter-spacing:-.03em;color:#fff}
+#projects29 button small{display:block;font:400 13px/1.4 sans-serif;color:#c1cec8;letter-spacing:0;margin:5px 0 0}
+#projects29 button[aria-pressed=true]{border-color:#98f9c3;box-shadow:inset 0 0 0 1px #98f9c3}
+#projects29 button[aria-pressed=true] b{color:#98f9c3}
+@media(hover:hover){#projects29 button:hover span{transform:scale(1.05)}#join summary:hover b{color:#98f9c3}}
+#join .menu29{margin:20px 0 6px;min-height:46px;gap:12px}
+#join .menu29 strong{font-size:16px}
+#join .menu29 a{margin-left:auto}
+#join #all29{border:0;background:none;font-size:14px;padding:10px 0}
+#join details{padding:0;margin:0;border:0;border-top:1px solid #28312d;border-radius:0;background:none}
+#join summary{padding:18px 4px;cursor:pointer;list-style:none}
+#join summary::-webkit-details-marker,#join summary:after{display:none}
+#join summary em{color:#80ddb0;font:13px monospace}
+#join summary span{display:grid;grid-template-columns:clamp(144px,18vw,230px) auto;align-items:center;gap:5px}
+#join summary b{font-size:18px;font-weight:600;color:#f7fbfa}
+#join summary small{color:#abbab4;display:block;margin:0;letter-spacing:0;font:400 15px/1.45 sans-serif}
+#join summary i{width:14px;height:14px;margin-left:auto;flex:none;background:linear-gradient(#adeecb,#adeecb) center/100% 1.5px no-repeat,linear-gradient(#adeecb,#adeecb) center/1.5px 100% no-repeat}
+#join details[open] i{background-size:100% 1.5px,0 0}
+#join details[open] b{color:#99f2bf}
+#join .body29{margin:0 0 20px 34px;max-width:940px}
+#join dl{display:grid;grid-template-columns:86px auto;gap:10px 14px;margin:0;padding:0;font-size:15px;line-height:1.65}
+#join dt{color:#99b1a5}#join dd{color:#dae4de;margin:0}
+#join .links29{margin-top:18px;gap:8px;flex-wrap:wrap}
+#join .links29 strong{font-size:13px;color:#a9b8b1;margin-right:8px;font-weight:500}
+#join .links29 a{font-size:14px;padding:11px 14px;background:#a2f4c7;color:#071c13;border-radius:9px;font-weight:600}
+#join .links29 .minor29{background:none;color:#98eabb}
+.foot29{border-top:1px solid #28312d;color:#9aaca2;line-height:1.65;padding-top:18px;font-size:13px}
+@media(max-width:760px){
+#projects29{grid-template-columns:repeat(2,1fr);gap:9px}
+#projects29 button{aspect-ratio:1.26;border-radius:12px}
+#join summary{gap:12px;padding:14px 0}
+#join summary span{grid-template-columns:auto;gap:4px}
+#join summary b{font-size:16px}
+#join summary small{font-size:13px}
+#join .body29{margin-left:0}
+#join .links29 strong{width:100%;margin-bottom:4px}
+#join dl{grid-template-columns:69px 1fr;gap:10px;font-size:14px}
+#join .menu29{flex-wrap:wrap;gap:6px 12px;margin-top:14px}
+#join .menu29 strong{font-size:14px}
+#join .menu29 a,#join #all29{font-size:13px}
+#projects29 button small{font-size:12px}
+#join .menu29:has(button:not([hidden])) a{display:none}
+}
+@media(max-width:360px){#projects29 button b{font-size:15px}#projects29 button{padding:9px;aspect-ratio:1.13}}

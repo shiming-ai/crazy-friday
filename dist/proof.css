@@ -1,0 +1,66 @@
+#products #camp{grid-template-columns:34% 60%;align-items:center}
+#desk19{min-width:0;color:#10201d;background:#f1f6f3;border-radius:19px;overflow:hidden;padding:0 clamp(16px,2vw,30px) 19px;--edge:clamp(-30px,-2vw,-16px)}
+.mast19{display:flex;justify-content:space-between;align-items:center;gap:6px}
+.mast19 strong{font:700 26px/1.25 Arial,sans-serif;letter-spacing:-.04em}
+.mast19 span,.note19{font-size:13px}
+#desk19 .mast19{background:#94ffcc;padding:18px clamp(16px,2vw,30px);margin:0 var(--edge);color:#072f20}
+#desk19 i{font-size:16px;font-style:normal}
+.types19{display:grid;grid-template-columns:repeat(3,1fr);margin:17px 0 14px;gap:9px}
+.types19 button{text-align:left;padding:0 0 8px;border-bottom:3px solid #d4dfdb;font-size:14px;color:#49615a}
+.types19 b{display:block;font:600 clamp(25px,3vw,36px)/1.15 Arial;letter-spacing:-.05em;margin-top:4px;color:#223832;font-variant-numeric:tabular-nums}
+.types19 [aria-pressed=true]{border-color:#00834d;color:#00623c;font-weight:bold}
+.types19 [aria-pressed=true] b{color:#00653f}
+.find19{display:flex;align-items:center;gap:8px}
+#desk19 .find19 input{width:100%;min-width:0;border-radius:9px;border:1px solid #bbcfc6;background:white;font-size:16px;color:#142b22;padding:10px}
+.find19 button{flex-shrink:0;color:#145c43;padding:8px 0;font-size:14px}
+.nav19,.nav19>div,#rows19 li{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.nav19{font-size:14px;color:#456259;margin-top:8px}
+.nav19 button{font:24px Arial;color:#132f27;padding:0;width:34px;height:36px}
+.nav19 button:disabled{opacity:.28;cursor:default}
+#rows19{margin:0;padding:0;list-style:none;min-height:11em;font-size:16px}
+#rows19 li{border-top:1px solid #d4e0d9;min-height:2.75em;line-height:1.35;padding:9px 0;overflow-wrap:anywhere}
+#rows19 li span:last-child{color:#476559;font-size:13px;text-align:right;max-width:38%;flex-shrink:0}
+#desk19 .note19{color:#526960;margin-top:10px}
+.story19 details{margin-top:20px;font-size:16px;color:#b6c9bf;line-height:1.75}
+.story19 summary,.deploy19 summary{cursor:pointer;color:white;padding:8px 0}
+.proof19{padding:5%}
+.proof19 .mast19{color:#bdffdf}
+.proof19 .mast19 strong{font-size:22px}
+.proof19 figure{margin:0}
+#shot19{display:block;width:100%;cursor:zoom-in;aspect-ratio:1.6;object-fit:contain;border-radius:8px;background:white}
+#open .proof19 figcaption{font-size:16px;line-height:1.6;color:#e8f1ef;margin:12px 0 5px}
+.proof19 .note19{color:#9eb6ad}
+#open .deploy19{margin:0 5%;padding:12px 0}
+#open .deploy19>.panel{padding:0}
+#open .lite19{font-size:14px;margin:0;color:#bac7c2}
+.pick19,.caseTabs{display:flex;gap:clamp(9px,2vw,24px);margin:10px 0 15px}
+.pick19 button,.caseTabs button{color:#b4c4bd;padding:9px 0;border-bottom:2px solid transparent;font-size:15px}
+.pick19 [aria-pressed=true],.caseTabs [aria-pressed=true]{color:#88ffcd;border-color:currentColor}
+#case19{margin:36px 0 20px;border-top:1px solid #374941}
+#case19 h3{font-size:clamp(21px,2.1vw,30px);margin:0 0 18px}
+#case19 dl{display:grid;grid-template-columns:5em 1fr;gap:14px;font-size:16px;max-width:790px}
+#case19 dt{color:#8cdeb9}
+#case19 dd{margin:0;color:#d7e1dc}
+@media(max-width:850px){
+#products #camp{display:flex;flex-direction:column;align-items:stretch;gap:0}
+#desk19{order:-1}
+#products #camp .story19{padding-top:20px}
+#products #camp small,#products #camp h3{display:none}
+#products #camp .story19 p{margin-top:0}
+#products .story19 details{margin-top:10px}
+#desk19 .mast19{padding-block:13px}
+#desk19 .mast19 strong{font-size:22px}
+#case19 dl{grid-template-columns:4em 1fr}
+}
+@media(max-width:375px){.pick19 button{font-size:14px}.proof19 .mast19 strong{font-size:18px}}
+#open #trycheck{margin-top:18px}
+#rows19 button{display:flex;justify-content:space-between;gap:6px;width:100%;align-items:center;color:#132d23;padding:0;font:inherit;text-align:left}
+#rows19 button:hover,#rows19 button span:last-child{color:#00643d}
+#spec19{width:min(92vw,510px);margin:auto;padding:clamp(18px,4vw,30px)}
+#spec19 form{float:right}
+#spec19 button{font-size:16px;color:#d2f8e8;margin:0;padding:0 0 10px 8px}
+#spec19 small{color:#78ebbf;font-size:14px}
+#spec19 h3{margin:20px 0;font-size:23px}
+#spec19 dl{display:grid;grid-template-columns:2.4em 1fr;gap:16px 10px;font-size:16px}
+#spec19 dt{color:#91eac0}
+#spec19 dd{margin:0;color:#dce9e3}

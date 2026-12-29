@@ -1,0 +1,166 @@
+{
+ "runId": "20261228T201135Z-2026-12-29-am",
+ "date": "2026-12-29",
+ "slot": "am",
+ "trigger": "scheduler:bootstrap",
+ "startedAt": "2026-12-28T20:11:35+00:00",
+ "model": "gpt-6.3-astra",
+ "steps": [
+  {
+   "step": "collect",
+   "ok": true,
+   "seconds": 3.0,
+   "pool": 136,
+   "failedSources": 0
+  },
+  {
+   "step": "verify",
+   "ok": true,
+   "seconds": 8.2,
+   "reachable": 127
+  },
+  {
+   "step": "compose",
+   "ok": true,
+   "seconds": 301.4,
+   "items": 10,
+   "target": 10,
+   "shortfall": 0
+  },
+  {
+   "step": "build",
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "step": "publish",
+   "ok": true,
+   "seconds": 1.9
+  },
+  {
+   "step": "acceptance",
+   "ok": true,
+   "seconds": 0.6
+  }
+ ],
+ "status": "ok",
+ "clues": 118,
+ "items": [
+  {
+   "id": "am-01",
+   "title": "海外求职者用智能体提前找岗位，个人可做职位订阅服务",
+   "score": 9.2,
+   "cat": "工具新品",
+   "source": "Hacker News · Claude",
+   "url": "https://github.com/elearningplugins/briansjobsearch-mcp"
+  },
+  {
+   "id": "am-02",
+   "title": "物理智能企业备战海外消费电子展，小团队可接英文销售资料订单",
+   "score": 9.0,
+   "cat": "需求信号",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/048/808.htm"
+  },
+  {
+   "id": "am-03",
+   "title": "海外智能体团队出现任务跑偏隐患，开发者可卖运行验收服务",
+   "score": 8.7,
+   "cat": "风险提示",
+   "source": "OSCHINA",
+   "url": "https://www.oschina.net/news/504591/surprising-agent-behavior-in-eim1"
+  },
+  {
+   "id": "am-04",
+   "title": "红杉押注世界模型创业公司，技术顾问可卖融资路线研究简报",
+   "score": 8.3,
+   "cat": "产业观察",
+   "source": "36氪",
+   "url": "https://36kr.com/p/4131289995912713?f=rss"
+  },
+  {
+   "id": "am-05",
+   "title": "独立开发者可用低价推理模型接海外电商客服自动化订单",
+   "score": 9.3,
+   "cat": "工具新品",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/048/778.htm"
+  },
+  {
+   "id": "am-06",
+   "title": "海外约会应用克制使用人工智能小团队可接用户体验改造单",
+   "score": 8.7,
+   "cat": "需求信号",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/"
+  },
+  {
+   "id": "am-07",
+   "title": "海外人工智能工作室可做账号采购审查与正版迁移服务",
+   "score": 8.5,
+   "cat": "平台规则",
+   "source": "Techmeme",
+   "url": "https://www.techmeme.com/261228/p6#a261228p6"
+  },
+  {
+   "id": "am-08",
+   "title": "海外人工智能创业团队可用成本收入模型改造融资材料",
+   "score": 8.2,
+   "cat": "产业观察",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/048/782.htm"
+  },
+  {
+   "id": "am-09",
+   "title": "字节整合海外短剧业务，小团队可用人工智能接多语种本地化订单",
+   "score": 8.8,
+   "cat": "需求信号",
+   "source": "36氪",
+   "url": "https://36kr.com/p/4131651264226823?f=rss"
+  },
+  {
+   "id": "am-10",
+   "title": "投资人关注人工智能巨头收入，小团队可卖海外融资研究简报",
+   "score": 8.2,
+   "cat": "产业观察",
+   "source": "Techmeme",
+   "url": "https://www.techmeme.com/261228/p14#a261228p14"
+  }
+ ],
+ "publish": {
+  "ok": true,
+  "seconds": 1.9,
+  "tail": "{\"shareLink\":\"https://aec1c733f27788ffe.app.workbuddy.host/?sharecode=NTZJL7MCZ3\",\"verified\":true}"
+ },
+ "acceptance": {
+  "local": [
+   {
+    "check": "archive_batch",
+    "ok": true,
+    "items": 10
+   },
+   {
+    "check": "archive_index",
+    "ok": true,
+    "count": 10
+   },
+   {
+    "check": "search_index",
+    "ok": true,
+    "indexed": 10
+   },
+   {
+    "check": "no_future_batch",
+    "ok": true,
+    "future": []
+   }
+  ],
+  "live": {
+   "ok": true,
+   "detail": "live date=2026-12-29 batches=['am']"
+  },
+  "ok": true
+ },
+ "finishedAt": "2026-12-28T20:16:50+00:00",
+ "seconds": 315.1
+}

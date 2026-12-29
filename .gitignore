@@ -1,0 +1,10 @@
+engine/data/logs/
+engine/data/scheduler.lock
+engine/data/health.json
+engine/data/scheduler_state.json
+engine/config/push.json
+engine/scripts/__pycache__/
+__pycache__/
+*.pyc
+shots/
+.DS_Store

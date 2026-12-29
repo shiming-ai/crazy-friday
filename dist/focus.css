@@ -1,0 +1,72 @@
+#partner.wrap,#invest{scroll-margin-top:72px}
+#partner.wrap{gap:6%;align-items:start}
+#partner .lead25{background:#0e1613;border-radius:16px 16px 0 0;padding:30px 22px;--pos:100%}
+#partner .lead25:before{content:"";position:absolute;inset:0 0 0 32%;background:url(partners.webp) var(--pos) 51%/300% auto no-repeat;mask-image:linear-gradient(90deg,transparent,#000 57%);z-index:-1}
+#partner .lead25[data-art="4"]{--pos:50%}
+#partner .lead25[data-art="5"]{--pos:0%}
+#partner .lead25[data-art="3"]:before{background-image:url(daily.webp);background-position:50% 45%}
+#partner .lead25[data-art="2"]:before{background-image:url(friday-x.webp);background-size:cover;background-position:center}
+#partner #wave25{display:none}
+#partner #fit,#partner #project25{text-shadow:0 1px 8px #000}
+#partner .result15{background:#0e1412;border:1px solid #26312b;border-radius:18px;overflow:hidden}
+#partner .result15>div:first-child{background:none}
+#partner #pilot{margin:18px 20px;grid-template-columns:3.4em 1fr;font-size:15px;gap:9px;line-height:1.55}
+#partner #whatif,#partner .actions{margin:0 20px}
+#partner .actions{margin-block:16px 20px}
+#partner #copy15{min-width:0;background:#1c2723}
+#partner #whatif summary{font-size:14px;padding:13px 0}
+#partner .pick15 button{border:1px solid #212b26;background:transparent}
+#partner .pick15 button[aria-pressed=true]{background:#b0f9d4;color:#072f1f;border-color:transparent}
+#partner #brief15{width:90%;margin:0 5% 16px}
+#invest{background:#0b100e}
+#invest .sheet31{display:grid;grid-template-columns:39% 1fr;gap:6%;align-items:center}
+#invest .dial31 h2{font-size:clamp(25px,3vw,38px);margin:10px 0 0;line-height:1.2}
+#invest .read31{display:flex;align-items:center;justify-content:space-between;margin-top:24px}
+#invest #value31{color:#a1f8ca;font:600 clamp(52px,6vw,78px)/1 Arial;letter-spacing:-.055em;font-variant-numeric:tabular-nums}
+.read31 span{font-size:13px;color:#acbbb4;text-align:right;line-height:1.65}
+#part31{width:100%;height:44px;appearance:none;border:0;padding:0;cursor:pointer;margin:0;display:block;background:linear-gradient(90deg,#8bebb9 var(--pct),#32423a var(--pct)) center/100% 3px no-repeat;accent-color:#9bf8c8}
+#part31::-webkit-slider-thumb{appearance:none;width:22px;height:22px;background:#d7ffea;border:4px solid #55cf91;border-radius:50%;box-shadow:0 0 0 5px #6befae13}
+#invest #ratios{display:flex;justify-content:space-between;margin:0;padding:0;width:100%;background:none}
+#invest #ratios button{background:none;color:#a8b7af;padding:0;min-width:48px;flex:none;font-size:14px;height:40px;min-height:40px}
+#invest #ratios button[aria-pressed=true]{background:#19372a;color:#affad4}
+#invest .quotes{margin:0}
+#invest .quotes>div:first-child{display:flex;justify-content:space-between;padding:10px 0;font-size:13px}
+#invest .quotes>div:first-child span:nth-child(2){display:none}
+#invest .quotes .deal18{display:grid;grid-template-columns:1fr auto;gap:0 5px;align-items:center;padding:14px 0;position:relative;border-color:#2a352f}
+#invest .deal18>a:first-child,#invest .deal18>span{grid-column:1;text-align:left;padding:0 0 0 59px;line-height:1.5}
+#invest .deal18>a:first-child{font-size:17px}
+#invest .deal18>span{font-size:13px;color:#aab9b2}
+#invest .deal18>span:before{content:"拟议估值 "}
+#invest .deal18>a:first-child:before{content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);width:46px;height:46px;background:url(partners.webp) 0 center/300% auto no-repeat;border-radius:12px;box-shadow:inset 0 0 0 1px #ffffff25}
+#invest .deal18:nth-child(3)>a:first-child:before{background-position:50% center}
+#invest .deal18:nth-child(4)>a:first-child:before{background-position:100% center}
+#invest .deal18>a:last-child{grid-column:2;grid-row:1/3;text-decoration:none;padding:12px 0}
+#invest .deal18 strong{font:600 21px Arial,sans-serif;letter-spacing:-.025em;text-decoration:none}
+#invest .deal18 strong:after{content:"";display:inline-block;width:7px;height:7px;transform:rotate(45deg);border:solid #78978a;border-width:1px 1px 0 0;vertical-align:3px;margin:0 3px 0 9px}
+#invest .hint31,#invest .terms31 p,#invest .terms31 details{color:#aab9b2;font-size:13px;line-height:1.65;margin:12px 0 0;padding:0;border:0;max-width:none}
+#invest .terms31{margin-top:24px;border-top:1px solid #2a352f}
+#invest .terms31 details{margin:0}
+#invest .terms31 summary{font-size:14px;color:#dce9e2;padding:10px 0}
+#invest .actions{margin-top:14px}
+#invest .actions .ghost:after{content:"→"}
+@media(max-width:800px){
+#invest .sheet31{display:block}
+#invest .read31{margin-top:16px}
+#invest .terms31{margin-top:14px}
+#invest .quotes{margin-top:10px}
+#invest .deal18 strong{font-size:18px}
+#invest .deal18>a:first-child{font-size:15px}
+#partner #pilot{font-size:14px}
+#partner #pilot,#partner #whatif,#partner .actions{margin-inline:15px}
+#partner .lead25{padding:22px 16px}
+#partner #fit{font-size:21px}
+#partner #go15,#partner #copy15{padding-inline:9px}
+#invest .actions .ghost{font-size:13px}
+}
+@media(max-width:370px){
+#invest .deal18>a:first-child,#invest .deal18>span{padding-left:43px}
+#invest .deal18>a:first-child:before{width:35px;height:35px}
+#invest .deal18>span{font-size:12px}
+#invest .deal18 strong{font-size:16px}
+#partner #pilot{grid-template-columns:3.1em 1fr;gap:7px}
+}

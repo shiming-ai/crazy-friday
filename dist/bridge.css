@@ -1,0 +1,55 @@
+#camp .scale30{margin:24px 0 14px}
+.scale30>div:first-child{display:flex;align-items:baseline;gap:12px;color:#d3ded9;font-size:15px}
+.scale30 b{color:#97f6c2;font:700 clamp(42px,4.6vw,66px)/1 Arial;letter-spacing:-.06em}
+.digits30{display:flex;align-items:center;margin-top:13px;color:#cad7d2;font-size:14px}
+.digits30 span+span{border-left:1px solid #41544b;padding-left:12px;margin-left:12px}
+#camp .scope30{color:#bdcfc5;font-size:14px;line-height:1.7}
+#camp .scope30 a,#play28 #talk30{display:block;text-decoration:none;color:#97f6c2;padding:12px 0;margin:0}
+#play28 #talk30{text-align:center;padding-bottom:0}
+.invite30{display:flex;gap:12px;align-items:center;flex-wrap:wrap;color:#b6c7bf;font-size:14px;margin:-5px 0 16px}
+#join .invite30 select,#join .invite30 button,#url30{padding:9px 13px;min-height:42px;border-radius:9px;background:#111d17;color:#dcefe4;border:1px solid #283b30;font-size:14px}
+#join .invite30 button{color:#96f6c3;border-color:#39654f}
+#url30{width:100%}
+#send30{padding:12px 0;display:grid;gap:4px}
+#send30 a{font-size:16px;color:#94efc2;text-decoration:none;line-height:1.5;padding:7px 0;font-weight:600}
+#send30 span{color:#adbbb3;font-size:13px}
+#select:has(#msg[hidden]) #send30 span{display:none}
+#select:has(#msg:not([hidden])) #send30{border-top:1px solid #30443c;margin-top:10px}
+#select #msg[hidden]{display:none!important}
+#select .lab .form-actions{margin:0}
+@media(max-width:850px){
+#camp .scale30{order:0;margin:0 0 18px}
+#products #camp .story19 p{margin-top:12px}
+#camp .scope30{order:4}
+.digits30{font-size:13px}
+.invite30{gap:8px}
+.invite30>span{display:none}
+#join .invite30 select{min-width:0;max-width:45%;font-size:14px;padding-inline:6px}
+#join .invite30 button{font-size:13px;padding-inline:9px}
+#join .invite30 a{font-size:13px}
+}
+@media(max-width:360px){.digits30 span+span{padding-left:8px;margin-left:8px}#join .invite30 a{font-size:12px}#join .invite30 select{max-width:40%}}
+#select .lab details.quiet30{display:none!important}
+#select .lab .profile44 .more25 label{display:block}
+#select .lab .more25 input:not([type=checkbox]){width:100%}
+#select #msg{font-size:15px!important;line-height:1.65}
+#select .lab #send30{margin-top:6px}
+#camp .scale30{align-self:flex-start}
+.actions30{display:flex;align-items:center;gap:8px}
+#quick30,#quit30{border:none;background:transparent;color:inherit;display:grid;place-items:center;width:42px;height:44px;padding:0;cursor:pointer;font:24px Arial}
+#jump30{position:fixed;inset:0;margin:auto;padding:0;width:min(92vw,530px);background:#111715;color:#effbf5;border:1px solid #35453d;border-radius:20px;box-shadow:0 24px 96px #0009}
+#jump30::backdrop{background:#030806bc;backdrop-filter:blur(7px)}
+#jump30>div{display:flex;padding:8px 12px;border-bottom:1px solid #35453d}
+#find30{background:none;border:none;outline:none;color:white;flex:1;min-width:0;padding:0 10px;font-size:17px}
+#jump30 #hits30{max-height:min(52dvh,420px);overflow:auto;overscroll-behavior:contain;padding:10px;margin:0;font-size:14px}
+#hits30 a{display:flex;align-items:center;justify-content:space-between;min-height:50px;padding:0 10px;border-radius:10px;color:white;text-decoration:none}
+#hits30 a:hover,#hits30 a:focus{background:#20392e;color:#98f9c3}
+#hits30 small{font-size:12px;color:#a5bcb1}
+#routes29 details, #camp{scroll-margin-top:88px}
+@media(max-width:420px){header .actions30{gap:1px}header .logo{font-size:clamp(17px,5vw,21px)}header .dark{padding:12px 13px;font-size:14px}#quick30{width:38px}}
+@media(max-width:1030px){header nav{display:none}}
+@media(max-width:420px){#join dl{grid-template-columns:58px 1fr;gap:11px 9px}#join dt{white-space:nowrap}#join dd{text-wrap:pretty}}
+#invite41,#pview{scroll-margin-top:90px}
+#jump30 #hits30 a{padding:11px 9px;line-height:1.5}
+#hits30 b{overflow-wrap:anywhere;font-weight:550}
+#hits30 small{flex:none;max-width:43%;text-wrap:balance}

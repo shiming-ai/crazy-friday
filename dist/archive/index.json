@@ -1,0 +1,25 @@
+{
+ "updatedAt": "2026-12-28T20:16:48+00:00",
+ "dates": [
+  {
+   "date": "2026-12-29",
+   "count": 10,
+   "batches": [
+    "am"
+   ],
+   "backfilled": false
+  },
+  {
+   "date": "2026-12-28",
+   "count": 30,
+   "batches": [
+    "am",
+    "noon",
+    "pm"
+   ],
+   "backfilled": true
+  }
+ ],
+ "days": 2,
+ "items": 40
+}

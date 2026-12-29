@@ -1,0 +1,36 @@
+#camp .live28{width:100%;padding:0;background:#0e1413;border:1px solid #23332e;border-radius:18px;overflow:hidden}
+.head28,.dates28,#play28 form{display:flex;align-items:center}
+.head28{gap:10px;padding:8px 16px 0}
+.head28 b{font-size:19px;letter-spacing:-.04em}
+#status28{color:#91edbd;font-size:12px}
+#studio26 #fresh28{margin-left:auto;min-width:36px;color:#c6d6d1;font-size:13px}
+.dates28{padding:0 16px 2px 7px;color:#91a49e;font-size:12px}
+.dates28 span{margin-left:auto}
+#studio26 .dates28 button{width:34px;font:22px Arial;color:#b2d7c7}
+#studio26 .dates28 button:disabled{opacity:.25}
+#day28{color:#c3d2cd;background:#0e1413;font:14px monospace;border:0;opacity:1;-webkit-text-fill-color:#c3d2cd;min-height:40px}
+#day28:disabled{appearance:none}
+#studio26 #feed28 button{display:grid;grid-template-columns:clamp(78px,9vw,110px) 1fr 10px;align-items:center;text-align:left;gap:14px;padding:15px 0;margin:0 16px;border-top:1px solid #25312d;border-radius:0;width:calc(100% - 32px);line-height:1.45}
+#studio26 #feed28 button:hover b{color:#8bf3c1}
+.art28{display:block;width:100%;aspect-ratio:1;border-radius:12px;background:#20302b url(daily.webp) no-repeat;background-size:300% 100%}
+.copy28{display:grid;gap:4px;color:#aebbb8;font-size:13px}
+.copy28 span:first-child{color:#8ee6bc;font-size:12px;letter-spacing:.04em}
+.copy28 b{font-size:clamp(16px,1.35vw,20px);font-weight:620;line-height:1.38;color:white;text-wrap:balance}
+.arr28{font:24px Arial;color:#81928d}
+#play28{background:#111816;color:#f4f8f6;margin:auto;width:min(94vw,540px);padding:0 22px 24px;max-height:87dvh;overflow:auto;border:1px solid #364740;border-radius:22px;overscroll-behavior:contain;text-align:left}
+#play28::backdrop{background:#020505ce}
+#play28 form{position:sticky;top:0;background:#111816;color:#85e4ba;font-size:13px;justify-content:space-between;padding:6px 0}
+#play28 form button{width:44px;height:44px;border:0;background:none;color:#fff;font-size:25px;padding:0}
+#play28 h3{margin:4px 0 12px;font-size:23px;line-height:1.35}
+#play28 p,#play28 li,#text28{font-size:15px;line-height:1.65;color:#c4d1ca;margin:6px 0}
+#play28 a,#play28 h4{color:#89eaba;font-size:14px;margin:20px 0 6px;text-decoration:none}
+#play28 ol{padding-left:20px;margin:0}
+#play28 li::marker{color:#88dcb4}
+#text28{display:block;padding:12px;width:100%;height:8.7em;background:#090e0c;border:1px solid #2c4036;border-radius:10px;font-family:inherit}
+#copyp28{border:0;padding:13px;background:#8af0be;color:#0a251b;width:100%;font-size:15px;font-weight:600;border-radius:10px;margin-top:8px}
+body:has(dialog[open]){overflow:hidden}
+#products{scroll-margin-top:8px}
+@media(max-width:850px){#products #camp .story19 p{order:2;font-size:14px}#studio26 #feed28 button{grid-template-columns:78px 1fr 9px;gap:11px;padding:13px 0;margin:0 13px;width:calc(100% - 26px)}.copy28 span:last-child{display:none}#counts27{margin:18px 0 10px}#products #camp .story19 details{width:100%}#products #camp .campLinks{width:100%}}
+@media(max-width:360px){#studio26 #feed28 button{grid-template-columns:64px 1fr;gap:10px}.arr28{display:none}.head28{gap:6px;padding-inline:12px}.head28 b{font-size:16px}.copy28 b{font-size:15px}}
+
+#studio26 .dates28:has(select:disabled) button{display:none}#studio26 .dates28:has(select:disabled){padding-left:16px}

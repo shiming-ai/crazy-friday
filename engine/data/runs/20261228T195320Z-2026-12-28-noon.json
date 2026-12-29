@@ -1,0 +1,157 @@
+{
+ "runId": "20261228T195320Z-2026-12-28-noon",
+ "date": "2026-12-28",
+ "slot": "noon",
+ "trigger": "bootstrap-backfill",
+ "startedAt": "2026-12-28T19:53:20+00:00",
+ "model": "gpt-6.3-astra",
+ "steps": [
+  {
+   "step": "collect",
+   "ok": true,
+   "seconds": 3.9,
+   "pool": 128,
+   "failedSources": 0
+  },
+  {
+   "step": "verify",
+   "ok": true,
+   "seconds": 8.4,
+   "reachable": 120
+  },
+  {
+   "step": "compose",
+   "ok": true,
+   "seconds": 237.6,
+   "items": 10,
+   "target": 10,
+   "shortfall": 0
+  },
+  {
+   "step": "build",
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "step": "acceptance",
+   "ok": true,
+   "seconds": 0.0
+  }
+ ],
+ "status": "ok",
+ "clues": 141,
+ "items": [
+  {
+   "id": "noon-01",
+   "title": "技术顾问可用腾讯云治理指南接企业大模型用量审计订单",
+   "score": 9.2,
+   "cat": "需求信号",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/519889.html"
+  },
+  {
+   "id": "noon-02",
+   "title": "自由策划师可为机器人茶饮门店设计迎宾互动与打卡脚本",
+   "score": 8.5,
+   "cat": "玩法拆解",
+   "source": "36氪",
+   "url": "https://36kr.com/p/4131369112790528?f=rss"
+  },
+  {
+   "id": "noon-03",
+   "title": "独立产品经理可用多人智能体协作工具承接开发前需求梳理",
+   "score": 8.3,
+   "cat": "工具新品",
+   "source": "Hacker News · Show HN",
+   "url": "https://chord.xerus.ai"
+  },
+  {
+   "id": "noon-04",
+   "title": "电脑服务商可用截图问答为鸿蒙电脑新用户提供上手陪跑",
+   "score": 7.8,
+   "cat": "需求信号",
+   "source": "36氪",
+   "url": "https://36kr.com/p/4131258270983687?f=rss"
+  },
+  {
+   "id": "noon-05",
+   "title": "个人开发者可用智能体专用浏览器接商家网页自动化订单",
+   "score": 9.0,
+   "cat": "工具新品",
+   "source": "OSCHINA",
+   "url": "https://www.oschina.net/news/504568"
+  },
+  {
+   "id": "noon-06",
+   "title": "技术顾问可用开源编程工作台接多项目协作流程搭建单",
+   "score": 8.6,
+   "cat": "玩法拆解",
+   "source": "OSCHINA",
+   "url": "https://www.oschina.net/news/504567"
+  },
+  {
+   "id": "noon-07",
+   "title": "软件测试人员可从开源平台更新切入智能客服多轮对话验收",
+   "score": 8.5,
+   "cat": "需求信号",
+   "source": "OSCHINA",
+   "url": "https://www.oschina.net/news/504566"
+  },
+  {
+   "id": "noon-08",
+   "title": "内容工作室可借声音生成能力升级接商家短视频旁白制作单",
+   "score": 7.4,
+   "cat": "工具新品",
+   "source": "少数派",
+   "url": "https://sspai.com/post/121513"
+  },
+  {
+   "id": "noon-09",
+   "title": "个人开发者用开源多智能体工作台接企业编程环境部署单",
+   "score": 8.8,
+   "cat": "工具新品",
+   "source": "OSCHINA",
+   "url": "https://www.oschina.net/news/504562/mateone-0-3-0-released"
+  },
+  {
+   "id": "noon-10",
+   "title": "独立开发者用代码生成器给软件外包团队定制测试数据模板",
+   "score": 7.9,
+   "cat": "玩法拆解",
+   "source": "OSCHINA",
+   "url": "https://www.oschina.net/news/504561"
+  }
+ ],
+ "publish": {
+  "ok": true,
+  "skipped": true
+ },
+ "acceptance": {
+  "local": [
+   {
+    "check": "archive_batch",
+    "ok": true,
+    "items": 10
+   },
+   {
+    "check": "archive_index",
+    "ok": true,
+    "count": 20
+   },
+   {
+    "check": "search_index",
+    "ok": true,
+    "indexed": 10
+   },
+   {
+    "check": "no_future_batch",
+    "ok": true,
+    "future": []
+   }
+  ],
+  "live": null,
+  "ok": true
+ },
+ "finishedAt": "2026-12-28T19:57:30+00:00",
+ "seconds": 250.0
+}

@@ -1,0 +1,63 @@
+name: AIying Intelligence Auto Publish
+
+# 备用云端调度（与服务器常驻调度器同一套 pipeline.py）：
+# 北京时间 08:00 / 12:30 / 19:30 -> UTC 00:00 / 04:30 / 11:30
+# 启用方式：把本仓库推到 GitHub，在 Settings → Secrets 里加 MODELADD_API_KEY。
+on:
+  schedule:
+    - cron: "0 0 * * *"
+    - cron: "30 4 * * *"
+    - cron: "30 11 * * *"
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "am / noon / pm"
+        default: "am"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aiying-pipeline
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: 计算班次
+        run: |
+          H=$(TZ=Asia/Shanghai date +%H%M)
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then SLOT="${{ inputs.slot }}";
+          elif [ "$H" -lt 1000 ]; then SLOT=am;
+          elif [ "$H" -lt 1600 ]; then SLOT=noon; else SLOT=pm; fi
+          echo "SLOT=$SLOT" >> "$GITHUB_ENV"
+          echo "DATE=$(TZ=Asia/Shanghai date +%F)" >> "$GITHUB_ENV"
+      - name: 跑一个班次（采集 → 核验 → 成稿 → 校验 → 构建 → 归档 → 验收）
+        env:
+          MODELADD_API_KEY: ${{ secrets.MODELADD_API_KEY }}
+          RADAR_MODEL: gpt-6.3-astra
+          RADAR_REASONING: low
+          WECOM_WEBHOOK: ${{ secrets.WECOM_WEBHOOK }}
+          FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
+          DINGTALK_WEBHOOK: ${{ secrets.DINGTALK_WEBHOOK }}
+          DINGTALK_SECRET: ${{ secrets.DINGTALK_SECRET }}
+          SERVERCHAN_KEY: ${{ secrets.SERVERCHAN_KEY }}
+          PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          SMTP_TO: ${{ secrets.SMTP_TO }}
+        run: python3 scripts/pipeline.py --date "$DATE" --slot "$SLOT" --trigger github-actions --no-publish
+      - name: 提交结果（归档、首页数据、机会库、执行记录）
+        run: |
+          git config user.name "aiying-bot"
+          git config user.email "aiying-bot@users.noreply.github.com"
+          git add data editions.js ../dist/editions.json ../dist/archive ../dist/search.json
+          git diff --cached --quiet || git commit -m "chore(aiying): $DATE $SLOT auto publish"
+          git push

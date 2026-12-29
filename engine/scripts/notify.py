@@ -1,0 +1,353 @@
+#!/usr/bin/env python3
+"""AI营 · 情报推送：每批发布后把 Top3 推到已配置的通道，并落盘每日摘要。
+
+通道（在 engine/config/push.json 或环境变量里配置，未配置的自动跳过）：
+  wecom      企业微信群机器人    webhook
+  feishu     飞书群机器人        webhook
+  dingtalk   钉钉群机器人        webhook (+ secret 可选，加签)
+  serverchan Server酱（微信）    sendkey
+  pushplus   PushPlus（微信）    token
+  email      邮件 SMTP           host/port/user/password/to
+
+用法：
+  python3 scripts/notify.py --date 2026-12-29 --slot am --dry-run   # 只生成并打印消息 + 写摘要
+  python3 scripts/notify.py --date 2026-12-29 --slot am             # 真实推送（已推过则跳过）
+  python3 scripts/notify.py --test                                  # 发一条测试消息
+"""
+import argparse
+import hashlib
+import hmac
+import base64
+import json
+import os
+import smtplib
+import ssl
+import sys
+import time
+import urllib.parse
+import urllib.request
+from datetime import datetime, timezone
+from email.header import Header
+from email.message import EmailMessage
+from email.utils import formataddr
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+import radar  # noqa: E402
+
+DIGEST_DIR = ROOT / "data" / "db" / "digest"
+SENT_FILE = DIGEST_DIR / ".sent.json"
+DEFAULT_SITE = "https://aec1c733f27788ffe.app.workbuddy.host/?sharecode=NTZJL7MCZ3"
+CONFIG_PATH = Path(os.environ.get("AIYING_PUSH_CONFIG", str(ROOT / "config" / "push.json")))
+
+
+def now_iso():
+    return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+def load_config():
+    cfg = {"enabled": True, "site": DEFAULT_SITE, "top": 3, "channels": {}}
+    if CONFIG_PATH.exists():
+        try:
+            cfg.update(json.loads(CONFIG_PATH.read_text(encoding="utf-8")))
+        except Exception as e:  # 配置坏了不阻塞发布
+            print(f"[notify] 读取配置失败：{type(e).__name__}: {e}", flush=True)
+    ch = cfg.setdefault("channels", {})
+    env_map = {
+        "wecom": {"webhook": os.environ.get("WECOM_WEBHOOK")},
+        "feishu": {"webhook": os.environ.get("FEISHU_WEBHOOK")},
+        "dingtalk": {"webhook": os.environ.get("DINGTALK_WEBHOOK"), "secret": os.environ.get("DINGTALK_SECRET")},
+        "serverchan": {"sendkey": os.environ.get("SERVERCHAN_KEY")},
+        "pushplus": {"token": os.environ.get("PUSHPLUS_TOKEN")},
+        "email": {
+            "host": os.environ.get("SMTP_HOST"), "port": os.environ.get("SMTP_PORT"),
+            "user": os.environ.get("SMTP_USER"), "password": os.environ.get("SMTP_PASS"),
+            "to": os.environ.get("SMTP_TO"), "ssl": os.environ.get("SMTP_SSL"),
+        },
+    }
+    for name, vals in env_map.items():
+        vals = {k: v for k, v in vals.items() if v}
+        if vals:
+            ch[name] = {**(ch.get(name) or {}), **vals}
+    cfg["channels"] = {k: v for k, v in ch.items() if isinstance(v, dict) and v}
+    if os.environ.get("AIYING_PUSH_SITE"):
+        cfg["site"] = os.environ["AIYING_PUSH_SITE"]
+    return cfg
+
+
+def site_parts(cfg):
+    s = cfg.get("site") or DEFAULT_SITE
+    u = urllib.parse.urlparse(s)
+    q = urllib.parse.parse_qs(u.query)
+    share = (q.get("sharecode") or [""])[0]
+    return f"{u.scheme}://{u.netloc}", share
+
+
+def read_url(cfg, date_str, item_id):
+    base, share = site_parts(cfg)
+    u = f"{base}/read.html?date={date_str}&id={item_id}"
+    return u + (f"&sharecode={share}" if share else "")
+
+
+def home_url(cfg, date_str, slot):
+    base, share = site_parts(cfg)
+    u = f"{base}/?date={date_str}&slot={slot}"
+    return u + (f"&sharecode={share}" if share else "")
+
+
+def short(text, n=88):
+    t = " ".join(str(text or "").split())
+    return t if len(t) <= n else t[: n - 1] + "…"
+
+
+def pick_top(items, n=3):
+    return sorted(items or [], key=lambda x: float(x.get("score") or 0), reverse=True)[:n]
+
+
+def build_message(cfg, date_str, slot, items, top_n=3):
+    """返回 (标题, markdown 文本, 纯文本, html)。"""
+    batch = next((b for b in radar.BATCHES if b["id"] == slot), {"name": slot})
+    day = date_str[5:].replace("-", ".")
+    top = pick_top(items, top_n)
+    lines_md = [f"### AI营 · {day} {batch['name']} · Top{len(top)}", ""]
+    lines_txt = [f"AI营 · {day} {batch['name']} · Top{len(top)}", ""]
+    rows_html = []
+    for i, it in enumerate(top, 1):
+        url = read_url(cfg, date_str, it["id"])
+        head = f"**{i}｜{it.get('cat', '')} · {float(it.get('score') or 0):.1f}**  \n{it.get('title', '')}"
+        lines_md.append(head)
+        lines_md.append(f"为什么值得看：{short(it.get('why'), 96)}  ")
+        lines_md.append(f"[读全文]({url})")
+        lines_md.append("")
+        lines_txt.append(f"{i}. [{it.get('cat', '')} · {float(it.get('score') or 0):.1f}] {it.get('title', '')}")
+        lines_txt.append(f"   为什么值得看：{short(it.get('why'), 96)}")
+        lines_txt.append(f"   读全文：{url}")
+        lines_txt.append("")
+        rows_html.append(
+            f'<li style="margin:0 0 18px"><div style="font-size:12px;color:#0a8f6a;font-weight:600">'
+            f"{i}｜{it.get('cat', '')} · {float(it.get('score') or 0):.1f}</div>"
+            f'<div style="font-size:16px;font-weight:700;line-height:1.45;margin:4px 0">{it.get("title", "")}</div>'
+            f'<div style="font-size:13px;color:#555;line-height:1.6">为什么值得看：{short(it.get("why"), 96)}</div>'
+            f'<div style="margin-top:6px"><a href="{url}" style="color:#0a8f6a">读全文 →</a></div></li>'
+        )
+    total = len(items or [])
+    more = f"本期共 {total} 条" if total > len(top) else ""
+    home = home_url(cfg, date_str, slot)
+    lines_md.append(f"[{more} · 看全部 →]({home})" if more else f"[看全部 →]({home})")
+    lines_txt.append(f"{more} 看全部：{home}" if more else f"看全部：{home}")
+    html = (
+        '<div style="font-family:-apple-system,BlinkMacSystemFont,\'Segoe UI\',Roboto,\'PingFang SC\',\'Microsoft YaHei\',sans-serif;max-width:560px">'
+        f'<div style="font-size:15px;font-weight:700;margin-bottom:14px">AI营 · {day} {batch["name"]} · Top{len(top)}</div>'
+        f'<ol style="list-style:none;padding:0;margin:0">{"".join(rows_html)}</ol>'
+        f'<div style="font-size:13px;color:#666;border-top:1px solid #eee;padding-top:12px">'
+        f'{more + " · " if more else ""}<a href="{home}" style="color:#0a8f6a">看全部 →</a></div></div>'
+    )
+    title = f"AI营 · {day} {batch['name']} Top{len(top)}"
+    return title, "\n".join(lines_md).strip(), "\n".join(lines_txt).strip(), html
+
+
+# ---------- 发送 ----------
+def post_json(url, payload, timeout=20):
+    data = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+    req = urllib.request.Request(url, data=data, headers={
+        "Content-Type": "application/json; charset=utf-8", "User-Agent": "AIyingNotify/1.0"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def send_wecom(c, title, md, txt, html):
+    body = json.loads(post_json(c["webhook"], {"msgtype": "markdown", "markdown": {"content": md}}))
+    if body.get("errcode") != 0:
+        raise RuntimeError(f"wecom errcode={body.get('errcode')} {str(body.get('errmsg'))[:80]}")
+    return "ok"
+
+
+def send_feishu(c, title, md, txt, html):
+    body = json.loads(post_json(c["webhook"], {"msg_type": "text", "content": {"text": f"{title}\n\n{txt}"}}))
+    code = body.get("code", body.get("StatusCode", 0))
+    if code not in (0, None):
+        raise RuntimeError(f"feishu code={code} {str(body.get('msg'))[:80]}")
+    return "ok"
+
+
+def send_dingtalk(c, title, md, txt, html):
+    url = c["webhook"]
+    if c.get("secret"):
+        ts = str(round(time.time() * 1000))
+        sign = base64.b64encode(hmac.new(c["secret"].encode(), f"{ts}\n{c['secret']}".encode(),
+                                         hashlib.sha256).digest()).decode()
+        url += ("&" if "?" in url else "?") + urllib.parse.urlencode({"timestamp": ts, "sign": sign})
+    body = json.loads(post_json(url, {"msgtype": "markdown", "markdown": {"title": title, "text": md}}))
+    if body.get("errcode") != 0:
+        raise RuntimeError(f"dingtalk errcode={body.get('errcode')} {str(body.get('errmsg'))[:80]}")
+    return "ok"
+
+
+def send_serverchan(c, title, md, txt, html):
+    url = f"https://sctapi.ftqq.com/{c['sendkey']}.send"
+    data = urllib.parse.urlencode({"title": title, "desp": md}).encode("utf-8")
+    req = urllib.request.Request(url, data=data, headers={"Content-Type": "application/x-www-form-urlencoded",
+                                                          "User-Agent": "AIyingNotify/1.0"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        body = json.loads(r.read().decode("utf-8", "replace"))
+    if body.get("code") != 0:
+        raise RuntimeError(f"serverchan code={body.get('code')} {str(body.get('message'))[:80]}")
+    return "ok"
+
+
+def send_pushplus(c, title, md, txt, html):
+    body = json.loads(post_json("https://www.pushplus.plus/send", {
+        "token": c["token"], "title": title, "content": md, "template": "markdown"}))
+    if body.get("code") != 200:
+        raise RuntimeError(f"pushplus code={body.get('code')} {str(body.get('msg'))[:80]}")
+    return "ok"
+
+
+def send_email(c, title, md, txt, html):
+    to = c["to"]
+    if isinstance(to, str):
+        to = [x.strip() for x in to.replace(";", ",").split(",") if x.strip()]
+    msg = EmailMessage()
+    msg["Subject"] = title
+    msg["From"] = formataddr((str(Header("AI营情报", "utf-8")), c["user"]))
+    msg["To"] = ", ".join(to)
+    msg.set_content(txt)
+    msg.add_alternative(html, subtype="html")
+    port = int(c.get("port") or 465)
+    use_ssl = str(c.get("ssl", "true" if port == 465 else "false")).lower() not in ("0", "false", "no")
+    ctx = ssl.create_default_context()
+    if use_ssl:
+        with smtplib.SMTP_SSL(c["host"], port, context=ctx, timeout=25) as s:
+            s.login(c["user"], c["password"])
+            s.send_message(msg)
+    else:
+        with smtplib.SMTP(c["host"], port, timeout=25) as s:
+            s.starttls(context=ctx)
+            s.login(c["user"], c["password"])
+            s.send_message(msg)
+    return "ok"
+
+
+SENDERS = {
+    "wecom": send_wecom, "feishu": send_feishu, "dingtalk": send_dingtalk,
+    "serverchan": send_serverchan, "pushplus": send_pushplus, "email": send_email,
+}
+
+
+def send_all(cfg, title, md, txt, html, only=None):
+    res = {}
+    for name, fn in SENDERS.items():
+        c = (cfg.get("channels") or {}).get(name)
+        if not c or (only and name not in only):
+            continue
+        try:
+            fn(c, title, md, txt, html)
+            res[name] = {"ok": True}
+        except Exception as e:
+            res[name] = {"ok": False, "error": f"{type(e).__name__}: {e}"[:160]}
+    return res
+
+
+# ---------- 摘要落盘 ----------
+def write_digest(cfg, date_str, slot, title, md):
+    DIGEST_DIR.mkdir(parents=True, exist_ok=True)
+    f = DIGEST_DIR / f"{date_str}-{slot}.md"
+    f.write_text(f"{md}\n", encoding="utf-8")
+    # 当日汇总：从归档重算（只含已发布批次）
+    day = radar.load_day(date_str) or {}
+    parts = [f"# AI营 · {date_str[5:].replace('-', '.')} 每日摘要", ""]
+    for b in radar.BATCHES:
+        ed = next((e for e in day.get("editions", []) if e["id"] == b["id"]), None)
+        if not ed:
+            continue
+        t, m, _, _ = build_message(cfg, date_str, b["id"], ed.get("items", []))
+        parts.append(m)
+        parts.append("")
+    (DIGEST_DIR / f"{date_str}.md").write_text("\n".join(parts).strip() + "\n", encoding="utf-8")
+    return str(f.relative_to(ROOT))
+
+
+def load_sent():
+    return radar.load_json(SENT_FILE, {}) or {}
+
+
+def notify_batch(date_str, slot, items, cfg=None, force=False, dry_run=False):
+    """发布后推送该批 Top3。返回结果 dict；任何失败都不抛异常给调用方。"""
+    cfg = cfg or load_config()
+    title, md, txt, html = build_message(cfg, date_str, slot, items, int(cfg.get("top") or 3))
+    key = f"{date_str}-{slot}"
+    out = {"ok": True, "key": key, "title": title, "dryRun": bool(dry_run), "channels": {}, "sent": [], "failed": {}}
+    try:
+        out["digest"] = write_digest(cfg, date_str, slot, title, md)
+    except Exception as e:
+        out["digestError"] = f"{type(e).__name__}: {e}"[:160]
+    if dry_run:
+        out["message"] = md
+        return out
+    if not cfg.get("enabled", True):
+        out["skipped"] = "push disabled"
+        return out
+    sent_map = load_sent()
+    if sent_map.get(key) and not force:
+        out["skipped"] = "already sent"
+        out["sent"] = sent_map[key].get("channels", [])
+        return out
+    if not cfg.get("channels"):
+        out["skipped"] = "no channels configured"
+        return out
+    res = send_all(cfg, title, md, txt, html)
+    out["channels"] = res
+    out["sent"] = [k for k, v in res.items() if v.get("ok")]
+    out["failed"] = {k: v["error"] for k, v in res.items() if not v.get("ok")}
+    out["ok"] = bool(out["sent"]) and not out["failed"]
+    if out["sent"]:
+        sent_map[key] = {"at": now_iso(), "channels": out["sent"]}
+        radar.dump_json(SENT_FILE, sent_map)
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--date", default=radar.now_cn().strftime("%Y-%m-%d"))
+    ap.add_argument("--slot", choices=["am", "noon", "pm"])
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--force", action="store_true")
+    ap.add_argument("--test", action="store_true", help="给已配置通道发一条测试消息")
+    args = ap.parse_args()
+
+    cfg = load_config()
+    if args.test:
+        title = "AI营推送测试"
+        md = f"### AI营推送测试\n\n通道已打通，{datetime.now().strftime('%m-%d %H:%M')} 起每批情报发布后会自动推送 Top3。\n\n[打开情报页]({home_url(cfg, radar.now_cn().strftime('%Y-%m-%d'), 'am')})"
+        if not cfg.get("channels"):
+            print("[notify] 尚未配置任何通道（config/push.json 或环境变量）")
+            return 1
+        res = send_all(cfg, title, md, md, f"<p>{md}</p>")
+        print(json.dumps(res, ensure_ascii=False, indent=1))
+        return 0 if all(v.get("ok") for v in res.values()) else 1
+
+    slot = args.slot
+    if not slot:
+        day = radar.load_day(args.date) or {}
+        eds = day.get("editions", [])
+        if not eds:
+            print(f"[notify] {args.date} 没有已发布批次")
+            return 1
+        slot = eds[-1]["id"]
+    day = radar.load_day(args.date) or {}
+    ed = next((e for e in day.get("editions", []) if e["id"] == slot), None)
+    if not ed:
+        print(f"[notify] {args.date} {slot} 尚未发布")
+        return 1
+    r = notify_batch(args.date, slot, ed.get("items", []), cfg=cfg, force=args.force, dry_run=args.dry_run)
+    if args.dry_run:
+        print(r.get("message", ""))
+        print("\n---\n" + json.dumps({k: r[k] for k in ("key", "digest", "skipped", "channels") if k in r}, ensure_ascii=False))
+        return 0
+    print(json.dumps(r, ensure_ascii=False, indent=1))
+    return 0 if r.get("ok") else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,57 @@
+#open{background:#080b0a;color:#f4f8f6;scroll-margin-top:65px}
+#open #market24{display:block;padding-block:clamp(30px,5vw,68px)}
+.brand24,.top24,.act24,#board24>div:first-child{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#market24 .brand24 h2{margin:0;font:italic 950 clamp(24px,3vw,38px)/1 Arial,sans-serif;letter-spacing:-1.6px;color:#f4f8f6}
+.brand24 em{color:#82edb8}.brand24 span,.top24 small{font-size:13px;color:#adc0b6}
+.hero24{position:relative;border-radius:20px;overflow:hidden;background:linear-gradient(107deg,#041611,#09352a);margin:20px 0}
+.art24{position:absolute;inset:0 0 0 auto;width:50%;background:url(friday-x.webp) 63.55% 12.92%/336% auto no-repeat;mask-image:linear-gradient(90deg,transparent,#000 14%)}
+.pitch24{position:relative;padding:4%;width:54%}
+#market24 .pitch24 h3{font-size:clamp(24px,3.35vw,48px);letter-spacing:-.035em;line-height:1.21;color:white;margin:0 0 5%}
+#market24 #see24,#market24 #trycheck{color:#092312;background:#82edb8;padding:12px 18px;font-size:15px;font-weight:650;border:0;border-radius:10px;cursor:pointer;margin:0}
+#market24 #orbit{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+#market24 #orbit button{color:#c6d1cb;background:#121715;border-radius:10px;border:0;font-size:15px;padding:14px 0;cursor:pointer}
+#market24 #orbit button[aria-pressed=true]{color:#82edb8;background:#163126;font-weight:700}
+.read24{padding:24px 0 26px}
+#market24 #phase{font-size:13px;color:#82edb8}
+#market24 #thesis{font-size:clamp(21px,2vw,28px);margin:10px 0;color:#f4f8f6}
+#market24 #reason{font-size:16px;color:#b9c6bf;margin:0 0 12px;line-height:1.65;max-width:46em}
+#market24 #learn,#market24 .act24 a{color:#82edb8;font-size:15px;font-weight:650;margin:0;border:none;text-decoration:none}
+#market24 #learn:after,#market24 .act24 a:after{content:"";display:inline-block;margin-left:9px;width:7px;height:7px;border-right:1.5px solid currentColor;border-top:1.5px solid currentColor;transform:translateY(-1px) rotate(45deg)}
+.dev24{border-top:1px solid #25302a;padding-top:22px}
+.top24 strong{font-size:21px}.top24{margin-bottom:12px}
+#market24 .dev24>details{border:0;border-bottom:1px solid #25302a;padding:0;margin:0;background:none;color:#c3cfc8;font-size:15px;line-height:1.7}
+#market24 .dev24>details>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;padding:15px 0;color:#eff7f2;font-size:15px;font-weight:550}
+#market24 summary::-webkit-details-marker{display:none}
+#market24 .dev24>details>summary:before{display:none}
+#market24 .dev24>details>summary:after{content:'+';color:#82edb8}
+#market24 .dev24>details[open]>summary:after{content:'−'}
+#market24 .proof19,#market24 .deploy19>.panel{background:#121916;border-radius:14px;padding:clamp(12px,3vw,30px);margin-bottom:14px;color:white}
+#proof24{scroll-margin-top:84px}
+#market24 .act24{margin-top:24px;justify-content:flex-start;gap:24px}
+#market24 #trycheck{background:#82edb8;color:#092312}
+#board24{margin:auto;padding:14px;border:0;border-radius:16px;background:#121715;color:#f4f8f6;width:96vw;max-width:1500px;max-height:96dvh;font-size:14px}
+#board24::backdrop{background:#040b08df}
+#board24 button{cursor:pointer;border:none;padding:10px;background:#20352b;color:#b2f8d3;border-radius:10px;font-weight:bold}
+.pan24{overflow:auto;margin:10px 0;max-height:70dvh}
+#board24 img{display:block;width:100%;max-width:none;height:auto;max-height:none;cursor:zoom-in}
+#board24 .large img{width:max(1536px,145%);cursor:zoom-out}
+@media(max-width:900px){.art24{width:55%;background-size:334% auto;background-position:63.6% 13%;height:28vw;top:50%;transform:translateY(-50%)}}
+@media(max-width:680px){
+#market24 #orbit{grid-template-columns:repeat(3,1fr)}
+#market24 #orbit button{font-size:14px;padding:12px 0}
+.hero24{border-radius:15px;margin:16px 0;aspect-ratio:1.76}
+.art24{height:auto;width:100%;top:0;bottom:0;transform:none;background-size:335% auto;background-position:63.55% 13%;mask-image:linear-gradient(90deg,transparent 23%,#000 66%);left:28%}
+.pitch24{padding:0 0 0 5%;width:68%;height:100%;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+#market24 .pitch24 h3{font-size:clamp(18px,5.55vw,32px);margin-bottom:16px;line-height:1.35}
+#market24 #see24,#market24 #trycheck{font-size:13px;padding:11px 12px}
+#market24 .act24{gap:15px}#market24 .act24 a{font-size:14px}
+#market24 #reason{font-size:15px}
+#market24 .dev24>details>summary{font-size:14px}
+}
+#market24 .art24{width:50%;height:100%;inset:0 0 auto auto;transform:none;background-size:346.73% 355.56%;background-position:63.31% 13.69%}
+#plan:has(#pipeline){padding-bottom:0}
+#pipeline{margin-bottom:0;padding-bottom:40px}
+@media(max-width:680px){
+#market24 .art24{width:67%;height:67%;top:17%;right:-6%;mask-image:linear-gradient(to right,transparent,#000 24%),linear-gradient(to bottom,transparent,#000 10%,#000 88%,transparent);mask-composite:intersect}
+#market24 .pitch24{background:linear-gradient(90deg,#061a15 40%,transparent 95%)}
+}

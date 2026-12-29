@@ -1,0 +1,20 @@
+{
+  "enabled": true,
+  "site": "https://aec1c733f27788ffe.app.workbuddy.host/?sharecode=NTZJL7MCZ3",
+  "top": 3,
+  "channels": {
+    "wecom": { "webhook": "https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=替换为你的key" },
+    "feishu": { "webhook": "https://open.feishu.cn/open-apis/bot/v2/hook/替换" },
+    "dingtalk": { "webhook": "https://oapi.dingtalk.com/robot/send?access_token=替换", "secret": "SEC替换（可选，加签用）" },
+    "serverchan": { "sendkey": "SCT替换" },
+    "pushplus": { "token": "替换" },
+    "email": {
+      "host": "smtp.qq.com",
+      "port": 465,
+      "ssl": true,
+      "user": "发件邮箱@qq.com",
+      "password": "SMTP授权码（不是登录密码）",
+      "to": ["收件邮箱@example.com"]
+    }
+  }
+}

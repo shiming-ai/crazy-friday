@@ -1,0 +1,166 @@
+{
+ "runId": "20261228T195730Z-2026-12-28-pm",
+ "date": "2026-12-28",
+ "slot": "pm",
+ "trigger": "bootstrap-backfill",
+ "startedAt": "2026-12-28T19:57:30+00:00",
+ "model": "gpt-6.3-astra",
+ "steps": [
+  {
+   "step": "collect",
+   "ok": true,
+   "seconds": 3.5,
+   "pool": 128,
+   "failedSources": 0
+  },
+  {
+   "step": "verify",
+   "ok": true,
+   "seconds": 0.0,
+   "reachable": 120
+  },
+  {
+   "step": "compose",
+   "ok": true,
+   "seconds": 336.3,
+   "items": 10,
+   "target": 10,
+   "shortfall": 0
+  },
+  {
+   "step": "build",
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "step": "proposals",
+   "ok": true,
+   "seconds": 105.3
+  },
+  {
+   "step": "acceptance",
+   "ok": true,
+   "seconds": 0.0
+  }
+ ],
+ "status": "ok",
+ "clues": 141,
+ "items": [
+  {
+   "id": "pm-01",
+   "title": "独立开发者用模型路由帮企业压低调用成本，按实测效果收费",
+   "score": 9.2,
+   "cat": "工具新品",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/519915.html"
+  },
+  {
+   "id": "pm-02",
+   "title": "个人中文教师用人工智能承接海外小班课后辅导月度订单",
+   "score": 8.9,
+   "cat": "玩法拆解",
+   "source": "36氪",
+   "url": "https://36kr.com/p/4131608376600067?f=rss"
+  },
+  {
+   "id": "pm-03",
+   "title": "数据工程师用开源因果模拟工具承接工业模型数据测试订单",
+   "score": 8.5,
+   "cat": "工具新品",
+   "source": "OSCHINA",
+   "url": "https://www.oschina.net/doc/866"
+  },
+  {
+   "id": "pm-04",
+   "title": "独立建站师用开源模板和自动部署插件承接企业内容站改造",
+   "score": 8.3,
+   "cat": "玩法拆解",
+   "source": "OSCHINA",
+   "url": "https://www.oschina.net/news/504563"
+  },
+  {
+   "id": "pm-05",
+   "title": "独立开发者用对话生成接口，为中小企业交付数据查询助手",
+   "score": 9.3,
+   "cat": "工具新品",
+   "source": "OSCHINA",
+   "url": "https://www.oschina.net/news/504547"
+  },
+  {
+   "id": "pm-06",
+   "title": "个人运维工程师用开源智能终端交付多主机日常巡检工作流",
+   "score": 9.0,
+   "cat": "工具新品",
+   "source": "OSCHINA",
+   "url": "https://www.oschina.net/news/504550"
+  },
+  {
+   "id": "pm-07",
+   "title": "本地化服务商用旅行智能助手为马来西亚餐饮店做推荐体检",
+   "score": 8.5,
+   "cat": "需求信号",
+   "source": "36氪",
+   "url": "https://36kr.com/p/4131610053699073?f=rss"
+  },
+  {
+   "id": "pm-08",
+   "title": "独立测试工程师借鉴游戏智能体基准交付版本回归测试清单",
+   "score": 8.3,
+   "cat": "玩法拆解",
+   "source": "OSCHINA",
+   "url": "https://www.oschina.net/doc/867"
+  },
+  {
+   "id": "pm-09",
+   "title": "独立开发者为AI编程团队提供代码审查与回归测试服务",
+   "score": 8.9,
+   "cat": "需求信号",
+   "source": "OSCHINA",
+   "url": "https://www.oschina.net/doc/869"
+  },
+  {
+   "id": "pm-10",
+   "title": "小团队用开源主数据平台搭建AI商品资料人工审批工作流",
+   "score": 8.5,
+   "cat": "工具新品",
+   "source": "OSCHINA",
+   "url": "https://www.oschina.net/news/504549"
+  }
+ ],
+ "proposals": {
+  "ok": true,
+  "file": "data/db/proposals/2026-12-28-product-brief.md"
+ },
+ "publish": {
+  "ok": true,
+  "skipped": true
+ },
+ "acceptance": {
+  "local": [
+   {
+    "check": "archive_batch",
+    "ok": true,
+    "items": 10
+   },
+   {
+    "check": "archive_index",
+    "ok": true,
+    "count": 30
+   },
+   {
+    "check": "search_index",
+    "ok": true,
+    "indexed": 10
+   },
+   {
+    "check": "no_future_batch",
+    "ok": true,
+    "future": []
+   }
+  ],
+  "live": null,
+  "ok": true
+ },
+ "finishedAt": "2026-12-28T20:04:55+00:00",
+ "seconds": 445.1
+}

@@ -1,0 +1,30 @@
+#pipeline{scroll-margin-top:85px;margin-bottom:50px}
+.phead,.pcap,#pfull>div{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.phead{margin-bottom:24px}.phead small,.pcap small{color:#9caeaa;font-size:13px}
+.pgrid{display:grid;grid-template-columns:24% 1fr;gap:5%}
+#plist{display:grid;align-content:start}
+#pipeline button,#pfull button{cursor:pointer;color:inherit;background:none;border:0;padding:0;font:inherit}
+#plist button{display:grid;text-align:left;padding:17px 12px;border-bottom:1px solid #25302d;gap:4px;color:#abb5b2}
+#plist button[aria-pressed=true]{color:#7affc1;background:#0e201a;box-shadow:inset 2px 0 #67ffb2}
+#plist strong{font-size:19px}#plist span{font-size:13px}
+#pzoom{position:relative;width:100%;display:block;overflow:hidden;border-radius:14px;aspect-ratio:16/9;background:#101614!important}
+#pzoom img{display:block;width:100%;height:100%;object-fit:contain}
+#pzoom span{position:absolute;bottom:10px;right:10px;border-radius:24px;background:#030606de;font-size:13px;padding:7px 13px;color:white}
+#pipeline #palt,#pfull button{color:#82eabe;font-size:14px;min-height:44px}
+.pcap{min-height:46px}
+#pname{font-size:clamp(21px,2vw,30px);line-height:1.4;margin:8px 0}
+#pview p{margin:6px 0;font-size:16px;line-height:1.6;color:#e1ebe6}
+#pview #pteam{color:#9eafa9;font-size:14px}
+#pfull{padding:0 12px 12px;width:96vw;max-width:1600px;background:#090e0c;color:white;border:0;max-height:96dvh}
+#pfull::backdrop{background:#000e}
+#pfull section{overflow:auto;display:block;height:80dvh;padding:0;margin:0;max-width:none;width:100%}
+#pfull img{width:100%;height:100%;max-width:none;object-fit:contain;cursor:zoom-in;display:block}
+#pfull .detail img{width:auto;height:auto;max-height:none;cursor:zoom-out}
+@media(max-width:760px){
+.pgrid{display:block}.phead{margin-bottom:16px}.phead h2{font-size:clamp(21px,6vw,28px)}.phead small{font-size:11px}
+#plist{grid-template-columns:repeat(3,1fr);gap:5px;margin-bottom:14px}
+#plist button{text-align:center;padding:0;display:block;border:1px solid #26312e;border-radius:8px;min-height:44px}
+#plist strong{font-size:clamp(11px,3.4vw,15px);letter-spacing:0}#plist span{display:none}
+#plist button[aria-pressed=true]{box-shadow:none;border-color:#62bc94}
+#pzoom:has(img[src$="/1.webp"]),#pzoom:has(img[src$="/14.webp"]),#pzoom:has(img[src$="/15.webp"]),#pzoom:has(img[src$="/8.webp"]){aspect-ratio:1/1.09}
+}

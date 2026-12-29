@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI营 · 独立阅读</title>
+<meta name="description" content="AI营每日商业情报独立阅读页：具体事件、信息差、目标客户、工具入口、成本、收费方式、获客渠道、今天就能做的步骤与风险验证。">
+<link rel="icon" href="friday.svg">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8bf3c1;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
+.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em}
+.top .brand img{width:26px;height:24px}
+.top .back{font-size:13px;color:#a8c4b9;padding:8px 0}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:#84a89b;font-size:12.5px;letter-spacing:.02em}
+.crumb b{color:#8bf3c1;font-weight:600}
+h1{font-size:clamp(25px,4.4vw,36px);line-height:1.24;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:17px;line-height:1.65;color:#cfe0d8;margin:0 0 6px}
+.source{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;font-size:13px;color:#8bf3c1;word-break:break-all}
+.sec{margin-top:22px;padding-top:18px;border-top:1px solid #182520}
+.sec h2{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#79d7ae;margin:0 0 7px}
+.sec p{margin:0;font-size:16px;line-height:1.78;color:#d3e0d9}
+.sec.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sec.two>div+div{padding-left:18px;border-left:1px solid #182520}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.clean li{font-size:15.5px;line-height:1.65;color:#d3e0d9}
+ul.tools li b{color:#fff;font-weight:650}
+ul.tools code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8fd8b8;background:#0b1310;border:1px solid #1d2f28;padding:2px 6px;border-radius:6px;margin:0 4px;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid #22362e;border-radius:999px;background:#0b1310;color:#c1e3d5}
+ol.steps{margin:0;padding-left:21px}
+ol.steps li{font-size:16px;line-height:1.75;color:#d3e0d9;margin:6px 0;padding-left:3px}
+ol.steps li::marker{color:#7fd9b0;font-weight:700}
+.score{margin-top:24px;padding:14px 16px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;color:#93aba1;font-size:12.5px;line-height:1.65}
+.score b{color:#8bf3c1}
+.pager{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;min-width:0;display:block;padding:13px 15px;border:1px solid #1f302a;border-radius:14px;background:#0b1210;color:#d7e7df;font-size:13.5px;line-height:1.5}
+.pager a small{display:block;color:#7f9a8f;font-size:11.5px;margin-bottom:3px;letter-spacing:.04em}
+.pager a:hover{border-color:#356453;text-decoration:none}
+.pager a[hidden]{display:none}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;padding:18px;border:1px solid #1f3a30;border-radius:16px;background:linear-gradient(140deg,#0e1a16,#0a100e)}
+.cta b{display:block;font-size:16px;color:#f2faf6}
+.cta span{font-size:13px;color:#9bb5aa}
+.cta a{flex:none;padding:11px 15px;border-radius:11px;background:#8bf0be;color:#06130d;font-weight:700;font-size:14px}
+.cta a:hover{text-decoration:none;background:#a6ffd2}
+.state{padding:60px 0;text-align:center;color:#8ba39a}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:640px){
+  main{padding:20px 15px 44px}
+  .lead{font-size:16px}
+  .sec p,ol.steps li{font-size:15.5px}
+  .sec.two{grid-template-columns:1fr;gap:14px}
+  .sec.two>div+div{padding-left:0;border-left:0;border-top:1px solid #182520;padding-top:14px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><img src="friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="index.html#studio26">← 回到 AI 营情报</a>
+</header>
+<main id="app"><div class="state" id="state">正在读取情报…</div></main>
+<script>
+(()=>{
+const app=document.getElementById('app'),stateEl=document.getElementById('state')
+const params=new URLSearchParams(location.search),date=params.get('date')||'',id=params.get('id')||''
+const esc=s=>String(s==null?'':s)
+const fmtDay=d=>String(d||'').slice(5).replace('-','.')
+const fmtScore=s=>(Math.round(s*10)/10).toFixed(1)
+function E(tag,txt,cls){const e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e}
+function fail(msg,tip){
+  stateEl.replaceChildren(E('div',msg),E('div',tip||''))
+  stateEl.style.padding='70px 0'
+}
+async function boot(){
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||!id){fail('链接不完整','请从 AI 营情报列表点开「独立阅读」。');return}
+  let day
+  try{const r=await fetch(`archive/${date}.json`,{cache:'no-store'});if(!r.ok)throw Error();day=await r.json()}catch(e){fail('这天的归档还没找到','可能还没发布，或链接已经更新。返回情报列表看看最新一期。');return}
+  let ed=null,it=null
+  for(const e of day.editions||[]){const f=(e.items||[]).find(x=>x.id===id);if(f){ed=e;it=f;break}}
+  if(!it){fail('这条情报不在本期的批次里','请回到列表重新选择。');return}
+  document.title=it.title+' · AI营'
+  const total=document.createElement('main')
+  const art=document.createElement('article')
+  const crumb=E('div','')
+  crumb.append(E('span',`${fmtDay(date)} ${ed.name} ${ed.time}`),E('span','·'),E('b',it.cat),E('span','·'),E('span',`AI营评分 ${fmtScore(it.score)}`))
+  art.append(crumb,E('h1',it.title))
+  if(it.why)art.append(E('p',it.why,'lead'))
+  const sec=(title,text,idn)=>{const d=E('div','','sec');d.append(E('h2',title));const p=E('p',text||'—');if(idn)p.id=idn;d.append(p);return d}
+  // 发生了什么 + 来源
+  const ev=E('div','','sec');ev.append(E('h2','发生了什么'));ev.append(E('p',it.event||'—'))
+  if(it.source&&it.source.url){const a=E('a','');a.href=it.source.url;a.target='_blank';a.rel='noopener noreferrer';a.className='source';a.textContent=`${it.source.name||'原文'}${it.source.published?' · '+String(it.source.published).slice(0,16):''} · 查看原始来源 ↗`;ev.append(a)}
+  art.append(ev,sec('信息差与商业价值',it.insight),sec('目标客户与真实需求',it.customer))
+  // 工具与入口
+  const tools=E('div','','sec');tools.append(E('h2','工具与入口'))
+  const ul=E('ul','','clean tools')
+  for(const t of it.tools||[]){
+    const li=E('li','');li.append(E('b',t.name))
+    if(t.entry){const c=E('code',t.entry);if(/^https?:\/\//.test(t.entry)){const a=E('a','');a.href=t.entry;a.target='_blank';a.rel='noopener noreferrer';a.append(c);li.append(' ',a)}else li.append(' ',c)}
+    if(t.use)li.append(' — '+t.use)
+    ul.append(li)
+  }
+  tools.append(ul);art.append(tools)
+  // 成本 & 时间
+  const two=E('div','','sec two')
+  const c1=E('div','');c1.append(E('h2','启动成本'),E('p',it.cost||'—'))
+  const c2=E('div','');c2.append(E('h2','上手时间'),E('p',`${it.time||'—'} · ${it.level||'入门'}`))
+  two.append(c1,c2);art.append(two)
+  art.append(sec('可测试的收费方式',it.pricing))
+  // 渠道
+  const ch=E('div','','sec');ch.append(E('h2','获客渠道'))
+  const cu=E('ul','','chips');for(const c of it.channels||[])cu.append(E('li',c));ch.append(cu);art.append(ch)
+  // 步骤
+  const st=E('div','','sec');st.append(E('h2','今天就能做'))
+  const ol=E('ol','','steps');for(const s of it.steps||[it.step])ol.append(E('li',s));st.append(ol);art.append(st)
+  art.append(sec('风险与验证',it.risk),sec('关键数据',it.metric))
+  const score=E('div','','score');score.append(E('b',`AI营评分 ${fmtScore(it.score)} / 10`),document.createTextNode(' · 需求明确度、启动成本、时效性、可复制性的编辑判断，不是收益承诺。'))
+  art.append(score)
+  // 上下篇（同批按评分）
+  const items=[...ed.items].sort((a,b)=>b.score-a.score),k=items.indexOf(it)
+  const pager=E('div','','pager')
+  const prev=items[(k-1+items.length)%items.length],next=items[(k+1)%items.length]
+  if(items.length>1){
+    const a1=E('a','');a1.href=`read.html?date=${date}&id=${encodeURIComponent(prev.id)}`;a1.append(E('small','← 上一条'),document.createTextNode(prev.title));pager.append(a1)
+    const a2=E('a','');a2.href=`read.html?date=${date}&id=${encodeURIComponent(next.id)}`;a2.append(E('small','下一条 →'),document.createTextNode(next.title));pager.append(a2)
+  }
+  art.append(pager)
+  const cta=E('div','','cta')
+  const ctaTxt=E('div','');ctaTxt.append(E('b','每天 3 批，每批 10 条全球 AI 商业情报'),E('span','AI 营 Pro 年度订阅：玩法库、工具清单与案例库，¥299 / 年。'))
+  const ctaA=E('a','咨询年度订阅 →');ctaA.href='partner.html?from=camp&role=buy&product=3#select'
+  cta.append(ctaTxt,ctaA);art.append(cta)
+  const foot=E('footer','');foot.append(E('span','Crazy Friday · AI 营'),E('span','每条均附原始来源，评分与建议为编辑判断。'))
+  art.append(foot)
+  app.replaceChildren(art)
+  stateEl.remove()
+}
+boot()
+})()
+</script>
+</body>
+</html>

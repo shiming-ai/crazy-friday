@@ -1,0 +1,153 @@
+{
+  "collected": "2026-12-29",
+  "note": "编辑线索池：2026-12-28 至 12-29 公开来源（Web 检索收录）。模型成稿时只能引用这里的链接与数字，不得补造。",
+  "items": [
+    {
+      "source": "第一财经 · 网易",
+      "title": "超九成外贸人用上 AI 之后，生意更好做了吗？",
+      "url": "https://www.163.com/dy/article/LF8QK9LF0519DDQ2.html",
+      "published": "2026-12-28 19:23",
+      "summary": "91.88% 的中国外贸工作者已在工作中使用 AI。广东阳江剪刀商家让 AI 上「夜班」：抓取平台爆款图与自家工艺，次日 8 点前交出 5-10 款新品设计；单款算力成本约 7-8 毛，十款里约一款被采纳。他已用 AI 设计 100 多把剪刀，其中针对插花女性的园艺剪新品一个月卖出五六万件；30 人公司 token 月支出约 1 万元，两年业绩从 50 万做到 300 万（6 倍）。00 后厂二代用 AI 拆解询盘里的技术指标，拿到法国客户持续下单，采购额已超 110 万元。行业提醒：有商家智能体报价规则冲突，把 300 件报成 5 万个起订。"
+    },
+    {
+      "source": "一人公司账本 · 网易",
+      "title": "AI 技能能卖钱了——开发者变现，卡在交钱那一步",
+      "url": "https://www.163.com/dy/article/LF7NFA1F0511TE3C.html",
+      "published": "2026-12-28",
+      "summary": "腾讯 WorkBuddy 开放平台 2026 年 10 月上旬内测收入变现：完成审核与微信签约后，个人和企业开发者可把技能、专家设为付费产品，一次性或按月订阅，后台看账单、微信提现。有开发者免费上架约 60 个 Skill，付费技能先标 1 元试水；后台显示累计收入 25.74 元、付费专家 4 个、付费人数 5 个。PromptBase 有 31 万多条提示词在架、卖家留八成收入，新卖家单价上限 4.99 美元；GPT Store 中位创作者月收入约 47 美元、头部 1% 拿走近 78% 平台收入；扣子创作者分成约七成。定制智能体报价三档：3-8 万、10-25 万、25-60 万起，年运维按建设费 15%-22%。2026 一人公司报告：52.4% 月收入低于 1000 美元。"
+    },
+    {
+      "source": "AIPOP",
+      "title": "腾讯 WorkBuddy × 宝妈/零基础小白 AI 副业真实出单案例库",
+      "url": "https://aipop.news/playbooks/workbuddy-beginner-side-hustles",
+      "published": "2026-12-28 核验",
+      "summary": "汇总国内小红书种草 + 闲鱼/视频号承接的 6 条零代码路径：①儿童情商绘本 & A4 早教打印包，电子包 9.9-39 元、定制书 88-299 元；②WorkBuddy 技能包代装与远程体检，个人配置 59-199 元、团队内训 500 元以上；③求职简历对齐 JD 精修 + 面试题库，99-298 元/单；④紧急商业汇报/答辩 PPT，学生 50-100 元、商业路演 150-500 元；⑤AI 宠物油画写真 + 周边，电子 9 宫格 39-69 元、含周边 99-198 元；⑥教培/同城实体店专属 Skill 代搭，500-2000 元/月/店。"
+    },
+    {
+      "source": "虎嗅 · 豹变",
+      "title": "「月入 10 万」的 AI 萌宠，是个好生意吗？",
+      "url": "https://www.huxiu.com/article/4917715.html",
+      "published": "2026-12-28 收录",
+      "summary": "AI 萌宠被视作新风口，但收入高度分化：头部账号「小斗下班啦」3 个月近 20 万粉，月流水高时四五万元；中腰部商单报价 7000-1 万元，MCN 与创作者 3:7 分账。多数创作者难跨商单门槛，账号起步几乎无自然流量；单条视频耗时 4-5 小时，精品视频成本 500 元仍可能播放不足 1 万。赛道 3 个月内挤满，AI 洗稿难维权；从业者判断热度窗口可能只有半年，稳定赚钱的常是卖课机构。"
+    },
+    {
+      "source": "Proof of Income AI",
+      "title": "AI Designer：一个提示词生成可编辑设计稿，Stripe 验证 $7,400/月",
+      "url": "https://www.proofofincomeai.com/case-ai-designer",
+      "published": "2026-12-28 核对",
+      "summary": "一人公司 AIDesigner，把一句话提示变成可编辑的网页 UI、App 界面、Logo、品牌套件、图片与营销图；通过 MCP 接入 Claude Code、Codex、Cursor。免费试用、Plus 20 美元/月、Pro 25 美元/月。Indie Hackers 上 Stripe 验证最近 30 天收入 7,400 美元（2026-12-28 读取）；2025 年 11 月起步，首月 638 美元，2026 年曾多月超过 1 万美元。获客靠 X 公开构建、Reddit 发帖、Product Hunt、MCP 上架与 SEO；官网称 18,000+ 用户、90,000+ 设计。"
+    },
+    {
+      "source": "Shipped & Paid",
+      "title": "Alchie：法语 LinkedIn 写作工具，Stripe 验证近 30 天 $6,439",
+      "url": "https://shippedandpaid.com/cases/alchie-linkedin-writing-tool-6-4k-30d-stripe-verified-claude-code",
+      "published": "2026-12-28 收录",
+      "summary": "法国 LinkedIn 代写人 Pierre Guilbaud 做的法语写作工具 Alchie，访谈用户后用其口吻生成 LinkedIn 帖子。TrustMRR 显示最近 30 天 6,439 美元、累计 79,604 美元（2026-12-28 同步）。路径：先用 Claude 出 HTML 原型放 Netlify，再用 Claude Code 接 Supabase、Vercel、Stripe，3 天做成付费产品；作者有 6 年 LinkedIn 内容经验与 3 年 Substack（1.7 万订阅），waitlist 两周过 500 人，愿意付超过 29 欧元/月的人给 7 天试用。"
+    },
+    {
+      "source": "LaunchPact",
+      "title": "AimYear：住进 AI Agent 的年度目标规划 + 专注计时器",
+      "url": "https://www.launchpact.io/p/aimyear",
+      "published": "2026-12-28 上线",
+      "summary": "12 月 28 日 Product Hunt 上线项目：在 Claude、ChatGPT 或 Claude Code 里通过 MCP 使用，设一个带数字和截止日的大目标，拆成阶段并每天只选一个主步骤；打开代码前没做完主步骤会提醒停止。Agent 负责计时，周报显示时间花在哪。免费（用你自己的 Agent），Pro 增加提醒、锁屏计时与周报邮件。"
+    },
+    {
+      "source": "无界岛",
+      "title": "用 AI 能做哪些兼职？海内外在招单子与竞争度",
+      "url": "https://www.wujiework.com/guides/ai-side-jobs",
+      "published": "2026-12-28 更新",
+      "summary": "用 AI 接普通活（翻译、录入、剪辑、写作、做图），Freelancer 五类约 2200 个项目中翻译每单 18 人、录入 28 人、剪辑 33 人竞标；写明要 AI 的单（AI 视频、数字人、产品图）每单 51 人竞标。给 AI 干活：截至 12 月 28 日无界岛收录的海外远程岗位里 AI 训练类 242 个，其中 19 个写明接受中国，一般先过在线测试、不用竞标。国内标了 AI 的帖子近一半是开发岗；明确写「不要 AI」的约 2%。提醒：「免费 AI 课、包接单」多为卖课引流。"
+    },
+    {
+      "source": "新浪财经",
+      "title": "AIGC 工具扎堆爆发，普通人能靠这个搞副业吗？",
+      "url": "https://cj.sina.com.cn/articles/view/4019130018/ef8f0ea207201p7df?from=tech",
+      "published": "2026-12 收录",
+      "summary": "方正证券 2026 年 12 月年度策略：AI 应用已从 Chatbot、Copilot 进化到 Agent；2026 年 9 月国内 AI 办公月活 1.42 亿、同比增长 50.6%。环球网 12 月 28 日报道东吴证券观点：软件价值正从前端入口迁向企业 AI 执行底座。对个人的建议：别只靠调用通用工具做「倒手」活，要把它嫁接到自己原本熟悉的领域；可以做「AI 翻译官」，帮中小企业把通用工具适配进具体工作流（如客户回访智能体、库存管理模板）。"
+    },
+    {
+      "source": "bataitools",
+      "title": "Fuser：无限画布上的节点式 AI 工作流，290 个模型 + 97 个 LLM",
+      "url": "https://bataitools.com/zh/tools/fuser-studio",
+      "published": "2026-12-28 更新",
+      "summary": "面向创意工作室和代理机构的节点式画布，连接图像、视频、音频、3D 共 290 款模型与 97 款 LLM；可把成熟流程打包成团队复用的 Recipe。定价：30 天 Professional 试用 + 500 点；Indie 5 美元/月（5,000 点）、Pro 29 美元/月（25,000 点）、Teams 50 美元/月（5 万点 + 10 席位，加席位 8 美元/人）。点数永不过期、可结转，个人账户支持自带 API Key（BYOK）。"
+    },
+    {
+      "source": "tolsai AI 工具榜",
+      "title": "12 月 28 日上升趋势：Agent Reach、MoneyPrinterTurbo、last30days",
+      "url": "https://www.tolsai.com/zh/rankings/trending?page=2",
+      "published": "2026-12-28 更新",
+      "summary": "上升趋势榜：Agent Reach（开源命令行，让 AI 智能体读取和搜索 B 站、小红书、V2EX、X、YouTube 字幕，12.3 万 stars）；Hindsight（Vectorize 开源的智能体记忆系统，7.6 万 stars）；last30days（开源技能，跨 Reddit、X、YouTube、Hacker News、Polymarket 调研近 30 天动态并写简报，8.7 万 stars）；MoneyPrinterTurbo（输入主题自动生成文案、配音、素材、字幕并合成短视频，15 万 stars）；prompts.chat（开源提示词库，17.5 万 stars）。"
+    },
+    {
+      "source": "人人都是产品经理 · 新周刊",
+      "title": "凌晨 3 点工作、网传收入百万，今年最火的风口职业被吹得太狠了",
+      "url": "https://www.woshipm.com/ai/6518082.html",
+      "published": "2026-12-28 收录",
+      "summary": "AI 视频博主收入真相：百万粉账号 @猫子柒 被传靠 Prada 广告收入百万，本人说「存在很多夸大」；B 站 UP 主喵君做一集 15 分钟视频算力现金成本约 3000 元，平台积分与活动激励大体只能覆盖成本。Seedance 2.0 发布后 15 秒视频生成成本压到十几元，下半年部分场景降到一分钟几毛钱。新题材从冒头到过气可能只要一两个月；有人靠流量分成，有人转去做 AI 漫剧给人人看平台供货。"
+    },
+    {
+      "source": "人人都是产品经理",
+      "title": "送过外卖的深圳 00 后，靠一副 60 美元的 AI 眼镜在美国一年卖出 5000 万",
+      "url": "https://www.woshipm.com/chuangye/6518229.html",
+      "published": "2026-12-28 收录",
+      "summary": "深圳 AI 眼镜品牌 LUSBY（39 克、约 60 美元），创始人 2001 年出生，做过外卖、网吧前台、摄影师。靠一条美国屋顶工人第一视角视频在 TikTok 爆量，黑五期间一条链接月销售额从不足 20 万美元涨到接近 100 万美元；截至 2026 年 4 月累计卖出约 6.89 万台、GMV 435.75 万美元；据 12 月采访，TikTok 美区一年左右销售额约 5000 万元人民币，已拓展英国与东南亚。短视频日约 200-300 单，直播单场最高 1000 多单。注意隐性成本：达人佣金、广告费、海外仓、退换货与售后。"
+    },
+    {
+      "source": "AI 基础设施数据（tandiu.cn）",
+      "title": "Token 官方牌价、云端 Agent 价格与算力采购成交（12-28 更新）",
+      "url": "http://tandiu.cn/",
+      "published": "2026-12-28 09:33 更新",
+      "summary": "每日更新：93 个模型官方牌价（以混合价=输入 75%+输出 25% 折算），GPT-6.3 Astra 混合价 106.95 元/百万 Token（智力评分 61），Claude Opus 5.6 为 53.47 元，DeepSeek V4.1 Flash 为 3.51 元；56 个云端 Agent 配置与价格（Meta Muse 免费起、付费 20 美元/月起；Grok Bot 随套餐 20 美元/月起）；政府采购网 1380 条算力采购需求（977 条披露预算）、388 条成交、20 款 GPU 价格。"
+    },
+    {
+      "source": "Topcalls",
+      "title": "nocall.build：用 Claude Code 搭 AI 电话客服，日本市场 12-28 上线",
+      "url": "https://www.topcalls.ai/blog/nocall-build-ai-phone-agent-claude-code-mcp",
+      "published": "2026-12-28 发布",
+      "summary": "nocall Inc. 12 月 28 日发布 nocall.build：企业描述自己接到的电话，用支持 MCP 的 Claude Code、Cursor、Codex CLI 即可得到接电话的 AI 代理（称无需编程）。自动分配一个电话号码；每通电话有摘要、逐句转写与录音。14 天免费含 1,499 日元额度，之后电话号码 1,500 日元/30 天；接听 19.8 日元/分钟，外呼手机 49.5 日元/分钟。目前仅 B 端，个人与个体户计划 2027 年初开放。厂商引用旧产品案例：MOTA 用 AI 做提醒电话后当日取消率约从 15% 降到 5.7%（未经独立核实）。"
+    },
+    {
+      "source": "aiagentupdate",
+      "title": "Force Equals 上线跨框架 Agent 治理平台，$35/个 Agent/月起",
+      "url": "https://aiagentupdate.com/post/force-equals-enterprise-agent-governance-35-month-2026-12-28",
+      "published": "2026-12-28",
+      "summary": "Force Equals 12 月 28 日宣布跨框架智能体治理与运维平台正式可用，覆盖 Salesforce Agentforce、ServiceNow、Agent 365、LangChain、Claude 与自研框架。定价 35 美元/月/连接 Agent 起，提供免费试用 growth-metric；未披露具名客户、收入或独立测试。报道按公开价测算：连接 100 个 Agent 起步约 3,500 美元/月。分析观点：定价锚点清晰，但企业是否愿意为「治理别家 Agent」单独付费尚缺证据。"
+    },
+    {
+      "source": "Software On The Web",
+      "title": "Supercedric：住进产品里的实时语音 AI 引导，12-28 上线",
+      "url": "https://softwareontheweb.com/product/supercedric",
+      "published": "2026-12-28 上线",
+      "summary": "AI 代理 Cedric 用语音在真实产品界面一步步带新用户完成首个任务（如首次上架、预订、发薪或交易）；可从文档、帮助中心与测试账号学习，无需重写；用户可随时打断或改问。可加入 Zoom、Google Meet、Microsoft Teams，也能从 Claude、ChatGPT 等 MCP 客户端调用。每次会话有文字日志、进度与卡点，团队可看到谁走到首个关键流程。Freemium 定价。"
+    },
+    {
+      "source": "AIABUS",
+      "title": "MAO：多个编程智能体在同一画布协作，$20 买断",
+      "url": "https://www.aiabus.com/site/636.html",
+      "published": "2026-12-28 更新",
+      "summary": "MAO（Multi-Agent Orchestration）桌面应用把 Claude Code、Codex、Gemini、Grok 拉进同一画布，各自用自己账号登录；连线后两个智能体可以互相对话、派任务、回交结果（例如 Claude Code 拆任务、Codex 做实现）。每层用独立 git worktree 隔离，最后合并。Rust 编写，支持 macOS / Windows / Linux；7 天免费试用不用绑卡，之后一次性 20 美元买断。"
+    },
+    {
+      "source": "龙城公子",
+      "title": "年前能挣钱的 4 种 AI 活：PPT、视频、商品图报价拆解",
+      "url": "https://h.sjds.net/a/684131.html",
+      "published": "2026-12-28 收录",
+      "summary": "闲鱼 2026 上半年 AI 服务报告：AI PPT 与办公类订单同比增长 264%。AI 视频服务商报价：入门级 3000-8000 元/条、品牌级 1 万起、影视级 5 万起；30 秒企业宣传片基础 2000 / 专业 5000 / 旗舰 7000 元；个人实际可谈 500-1500 元/条，一条 2-3 天，按月 3-5 条。PPT 报价从闲鱼学生档 10-30 元/页到设计工作室 80-200 元/页，20 页可差 8-20 倍；建议先攒四段式模板（单份 4 小时压到 1 小时）。年货节商品图：AI 换模特 5-10 元/张、场景图 50-80 元/张、白底图优化 15-30 元/张。"
+    },
+    {
+      "source": "微信公众号 · 用 AI 如何赚到钱",
+      "title": "闲鱼 AI 服务半年成交 981 万笔，但卖家月均销售额只有 890 元",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyMjMyMzcwNA==&mid=2247484516&idx=1&sn=b6aff4b18460b57810dffcec8d7c6e63",
+      "published": "2026-12-28 收录",
+      "summary": "2026 年上半年闲鱼 AI 服务订单成交 981 万笔、500 万人在上面消费过，但卖家月平均销售额只有 890 元；2026 年 12 月闲鱼集中封禁低价引流、二道贩子等灰产。文中提到：一分钟短剧成本从 3000 元降到 300 元；国内西羊石团队靠电商视觉单与城市宣传片半年盈利 30 万；小红书头部 AI 博主「土豆人」单条图文商单预估约 10 万元、视频商单可达 30 万元；有人 399 元的 AI 课卖出 5000 份；「小猫补光灯 Pro」靠 1 元付费版冲上苹果付费榜第一。"
+    },
+    {
+      "source": "白嫖记",
+      "title": "帮小商家写商品描述和详情页：0 成本 4 步起手",
+      "url": "https://baipiaoji.com/money/ai-copywriting-service",
+      "published": "2026-12-28 核实",
+      "summary": "面向不会写卖点的本地小商家与网店：先挑 3 个真实商品，用免费工具写出详情页文案做样品；接单后固定流程——问清卖点与目标客户、让 AI 出 5 个角度、挑一个改写、校对；在闲鱼、小红书、本地商家群挂服务，前 5 单当作买评价，之后按评价涨价。成本 0 元（工具额度与商用权在 2026-12-28 核实）；提醒不接「先做后付」的活，警惕「包接单」培训。"
+    }
+  ]
+}
