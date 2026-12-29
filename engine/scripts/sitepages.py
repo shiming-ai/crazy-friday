@@ -170,7 +170,7 @@ def page_html(day, ed, it, prev_row, next_row):
   {sec("关键数据", it.get("metric"))}
   <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
   <div class="pager">{prev_html}{next_html}</div>
-  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../index.html?from=item&amp;ref={esc(date)}-{esc(it["id"])}#camp">咨询年度订阅 ¥299/年 →</a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../subscribe.html?from=item&amp;ref={esc(date)}-{esc(it["id"])}">开通年度订阅 ¥299/年 →</a></div>
 </article>
 <footer>
   <span>© Crazy Friday · AI 营每日商业情报</span>
@@ -329,7 +329,7 @@ def brief_html(day):
   <h2 class="secttl">今日看点</h2>
   <div class="picks">{picks}</div>
   {groups}
-  <div class="cta"><div><b>每天三批 · 每批 10 条商业机会</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../index.html?from=brief&amp;ref={esc(date)}#camp">咨询年度订阅 ¥299/年 →</a></div>
+  <div class="cta"><div><b>每天三批 · 每批 10 条商业机会</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../subscribe.html?from=brief&amp;ref={esc(date)}">开通年度订阅 ¥299/年 →</a></div>
 </main>
 <footer style="max-width:760px;margin:0 auto;padding:0 18px 40px">
   <span>© Crazy Friday · 每日商业情报</span>
@@ -368,6 +368,7 @@ def build(all_rows):
     # sitemap / robots
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     urls = [f"<url><loc>{BASE}</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>"]
+    urls.append(f"<url><loc>{BASE}subscribe.html</loc><lastmod>{today}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>")
     for d in sorted(brief_days, reverse=True):
         urls.append(f"<url><loc>{BASE}brief/{d}.html</loc><lastmod>{d}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>")
     for day, ed, it in rows:

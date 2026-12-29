@@ -8,6 +8,7 @@
   serverchan Server酱（微信）    sendkey
   pushplus   PushPlus（微信）    token
   email      邮件 SMTP           host/port/user/password/to
+  ntfy       ntfy 公开频道        topic（免注册，手机 App / 网页 / RSS 直接订阅）
 
 用法：
   python3 scripts/notify.py --date 2026-12-29 --slot am --dry-run   # 只生成并打印消息 + 写摘要
@@ -20,6 +21,7 @@ import hmac
 import base64
 import json
 import os
+import re
 import smtplib
 import ssl
 import sys
@@ -66,6 +68,7 @@ def load_config():
             "user": os.environ.get("SMTP_USER"), "password": os.environ.get("SMTP_PASS"),
             "to": os.environ.get("SMTP_TO"), "ssl": os.environ.get("SMTP_SSL"),
         },
+        "ntfy": {"topic": os.environ.get("NTFY_TOPIC"), "server": os.environ.get("NTFY_SERVER")},
     }
     for name, vals in env_map.items():
         vals = {k: v for k, v in vals.items() if v}
@@ -309,9 +312,33 @@ def send_email(c, title, md, txt, html):
     return "ok"
 
 
+def send_ntfy(c, title, md, txt, html):
+    """ntfy 公开频道：POST JSON 到 https://ntfy.sh，手机 App / 网页 / RSS 均可订阅。"""
+    server = (c.get("server") or "https://ntfy.sh").rstrip("/")
+    topic = c["topic"]
+    msg = txt
+    if len(msg.encode("utf-8")) > 3600:
+        msg = msg.encode("utf-8")[:3400].decode("utf-8", "ignore").rsplit("\n", 1)[0] + "\n…（全文见今日简报）"
+    m = re.search(r'href="([^"]*/brief/[^"]+)"', html or "")
+    payload = {
+        "topic": topic, "title": title, "message": msg,
+        "priority": c.get("priority", 3), "tags": c.get("tags", ["newspaper"]),
+        "click": m.group(1) if m else (c.get("click") or DEFAULT_SITE),
+    }
+    req = urllib.request.Request(server, data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+                                 headers={"Content-Type": "application/json; charset=utf-8",
+                                          "User-Agent": "AIyingNotify/1.0"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        body = json.loads(r.read().decode("utf-8", "replace"))
+    if not body.get("id"):
+        raise RuntimeError(f"ntfy bad response: {str(body)[:120]}")
+    return "ok"
+
+
 SENDERS = {
     "wecom": send_wecom, "feishu": send_feishu, "dingtalk": send_dingtalk,
     "serverchan": send_serverchan, "pushplus": send_pushplus, "email": send_email,
+    "ntfy": send_ntfy,
 }
 
 
@@ -400,11 +427,14 @@ def main():
     cfg = load_config()
     if args.test:
         title = "AI营推送测试"
-        md = f"### AI营推送测试\n\n通道已打通，{datetime.now().strftime('%m-%d %H:%M')} 起每批情报发布后会自动推送 Top3。\n\n[打开情报页]({home_url(cfg, radar.now_cn().strftime('%Y-%m-%d'), 'am')})"
+        home = home_url(cfg, radar.now_cn().strftime("%Y-%m-%d"), "am")
+        when_ = datetime.now().strftime("%m-%d %H:%M")
+        txt = f"通道已打通，{when_} 起每批情报发布后会自动推送 Top3。\n打开情报页：{home}"
+        md = f"### AI营推送测试\n\n通道已打通，{when_} 起每批情报发布后会自动推送 Top3。\n\n[打开情报页]({home})"
         if not cfg.get("channels"):
             print("[notify] 尚未配置任何通道（config/push.json 或环境变量）")
             return 1
-        res = send_all(cfg, title, md, md, f"<p>{md}</p>")
+        res = send_all(cfg, title, md, txt, f"<p>{txt}</p>")
         print(json.dumps(res, ensure_ascii=False, indent=1))
         return 0 if all(v.get("ok") for v in res.values()) else 1
 
