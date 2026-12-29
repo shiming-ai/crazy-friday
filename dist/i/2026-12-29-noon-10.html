@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>机器人开发者用宇树开源灵巧手技能承接遥操演示部署单 · AI营情报</title>
+<meta name="description" content="不囤机器人硬件，向已有设备的团队出售部署和演示服务。">
+<link rel="canonical" href="https://shiming-ai.github.io/crazy-friday/i/2026-12-29-noon-10.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crazy Friday · AI营">
+<meta property="og:title" content="机器人开发者用宇树开源灵巧手技能承接遥操演示部署单">
+<meta property="og:description" content="不囤机器人硬件，向已有设备的团队出售部署和演示服务。">
+<meta property="og:url" content="https://shiming-ai.github.io/crazy-friday/i/2026-12-29-noon-10.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../friday.svg">
+<link rel="alternate" type="application/rss+xml" title="AI营每日情报" href="../feed.xml">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8bf3c1;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
+.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em}
+.top .brand img{width:26px;height:24px}
+.top .back{font-size:13px;color:#a8c4b9;padding:8px 0}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:#84a89b;font-size:12.5px;letter-spacing:.02em}
+.crumb b{color:#8bf3c1;font-weight:600}
+h1{font-size:clamp(25px,4.4vw,36px);line-height:1.24;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:17px;line-height:1.65;color:#cfe0d8;margin:0 0 6px}
+.source{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;font-size:13px;color:#8bf3c1;word-break:break-all}
+.sec{margin-top:22px;padding-top:18px;border-top:1px solid #182520}
+.sec h2{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#79d7ae;margin:0 0 7px}
+.sec p{margin:0;font-size:16px;line-height:1.78;color:#d3e0d9}
+.sec.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sec.two>div+div{padding-left:18px;border-left:1px solid #182520}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.clean li{font-size:15.5px;line-height:1.65;color:#d3e0d9}
+ul.tools li b{color:#fff;font-weight:650}
+ul.tools code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8fd8b8;background:#0b1310;border:1px solid #1d2f28;padding:2px 6px;border-radius:6px;margin:0 4px;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid #22362e;border-radius:999px;background:#0b1310;color:#c1e3d5}
+ol.steps{margin:0;padding-left:21px}
+ol.steps li{font-size:16px;line-height:1.75;color:#d3e0d9;margin:6px 0;padding-left:3px}
+ol.steps li::marker{color:#7fd9b0;font-weight:700}
+.score{margin-top:24px;padding:14px 16px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;color:#93aba1;font-size:12.5px;line-height:1.65}
+.score b{color:#8bf3c1}
+.pager{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;min-width:0;display:block;padding:13px 15px;border:1px solid #1f302a;border-radius:14px;background:#0b1210;color:#d7e7df;font-size:13.5px;line-height:1.5}
+.pager a small{display:block;color:#7f9a8f;font-size:11.5px;margin-bottom:3px;letter-spacing:.04em}
+.pager a:hover{border-color:#356453;text-decoration:none}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;padding:18px;border:1px solid #1f3a30;border-radius:16px;background:linear-gradient(140deg,#0e1a16,#0a100e)}
+.cta b{display:block;font-size:16px;color:#f2faf6}
+.cta span{font-size:13px;color:#9bb5aa}
+.cta a{flex:none;padding:11px 15px;border-radius:11px;background:#8bf0be;color:#06130d;font-weight:700;font-size:14px}
+.cta a:hover{text-decoration:none;background:#a6ffd2}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:640px){
+  main{padding:20px 15px 44px}
+  .lead{font-size:16px}
+  .sec p,ol.steps li{font-size:15.5px}
+  .sec.two{grid-template-columns:1fr;gap:14px}
+  .sec.two>div+div{padding-left:0;border-left:0;border-top:1px solid #182520;padding-top:14px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "机器人开发者用宇树开源灵巧手技能承接遥操演示部署单", "description": "不囤机器人硬件，向已有设备的团队出售部署和演示服务。", "datePublished": "2026-12-29T12:35:10+08:00", "dateModified": "2026-12-29T12:35:10+08:00", "inLanguage": "zh-CN", "articleSection": "工具新品", "author": {"@type": "Organization", "name": "Crazy Friday · AI营"}, "publisher": {"@type": "Organization", "name": "Crazy Friday"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://shiming-ai.github.io/crazy-friday/i/2026-12-29-noon-10.html"}, "isPartOf": {"@type": "WebSite", "name": "Crazy Friday · AI营", "url": "https://shiming-ai.github.io/crazy-friday/"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><img src="../friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="../index.html?date=2026-12-29&amp;slot=noon#studio26">← 回到 AI 营情报</a>
+</header>
+<main>
+<article>
+  <div class="crumb"><span>12.29 午报 12:30</span><span>·</span><b>工具新品</b><span>·</span><span>AI营评分 8.3</span></div>
+  <h1>机器人开发者用宇树开源灵巧手技能承接遥操演示部署单</h1>
+  <p class="lead">不囤机器人硬件，向已有设备的团队出售部署和演示服务。</p>
+  <div class="sec"><h2>发生了什么</h2><p>12月28日，宇树科技宣布全开源Unitree Dex5-S Pen Spin与Unitree Dex5-S Vision Teleop转笔和视觉遥操技能。其中，转笔技能基于SuperMimic的可微世界模型与强化学习，视觉遥操无需穿戴设备，普通相机即可实时驱动22个自由度。</p><a class="source" href="https://www.ithome.com/1/048/648.htm" target="_blank" rel="noopener noreferrer">IT之家 · Mon, 28 Dec 2026 · 查看原始来源 ↗</a></div>
+  <div class="sec"><h2>信息差与商业价值</h2><p>开源技能可以成为技术接单的起点，但开源发布不等于客户已经完成环境配置、设备校准和现场演示。可测试的机会是面向已有对应硬件的团队，出售兼容性检查、远程部署、操作培训和演示验收服务，避免个人先行采购机器人。</p></div>
+  <div class="sec"><h2>目标客户与真实需求</h2><p>已有Unitree Dex5-S设备、准备开展灵巧操作实验或展示的高校实验室、机器人培训团队和设备展示团队。重点验证其是否因缺少调试人员、演示准备时间有限而愿意外包部署。</p></div>
+  <div class="sec"><h2>工具与入口</h2><ul class="clean tools"><li><b>Unitree Dex5-S Vision Teleop</b> <code>平台内搜索：Unitree Dex5-S Vision Teleop</code> — 核对视觉遥操项目的运行要求，作为首个远程部署服务的交付对象。</li><li><b>Unitree Dex5-S Pen Spin</b> <code>平台内搜索：Unitree Dex5-S Pen Spin</code> — 查阅转笔技能的学习与验证要求，判断是否适合另行承接演示项目。</li><li><b>SuperMimic</b> <code>平台内搜索：SuperMimic</code> — 了解转笔技能所采用的技术路径，区分现有技能部署与重新训练的工作边界。</li></ul></div>
+  <div class="sec two"><div><h2>启动成本</h2><p>建议以0元新增硬件预算启动，限定客户提供兼容设备和计算环境；如需额外算力或现场服务，先核算再报价。</p></div><div><h2>上手时间</h2><p>预计半天完成项目资料核查和首轮客户沟通，实际部署时间待设备兼容性确认。 · 专业</p></div></div>
+  <div class="sec"><h2>可测试的收费方式</h2><p>建议试报价299元/次远程环境诊断，交付兼容性检查表和部署方案；通过诊断后报价1999元/套视觉遥操部署，含环境配置、校准指导、演示录像及操作文档，不含硬件采购和模型重新训练。</p></div>
+  <div class="sec"><h2>获客渠道</h2><ul class="chips"><li>OSCHINA：搜索“灵巧手”“机器人遥操”“具身智能”，向公开寻求项目部署帮助的开发者提供诊断清单。</li><li>国内高校实验室公开平台：搜索“宇树灵巧手”“Dex5-S”“机器人操作”，通过公开项目联系方式向已有设备的课题组发送服务说明。</li><li>国内电商平台：搜索“宇树灵巧手”“机器人教学设备”，联系设备经销商测试售后部署服务合作。</li></ul></div>
+  <div class="sec"><h2>今天就能做</h2><ol class="steps"><li>搜索两项技能的完整英文名称，30分钟内整理官方项目入口、许可条款及待确认的运行条件。</li><li>制作设备调查表，要求客户确认灵巧手型号、相机、计算环境和预期演示动作。</li><li>编写视觉遥操验收清单，将设备连接、动作响应、校准过程和操作文档分别列为交付项目。</li><li>联系已有对应硬件的实验室或经销商，发送检查表并测试299元远程诊断报价。</li><li>确认客户授权、设备兼容性和现场安全条件后，再约定部署范围及验收方式。</li></ol></div>
+  <div class="sec"><h2>风险与验证</h2><p>风险是开源项目的实际许可、设备依赖和部署难度尚未核实，普通相机支持也不意味着任意环境都能稳定运行。最小验证方法是先核查项目许可和运行文档，再找一家已有设备的客户开展付费诊断；未完成兼容性验证前，不采购硬件、不承诺转笔成功率，真机测试须由客户现场人员负责安全停机。</p></div>
+  <div class="sec"><h2>关键数据</h2><p>宇树科技宣布开源转笔与视觉遥操两项技能；视觉遥操支持普通相机实时驱动22个自由度。</p></div>
+  <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
+  <div class="pager"><a href="2026-12-29-am-01.html"><small>← 上一条</small>海外求职者用智能体提前找岗位，个人可做职位订阅服务</a><a href="2026-12-29-noon-09.html"><small>下一条 →</small>个人接单者用生成式人工智能为直播商家定制带货话术包</a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../index.html?from=item&amp;ref=2026-12-29-noon-10#camp">咨询年度订阅 ¥299/年 →</a></div>
+</article>
+<footer>
+  <span>© Crazy Friday · AI 营每日商业情报</span>
+  <a href="../index.html?from=item&amp;ref=2026-12-29-noon-10#contact43">联系时铭 →</a>
+</footer>
+</main>
+</body>
+</html>

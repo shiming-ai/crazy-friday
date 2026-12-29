@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:11:35+00:00",
+ "updated": "2026-12-29T04:30:04+00:00",
  "items": [
   {
    "source": "Product Hunt",
@@ -2298,83 +2298,1018 @@
     "titleMatch": 1.0,
     "checkedAt": "2026-12-28T20:11:39+00:00"
    }
+  },
+  {
+   "source": "TechCrunch",
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "published": "Mon, 28 Dec 2026 22:30:28 +0000",
+   "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+   "collected": "2026-12-29",
+   "tkey": "5cf9cade70cf",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "pageTitle": "AI's gift to workers in 2027 could be more security holes to patch | TechCrunch",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:40+00:00"
+   }
+  },
+  {
+   "source": "TechCrunch",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "published": "Mon, 28 Dec 2026 20:33:01 +0000",
+   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "collected": "2026-12-29",
+   "tkey": "da2d8eb640a4",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "pageTitle": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 | TechCrunch",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:42+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "方源资本收购精品咖啡品牌「M Stand」，估值约25亿元｜独家",
+   "link": "https://36kr.com/p/4132645008107012?f=rss",
+   "published": "2026-12-29 10:10:02  +0800",
+   "summary": "作者｜任彩茹 钟艺璇 编辑｜乔芊 36氪从多个独立信源处获悉，精品咖啡品牌「M Stand」被方源资本收购，估值约25亿元，易凯资本担任独家财务顾问。收购后，方源资本将会持有M Stand 60%的股权。据36氪了解，2026年，M Stand的营收约20亿元，净利润接近2亿元。以此计算，这笔交易的市盈率近15倍。 这是继博裕资本收购星巴克中国控股权、大钲资本收购蓝瓶咖啡之后，又一家颇具规模的咖啡品牌被收购的案例。 一位接近交易的人士告诉36氪，这笔交易吸引了多家私募股权投资机构参与竞购。据36氪了解，M Stand一度收到多份投资意向书（TS），大钲也曾考虑，方源资本、中信资本和IDG进入最后竞争，最终由方源资本达成收购。 方源资本成立于2007年，总部位于中国香港，消费是其重点投资领域之一。过去，方源资本曾",
+   "collected": "2026-12-29",
+   "tkey": "b18c194bc6fa",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/p/4132645008107012?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-29T04:30:39+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "前大疆团队创业做氮气饮品机，曾获李泽湘投资，产品已量产交付｜硬氪首发",
+   "link": "https://36kr.com/p/4107659205314056?f=rss",
+   "published": "2026-12-29 10:00:00  +0800",
+   "summary": "作者｜黄楠 编辑｜袁斯来 硬氪获悉，科技饮品设备公司「XBREW极萃创新」近日完成数千万元新一轮融资，投资方包括松禾资本、乐普控股、XbotPark机器人宁波基地、Marswalk Capital。资金将主要用于核心气液混合技术的持续迭代、多功能氮气套件的产品矩阵扩充，以及全球化渠道的搭建与量产交付。 此前，公司已连续完成两轮早期融资，投资方包括深科创、源点科创基金、清水湾二期创投基金、松禾资本等。 XBREW极萃创新成立于2023年，团队核心成员来自大疆与Breville（铂富），在机器人控制、流体动力学、消费硬件工程化领域拥有跨领域复合经验。公司致力于从物理底层技术出发，将工业级气体分离和和吧台饮品系统方案微型化至桌面级设备，依托变压吸附（PSA）制氮与流体力学技术，面向家庭与商用吧台，提供零耗材氮气饮品制",
+   "collected": "2026-12-29",
+   "tkey": "a8a1a1b53bbb",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/p/4107659205314056?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-29T04:30:39+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "8点1氪丨中国境内发现针对人工智能开发环境的木马病毒；“羊了个羊”成被执行人，官方回应；人工智能法草案提请全国人大常委会初次审议",
+   "link": "https://36kr.com/p/4132535926433283?f=rss",
+   "published": "2026-12-29 07:53:07  +0800",
+   "summary": "今日热点导览 大疆竞业纠纷仲裁结果出炉，裁决三名前员工支付违约金 从开源授权到内容访问，多家公司对Anthropic设限 谷歌Gemini加密码学护栏，禁止用Gemini破解密码系统 泄密、违规做求职辅导，字节跳动三季度辞退86名员工 OpenAI���季度营收增长放缓，表现落后内部预期 TOP3大新闻 中国境内发现针对人工智能开发环境的木马病毒 近日，国家计算机病毒应急处理中心和计算机病毒防治技术国家工程实验室依托国家计算机病毒协同分析平台在中国境内发现针对Windows平台人工智能开发环境的木马病毒，该木马病毒伪装成Windows系统服务隐藏在操作系统后台长期驻留，不仅利用本机的CPU和GPU算力恶意“挖矿”，还意图窃取用户的人工智能编程助手以及用户浏览器中存储的登录凭据，可能造成用户个人和所在单位敏感信息",
+   "collected": "2026-12-29",
+   "tkey": "c0e24e6d5966",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/p/4132535926433283?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-29T04:30:40+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "摩尔线程推出具身智能全栈平台并成立伙伴联盟",
+   "link": "https://36kr.com/newsflashes/4132782760027653?f=rss",
+   "published": "2026-12-29 12:17:49  +0800",
+   "summary": "12月29日，摩尔线程在MDC 2026上推出面向物理AI打造的具身智能全栈平台MT LambdaX，打通仿真、训练与部署全流程，以“一个平台、一站开发、一键部署”推动物理AI发展。同时，摩尔线程发起成立“LambdaX 伙伴联盟”。发布会现场，搭载MTT E300 AI模组的人形机器人登台互动，依托“云端S5000训练+端侧E300部署”，展示了全身运动控制模型Anchor 1的端侧落地能力。（证券时报）",
+   "collected": "2026-12-29",
+   "tkey": "ec61f2debe79",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/newsflashes/4132782760027653?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-29T04:30:39+00:00"
+   }
+  },
+  {
+   "source": "Hacker News · Agent",
+   "title": "Show HN: AntiTox Code VS Code extension is live: AI coding agents in your editor",
+   "link": "https://github.com/Spidertox-Labs/Antitox-vscode-extension",
+   "published": "2026-12-29T04:15:03Z",
+   "summary": "1 points · 0 comments · AntiTox Code (formerly Intelli AI) VS Code extension is now live on the Marketplace. Claude Code, Codex, OpenCode and Antigravity inside VS Code with a real Linux terminal, phone connect to continue chats live, Windows/Mac/Linux, free and open source. Website: https://antitox-code.pages.dev",
+   "collected": "2026-12-29",
+   "tkey": "3ee8f201437e",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://github.com/Spidertox-Labs/Antitox-vscode-extension",
+    "pageTitle": "GitHub - Spidertox-Labs/Antitox-vscode-extension: AntiTox Code for VS Code (formerly Intelli) — Antigravity, Claude Code, Codex & OpenCode chat sidebar + Connect to Phone pairing. · GitHub",
+    "titleMatch": 0.33,
+    "checkedAt": "2026-12-29T04:30:40+00:00"
+   }
+  },
+  {
+   "source": "OSCHINA",
+   "title": "DeepSeek 研究员刘胜与：明年 AI 将强到无法想象，而我不会“大睡”",
+   "link": "https://www.oschina.net/news/504607",
+   "published": "Tue, 29 Dec 2026 11:49:50 +0800",
+   "summary": "12 月 27 日晚，DeepSeek 算子研究员刘胜与发布了他的 2026 年终总结长文。距他 9 月那篇爆文《我不得不把才华埋葬在昨天》三个多月。这一篇回顾了同一件事的下半段：他正在亲手训练模型，接手自己最擅长的工作。 上半年，他的算子编写水平接近顶峰。他负责 DeepSeek 内部英伟达平台上的 Core Attention 算子，为华为平台...",
+   "collected": "2026-12-29",
+   "tkey": "543a7718f504",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.oschina.net/news/504607",
+    "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
+    "titleMatch": 0.0,
+    "checkedAt": "2026-12-29T04:30:38+00:00"
+   }
+  },
+  {
+   "source": "OSCHINA",
+   "title": "DevForge 0.2.0 正式发布：12 种语言、插件市场、Jupyter 与远程开发全面升级",
+   "link": "https://www.oschina.net/news/504604",
+   "published": "Tue, 29 Dec 2026 10:41:02 +0800",
+   "summary": "DevForge 0.2.0 正式发布：新增 12 种语言支持、插件市场、Jupyter 笔记本和远程开发，并大幅扩充 AI Agent、Git、数据库与中间件能力。Ultimate 许可证可免费申请 1 年。 大家好，DevForge 0.2.0 正式发布。 这次更新不仅新增了 12 种语言支持、插件市场、Jupyter 笔记本和远程开发，还大幅扩充了 AI Agent、Git、数据库...",
+   "collected": "2026-12-29",
+   "tkey": "bc0f5dcfa6db",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.oschina.net/news/504604",
+    "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
+    "titleMatch": 0.05,
+    "checkedAt": "2026-12-29T04:30:38+00:00"
+   }
+  },
+  {
+   "source": "OSCHINA",
+   "title": "开源跨平台 Markdown 编辑器 FinchMark 发布：主打低门槛编辑与 .mdz 图片打包",
+   "link": "https://www.oschina.net/news/504603",
+   "published": "Tue, 29 Dec 2026 10:27:02 +0800",
+   "summary": "跨平台 Markdown 编辑器 FinchMark 近日发布，支持 Windows、macOS 与 Linux，采用 MIT 开源协议，定位介于记事本与 Word 之间，致力于让 Markdown 更容易编辑。 在 Typora、MarkText、Obsidian、Notion 等工具与办公套件已相当成熟的背景下，FinchMark 不追求“大而全”的替代，而是围绕两个核心问题展开： 降低 Markdo...",
+   "collected": "2026-12-29",
+   "tkey": "f75b9a4e6c74",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.oschina.net/news/504603",
+    "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
+    "titleMatch": 0.04,
+    "checkedAt": "2026-12-29T04:30:37+00:00"
+   }
+  },
+  {
+   "source": "OSCHINA",
+   "title": "JeeSite V5.20.1 发布，大量的体验优化，性能提升，让操作更丝滑",
+   "link": "https://www.oschina.net/news/504601",
+   "published": "Tue, 29 Dec 2026 09:45:28 +0800",
+   "summary": "AI 智能 新增 AI IDE AGENTS.md 前端和后端辅助开发规则 新增 AI 对话列表 和 消息列表 分页显示，滚动到底部 和 滚动到顶部 自动加载 优化 AI 智能体 切换模型时仅更新模型字段，不牵动工具、MCP、向量库等关联表 优化 AI 智能体 去掉一些重复的权限校验，都在服务层统一校验 优化 AI 智能体 对话消息，避免空消息闪现，...",
+   "collected": "2026-12-29",
+   "tkey": "3d8385ad98c9",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.oschina.net/news/504601",
+    "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
+    "titleMatch": 0.0,
+    "checkedAt": "2026-12-29T04:30:37+00:00"
+   }
+  },
+  {
+   "source": "OSCHINA",
+   "title": "ObjectStack 开源：基于 TypeScript 元数据的可执行业务本体协议与运行时框架",
+   "link": "https://www.oschina.net/news/504600",
+   "published": "Tue, 29 Dec 2026 09:27:07 +0800",
+   "summary": "ObjectStack 是一个基于 TypeScript 的开源协议与运行时框架，主打“可执行业务本体（Executable Business Ontology）”理念。该项目旨在解决 AI 编程时代企业级应用开发中的代码碎片化与运行时静默故障问题：开发者或 Coding Agent 只需编写强类型的元数据定义，底层运行时即可自动派生数据库表、REST 与实时接口、前端...",
+   "collected": "2026-12-29",
+   "tkey": "87201d5fe0d5",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.oschina.net/news/504600",
+    "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
+    "titleMatch": 0.04,
+    "checkedAt": "2026-12-29T04:30:38+00:00"
+   }
+  },
+  {
+   "source": "爱范儿",
+   "title": "早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架",
+   "link": "https://www.ifanr.com/1705017?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "Tue, 29 Dec 2026 00:41:46 +0000",
+   "summary": "· 消息称英伟达重组 AI 芯片测试团队 · 追觅最高 6000 万美元贷款获批，仍待签约 · 小鹏成立芯片公司极睿智芯，首批合作瞄准 L4 级重载运输 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "collected": "2026-12-29",
+   "tkey": "114b754cd038",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ifanr.com/1705017?utm_source=rss&utm_medium=rss&utm_campaign",
+    "pageTitle": "早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架 | 爱范儿",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:39+00:00"
+   }
+  },
+  {
+   "source": "Hacker News · Claude",
+   "title": "Show HN: Vortex / Go (faster than rust)",
+   "link": "https://fclairamb.github.io/vortex-go/rust.html",
+   "published": "2026-12-28T23:58:03Z",
+   "summary": "2 points · 0 comments · I (more like claude) made this vortex format implementation in Go and in my benchmark it's faster than the rust one. Would anyone be interested ? It's obviously a lot faster than the parquet-go implementation. Most of the optimization work was initially done by Fable 5.2. Opus 5.6 made a much better job in my book.",
+   "collected": "2026-12-29",
+   "tkey": "a1c130936fad",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://fclairamb.github.io/vortex-go/rust.html",
+    "pageTitle": "Versus the Rust implementation - vortex-go",
+    "titleMatch": 0.4,
+    "checkedAt": "2026-12-29T04:30:40+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "MTT E300 装入人形机器人，摩尔线程推出具身智能全栈平台 MT LambdaX",
+   "link": "https://www.ithome.com/1/049/001.htm",
+   "published": "Tue, 29 Dec 2026 04:13:43 GMT",
+   "summary": "IT之家 12 月 29 日现场消息，在今天（29 日）上午的 MDC 2026 活动中，摩尔线程正式推出面向物理 AI 打造的具身智能全栈平台 MT LambdaX，打通仿真、训练与部署全流程，以“一个平台、一站开发、一键部署”推动物理 AI 发展。同时，摩尔线程发起成立“LambdaX 伙伴联盟”，将共建国产物理 AI 生态。 发布会现场， 搭载 MTT E300 AI 模组 的人形机器人登台互动。该机器人依托“云端 S5000 训练 + 端侧 E300 部署”，展示了全身运动控制模型 Anchor 1 的端侧落地能力。 IT之家查询获悉，MTT E300 是基于摩尔线程长江 SoC 平台构建的一体化 AI 推理与视频智能分析解决方案，专为端侧计算场景设计。该平台集成了 8 核高性能 ARM CPU、MT ",
+   "collected": "2026-12-29",
+   "tkey": "3da139d7a9bc",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/001.htm",
+    "pageTitle": "MTT E300 装入人形机器人，摩尔线程推出具身智能全栈平台 MT LambdaX - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:38+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "“令人失望”：曝三星 Galaxy S27 Ultra 手机 3 倍变焦 AI 味太重",
+   "link": "https://www.ithome.com/1/048/977.htm",
+   "published": "Tue, 29 Dec 2026 03:58:09 GMT",
+   "summary": "IT之家 12 月 29 日消息，消息源 @i冰宇宙 今天（12 月 29 日）在 X 平台发布推文， 对三星 Galaxy S27 Ultra 的 3 倍成像表现表达不满，称其“令人失望”。 他指出，这款手机的 3 倍画面由 HP6 主摄通过数码变焦实现，成像出现涂抹感、过度锐化和明显噪点。细节部分处理痕迹较重，纹理近乎“AI 生成”，整体观感不自然。 IT之家曾于 11 月 24 日报道，三星将调整 Galaxy S27 Ultra 旗舰手机的后置影像配置，不仅将取消 3 倍长焦镜头，还会移除激光对焦模块。 根据 Android Authority 媒体报道，三星 Galaxy S27 Ultra 主摄将采用 2 亿像素的 ISOCELL HP6 传感器，是基于三星 HPC 的定制版。 此外科技媒体 Sam",
+   "collected": "2026-12-29",
+   "tkey": "c3104e77f022",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/977.htm",
+    "pageTitle": "“令人失望”：曝三星 Galaxy S27 Ultra 手机 3 倍变焦 AI 味太重 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:38+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "摩尔线程 MUSA 6 全栈软硬件一体化解决方案发布，国内首发支持 Windows 和 WSL",
+   "link": "https://www.ithome.com/1/048/967.htm",
+   "published": "Tue, 29 Dec 2026 03:51:14 GMT",
+   "summary": "IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程 MUSA 6 全栈软硬件一体化解决方案正式发布。 IT之家注：MUSA（Meta-computing Unified System Architecture）是摩尔线程于 2022 年 3 月推出的全功能 GPU 计算加速统一系统架构，涵盖从芯片指令集到软件运行库的全栈技术体系。 MUSA 6 宣称覆盖了全栈软件、全场景和全规模， 是国内首个支持 Windows 和 WSL 的 GPU 计算套件 ，可以连通 Windows、Linux、Android 等生态系统组合。 MUSA 6 支持跨框架虚拟指令集 MTX、支持 Triton / TileLang 等主流算子 DSL 与高性能数学 /",
+   "collected": "2026-12-29",
+   "tkey": "36213906cc16",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/967.htm",
+    "pageTitle": "摩尔线程 MUSA 6 全栈软硬件一体化解决方案发布，国内首发支持 Windows 和 WSL - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:38+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "摩尔线程新品两连发：“发烧级 PC”MTT Gaming Monster、超级智能工作站 MTT Token Studio",
+   "link": "https://www.ithome.com/1/048/941.htm",
+   "published": "Tue, 29 Dec 2026 03:33:47 GMT",
+   "summary": "IT之家 12 月 29 日现场消息，在今天（29 日）上午的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）活动中，摩尔线程正式发布“为玩家而生的发烧级 PC”MTT Gaming Monster 和超级智能工作站 MTT Token Studio。 根据介绍，MTT Gaming Monster 采用 3D 环绕高透 + 悬浮设计，采用全新散热架构，可兼顾游戏和 AI 计算的需求。官方更称，其拥有“顶级配置”。 IT之家从现场获悉，超级智能工作站 MTT Token Studio 采用全栈一体水冷架构，拥有“桌面级”紧凑机身，支持 本地部署千亿级模型 ，OS 广泛支持 AI 推理 + 专业渲染。 在这次发布会上亮相的面向个人智算时代的显卡新品 —— MTT S180 定位第四代 GPU，宣称",
+   "collected": "2026-12-29",
+   "tkey": "19373dbd963a",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/941.htm",
+    "pageTitle": "摩尔线程新品两连发：“发烧级 PC”MTT Gaming Monster、超级智能工作站 MTT Token Studio - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:38+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "蚂蚁灵波完成 60 亿元 A 轮融资，加速具身原生基础模型研发、商业化落地",
+   "link": "https://www.ithome.com/1/048/937.htm",
+   "published": "Tue, 29 Dec 2026 03:22:14 GMT",
+   "summary": "IT之家 12 月 29 日消息，蚂蚁灵波科技今日宣布完成 60 亿元 A 轮融资，20 余家产业和财务投资机构参投， 本轮融资资金将主要用于具身原生基础模型研发以及商业化落地 。 蚂蚁灵波将持续推进具身基础模型研发，公司已围绕物理原生模态，及高效动作模型取得阶段性成果，逐步构建起从感知、预测到执行的机器人能力闭环。公司在具身智能的原生多模态模型训练，以及覆盖端、边、云的全链路基础设施建设方面，也取得了新的进展。 商业化方面，蚂蚁灵波正与钛虎、乐聚等机器人本体厂商，德迩象网、德马科技、数智启航、弈人科技等行业解决方案及二次开发集成商，落地具身智能在工业上下料、线束整理、物流包裹分拣、生活服务等场景的应用。 IT之家从蚂蚁灵波科技公众号获悉，参与本次 A 轮融资的投资机构超过 20 家，包括：中国电信人工智能基金",
+   "collected": "2026-12-29",
+   "tkey": "30b7bef7eaf4",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/937.htm",
+    "pageTitle": "蚂蚁灵波完成 60 亿元 A 轮融资，加速具身原生基础模型研发、商业化落地 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:38+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "96GB 超大显存！摩尔线程 MTT S180 全功能显卡发布，3A 游戏大作全部畅玩",
+   "link": "https://www.ithome.com/1/048/936.htm",
+   "published": "Tue, 29 Dec 2026 03:20:53 GMT",
+   "summary": "IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程发布了面向个人智算时代的显卡新品 —— MTT S180 。 MTT S180 定位第四代 GPU，宣称是智能时代首款全功能 GPU， 拥有 96GB 超大显存 。 MTT S180 支持前沿大模型本地 AI、专业设计与仿真、3A 游戏体验，渲染算力可达 57.6 TFLOPS，稠密 AI 算力可达 920 TFLOPS，显存带宽可达 920GB/s。 MTT S180 完整支持主流图形 API，外壳采用一体式铝合金全框，搭配 VC + 多热管复合散热系统。 摩尔线程宣称将 MTT S180 的 全部指令集重新改写了一遍 ，执行和渲染计算效率大幅提升；配备统一任务引擎，能够把计算、存储、仿真",
+   "collected": "2026-12-29",
+   "tkey": "1bec36ddc534",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/936.htm",
+    "pageTitle": "96GB 超大显存！摩尔线程 MTT S180 全功能显卡发布，3A 游戏大作全部畅玩 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:38+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS",
+   "link": "https://www.ithome.com/1/048/933.htm",
+   "published": "Tue, 29 Dec 2026 03:09:46 GMT",
+   "summary": "IT之家 12 月 29 日现场消息，摩尔线程今日召开 MUSA 开发者大会 · 2026（MDC 2026），现场发布 MTT C256 超节点， 该产品主打 10 万亿参数模型训推 ，是 AI 工厂的算力底座。 据介绍，MTT C256 超节点由 256 颗 MTT S6000 组成，面向 10 万亿级大模型训练与高并发云端推理。 AI 算力可达 610 PFLOPS 。 IT之家从发布会现场了解到，MTT C256 超节点拥有 8192 根高速铜缆、112 Gbps 互联，支撑 256 芯高带宽低延迟协同通信。显存统一编址为 37TB，聚合显存带宽可达 1024 TB/s，GPU-to-GPU 通信总带宽为 315 TB/s。 性能方面，该产品在 Kimi K3.1 Pro 模型的训练性能超越“国际旗舰”",
+   "collected": "2026-12-29",
+   "tkey": "0085c27ed47e",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/933.htm",
+    "pageTitle": "AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:38+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "摩尔线程 MTT T1000 数据中心级 AI 推理 GPU 发布：192GB 显存，还有 32 卡互联超节点",
+   "link": "https://www.ithome.com/1/048/915.htm",
+   "published": "Tue, 29 Dec 2026 02:54:52 GMT",
+   "summary": "IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中， 摩尔线程 MTT T1000 数据中心级 AI 推理 GPU 正式发布。 MTT T1000 支持原生 FP4 精度， 搭载 192GB 大显存，宣称可单卡支撑全场景 AI 应用 。“一般的中小企业，可能买一张卡就可以完成推理。” IT之家在大会现场获悉，对于需要更强推理能力的企业，摩尔线程为其打造了 MTT C32 超节点 ，可以放置最多 32 张 MTT T1000 推理卡，AI 算力可达 28 PFLOPS。 MTT C32 超节点宣称单卡吞吐超越国际主流 30%，视频生成性能达国际主流 3.5 倍。",
+   "collected": "2026-12-29",
+   "tkey": "7ce46fa1ded6",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/915.htm",
+    "pageTitle": "摩尔线程 MTT T1000 数据中心级 AI 推理 GPU 发布：192GB 显存，还有 32 卡互联超节点 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:38+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布",
+   "link": "https://www.ithome.com/1/048/908.htm",
+   "published": "Tue, 29 Dec 2026 02:51:36 GMT",
+   "summary": "IT之家 12 月 29 日现场消息，在今天上午的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）活动中，摩尔线程正式发布 驱动 AI 基础设施核心算力的旗舰级 GPU ——MTT S6000。 IT之家从发布会现场获悉，MTT S6000 具备 全精度、高算力、大带宽、超互联 的特性。 大显存高带宽，面向万亿级大模型训练与高并发推理负载，减少模型切分、跨卡通信和数据搬运开销 支持 MXFP4 等低精度计算，提供高密度稠密算力，在保障模型效果的同时提升推理吞吐，让每个 Token 更快、更省 长上下文、复杂推理和多步任务深度优化，提升模型部署与服务稳定性，从容支撑智能体、多模态和实时交互等应用 支持多 GPU 系统扩展，可部署于多 GPU 服务器及 AI 集群，灵活覆盖单机验证、业务上线和大规模",
+   "collected": "2026-12-29",
+   "tkey": "ff111ff216a8",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/908.htm",
+    "pageTitle": "定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:38+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "摩尔线程第一台 AI 智算服务器 MTT SGX6000H 发布，号称单台性能强于“国际旗舰 BXXX”",
+   "link": "https://www.ithome.com/1/048/902.htm",
+   "published": "Tue, 29 Dec 2026 02:49:59 GMT",
+   "summary": "IT之家 12 月 29 日现场消息，摩尔线程今日发布其首台 AI 智算服务器 MTT SGX6000H。该产品基于摩尔线程新一代旗舰级 GPU S6000 打造， 单台性能号称强于某“国际旗舰 BXXX” 。 IT之家从发布会现场获悉，MTT SGX6000H 主打高密度、大空间、全互联。该产品采用单机 16 芯设计，打造超大本地 GPU 资源池，满足高密度训练、推理负载。拥有双 FCB 全互联架构，配备 2 个 8 芯全互联域，多任务互不干扰。 同时，该产品内置高速网卡，支撑大规模集群扩展，支持多机横向扩展。 搭载 2.3TB 超大显存 ，支撑更大模型的训练、推理需求。该产品性能相比 MTT SGX5000 提升 5 倍。",
+   "collected": "2026-12-29",
+   "tkey": "360667b045e3",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/902.htm",
+    "pageTitle": "摩尔线程第一台 AI 智算服务器 MTT SGX6000H 发布，号称单台性能强于“国际旗舰 BXXX” - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:38+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "命中率 25%：马斯克两年立下 28 个特斯拉 Flag，只兑现了 7 个",
+   "link": "https://www.ithome.com/1/048/895.htm",
+   "published": "Tue, 29 Dec 2026 02:43:22 GMT",
+   "summary": "IT之家 12 月 29 日消息，科技媒体 electrek 昨日（12 月 28 日）发布博文，梳理了全球首富埃隆 · 马斯克（Elon Musk）过去 2 年提出的 28 项关于特斯拉的预测（截至 2026 年 12 月 31 日），结果显示只有 7 项按期实现，命中率约为 25%。 该媒体梳理了马斯克在 2025 年和 2026 年期间发布，带有明确期限的预测，并统计截止日期为 2026 年 12 月 31 日前的特斯拉相关预测，统计显示共有 28 项。 自动驾驶是落差最大的领域。在 18 项相关预测中，仅有 3 项兑现，包括 Model Y 自动送车上门、放宽手机监控以及 FSD v15 推出。IT之家附上相关图表如下： 马斯克的预言 截止时间 结果 “特斯拉汽车将于 6 月在奥斯汀上路，车内空无一人。",
+   "collected": "2026-12-29",
+   "tkey": "234a95c2b4f6",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/895.htm",
+    "pageTitle": "命中率 25%：马斯克两年立下 28 个特斯拉 Flag，只兑现了 7 个 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:38+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "摩尔线程夸娥 3.0 十万卡超级智算集群发布，支持 10 万亿参数 AI 训练",
+   "link": "https://www.ithome.com/1/048/893.htm",
+   "published": "Tue, 29 Dec 2026 02:35:44 GMT",
+   "summary": "IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程夸娥 3.0 十万卡超级智算集群正式发布。 据摩尔线程官方介绍，夸娥 3.0 是一个十万卡级的超级计算机， 支持 10 万亿参数以上的超大规模 AI 训练 ，采用十万卡单体液冷超节点集群设计，AI 算力可达 240 EFLOPS，系统内存达 25PB，存储容量达 350PB。 IT之家在大会现场获悉，夸娥 3.0 的运行稳定性可达 95% 以上，官方还配套发布了 AI 训练套件，包括诊断工具、仿真工具、精度对齐工具等。",
+   "collected": "2026-12-29",
+   "tkey": "7fed0df16d55",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/893.htm",
+    "pageTitle": "摩尔线程夸娥 3.0 十万卡超级智算集群发布，支持 10 万亿参数 AI 训练 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:38+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "三呆科技（Sand.ai）开源 MAGI-2 视频生成模型，支持多场景生成与多硬件适配",
+   "link": "https://www.ithome.com/1/048/891.htm",
+   "published": "Tue, 29 Dec 2026 02:33:03 GMT",
+   "summary": "IT之家 12 月 29 日消息，三呆科技（ Sand.ai ）今日宣布开源 MAGI-2 视频生成模型。本次开源的基础模型支持文生视频（T2V）、参考生成（R2V）及首帧图生视频（I2V）。 据介绍，MAGI-2 开源版本采用全注意力机制（Full Attention），支持 16 步采样，可直接输出 540p 或 720p 的有声视频，两种分辨率均支持每秒 25 帧或 12.5 帧。 此次开放的推理代码采用纯 PyTorch 和 FlashAttention 框架 ， 方便开发者将模型移植到不同的硬件平台 。 IT之家注意到，MAGI-2 开源首日就获得了国内外多个开源社区和多家产业合作伙伴的适配支持。包含 vLLM、SGLang、LightX2V 等开源社区，以及网宿科技、华为昇腾、沐曦、摩尔线程、海光信",
+   "collected": "2026-12-29",
+   "tkey": "942b5dad5090",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/891.htm",
+    "pageTitle": "三呆科技（Sand.ai）开源 MAGI-2 视频生成模型，支持多场景生成与多硬件适配 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:38+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "曝马斯克的 Grok 4.8 智能指数将超越 Gemini 4 Neon，有望跻身全球第四 AI",
+   "link": "https://www.ithome.com/1/048/890.htm",
+   "published": "Tue, 29 Dec 2026 02:27:54 GMT",
+   "summary": "IT之家 12 月 29 日消息，消息源 @icedritual 昨日（12 月 28 日）在 X 平台发布推文， 爆料称 Grok 4.8 模型在 Artificial Analysis 智能指数上的得分约为 60 分。 IT之家查询公开资料，@icedritual 在 AI 模型爆料圈内有较高可信度，以“发布日历”著称。消息源称 SpaceXSI（前身为 xAI）的新一代模型 Grok 4.8 将于本周二发布，在 Artificial Analysis 智能指数上的得分约为 60 分。 SpaceX 原计划为 Grok 4.8 采用 1.7 万亿参数的非循环模型。马斯克在平安夜宣布放弃该方案，改用原定于下月发布的 Grok 4.9 的 1.8 万亿参数循环架构。 循环架构让词元多次经过同一组网络层，并在每轮",
+   "collected": "2026-12-29",
+   "tkey": "4b0b66e80eb3",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/890.htm",
+    "pageTitle": "曝马斯克的 Grok 4.8 智能指数将超越 Gemini 4 Neon，有望跻身全球第四 AI - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:38+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "上海：加快推动 L3、L4 级自动驾驶汽车量产应用",
+   "link": "https://www.ithome.com/1/048/888.htm",
+   "published": "Tue, 29 Dec 2026 02:25:27 GMT",
+   "summary": "IT之家 12 月 29 日消息，上海市人民政府办公厅印发《上海市关于深入推进“模塑申城”加快智能经济发展的实施方案》。其中提到，提升自动驾驶产品落地能力。推进智能辅助驾驶大模型核心技术攻关，布局软硬集成的智能座舱系统，推动智能底盘控制技术迭代。 其中提到，完善智能汽车芯片“设计 — 制造 — 检测 — 应用”全链条产业生态，加快关键芯片规模量产。提升自动驾驶运营效率和安全性，有序推进智能网联汽车道路测试与示范应用。 加快推动三级（L3）、四级（L4）自动驾驶汽车量产应用 ，支持打造智能出租、智能重卡、智能公交等应用场景。 据IT之家此前报道，今年年初，上海市经济和信息化委员会、上海市交通委员会、上海市公安局印发《上海高级别自动驾驶引领区“模速智行”行动计划》。 其中提到，按照“模型驱动引领、应用示范带动、产业",
+   "collected": "2026-12-29",
+   "tkey": "cebcc83671a7",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/888.htm",
+    "pageTitle": "上海：加快推动 L3、L4 级自动驾驶汽车量产应用 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:38+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "上海：加强具身模型、操作系统、具身智能芯片、高性能电池、关节模组、灵巧手等软硬件攻关",
+   "link": "https://www.ithome.com/1/048/880.htm",
+   "published": "Tue, 29 Dec 2026 02:15:30 GMT",
+   "summary": "IT之家 12 月 29 日消息，上海市人民政府办公厅近日印发《上海市关于深入推进“模塑申城”加快智能经济发展的实施方案》，其中提到加快具身智能产品实景推广。 IT之家注意到， 该《方案》提及加强具身模型、操作系统、具身智能芯片、高性能电池、关节模组、灵巧手等软硬件攻关 ，加快具身智能产品研发，推进具身智能全链条协同突破。 同时，该《方案》提到组织高价值实景数据采集，推广动作捕捉、仿真合成、第一人称视角（Ego-Centric）、通用操作接口（UMI）、真机遥操等多种采集方式。推进算力供给、语料加工、融资租赁、金融服务、供应链、人才引育等要素保障平台建设，加快研发转化、中试验证、量产制造、训练测试等核心能力平台布局，完善具身智能产业生态。聚焦智能制造、医疗康养、商业零售等重点领域，开展实景验证试点， 推进具身智",
+   "collected": "2026-12-29",
+   "tkey": "2b6b890c8e7c",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/880.htm",
+    "pageTitle": "上海：加强具身模型、操作系统、具身智能芯片、高性能电池、关节模组、灵巧手等软硬件攻关 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:38+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "马斯克反驳“赢家通吃”论，称光速限制将催生海量 AI 超级智能",
+   "link": "https://www.ithome.com/1/048/873.htm",
+   "published": "Tue, 29 Dec 2026 02:11:15 GMT",
+   "summary": "IT之家 12 月 29 日消息，全球首富埃隆 · 马斯克（Elon Musk）昨日（12 月 28 日）在 X 平台发布推文 ，反驳投资人纳瓦尔 · 拉维坎特（Naval Ravikant）关于 AI 的“赢家通吃”理论。 他写道，第一个达到 ASI（人工超级智能）的一方，会借助它保持自己的唯一性： 若是国家，是为了不让对手得到； 若是安全实验室，是为了不让不安全的力量得到； 即便是独立的 ASI，也会把未对齐的同类拒之门外。 在他看来，ASI 是一个“单例”，如同魔戒，却没有可以销毁它的末日火山。 IT之家注：在 AI 安全语境中，“单例”（singleton）是指一种设想：世界上最终只有一个拥有决策权的最高层级主体，能够掌控全局，不再有真正的竞争者。这一概念由哲学家尼克 · 博斯特罗姆（Nick Bost",
+   "collected": "2026-12-29",
+   "tkey": "d2164a2a9bb7",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/873.htm",
+    "pageTitle": "马斯克反驳“赢家通吃”论，称光速限制将催生海量 AI 超级智能 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:38+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "违规收集个人信息、窗口乱跳转，工信部通报 41 款 App 及 SDK",
+   "link": "https://www.ithome.com/1/048/872.htm",
+   "published": "Tue, 29 Dec 2026 02:06:14 GMT",
+   "summary": "IT之家 12 月 29 日消息，工业和信息化部信息通信管理局发布关于侵害用户权益行为的 App（SDK）通报（2026 年第 9 批，总第 62 批）：根据中央网信办、工业和信息化部、公安部联合发布的《关于开展 2026 年个人信息保护系列专项行动的公告》，依据《个人信息保护法》《网络安全法》《电信条例》《电信和互联网用户个人信息保护规定》等法律法规，工信部对 App、SDK 违法违规收集使用个人信息等问题开展治理。 近期，经组织第三方检测机构进行抽查，共发现 41 款 App 及 SDK 存在侵害用户权益行为，现予以通报。 IT之家附工业和信息化部通报存在问题的 App（SDK）名单： 序号 应用名称 应用开发者 应用来源 版本 所涉问题 1 马克水印相机 广州欢聚马克网络信息有限公司 应用宝 16.8.1",
+   "collected": "2026-12-29",
+   "tkey": "33c5a4ef1895",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/872.htm",
+    "pageTitle": "违规收集个人信息、窗口乱跳转，工信部通报 41 款 App 及 SDK - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:38+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "苹果诉 OpenAI 窃取商业秘密案新进展：法院要求 OpenAI 提交相关文件，苹果需缩小取证范围",
+   "link": "https://www.ithome.com/1/048/871.htm",
+   "published": "Tue, 29 Dec 2026 02:00:55 GMT",
+   "summary": "IT之家 12 月 29 日消息，据科技媒体 9To5Mac 今天报道，苹果诉 OpenAI 案迎来新进展，美国联邦地区法院现已部分批准苹果的申请，要求 OpenAI 及前苹果高管 Tang Tan 等被告提交与商业秘密窃取案有关的文件，并要求苹果缩小检索范围。 苹果于今年 7 月起诉 OpenAI、前员工 Tang Tan、Chang Liu 等人以及乔纳森 · 艾维创立的 io Products，指控他们窃取商业秘密。苹果认为，被告在 OpenAI 招聘面试时鼓励跳槽的苹果员工分享机密信息。 苹果指控 Tang Tan 离职前将工作电脑的数据复制到个人电脑，并在入职 io Products 和 OpenAI 后继续访问机密文件。 OpenAI 对苹果的指控提出异议，他们认为苹果自身的安全管理和员工离职流程存",
+   "collected": "2026-12-29",
+   "tkey": "bc2dee09c944",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/871.htm",
+    "pageTitle": "苹果诉 OpenAI 窃取商业秘密案新进展：法院要求 OpenAI 提交相关文件，苹果需缩小取证范围 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:38+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "摩尔线程官宣 MUSA 中国开发者数量超 100 万，开源项目超 300 个",
+   "link": "https://www.ithome.com/1/048/870.htm",
+   "published": "Tue, 29 Dec 2026 02:00:10 GMT",
+   "summary": "IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程创始人、董事长兼 CEO 张建中发表演讲。 张建中宣布， 摩尔线程在中国已经拥有超 100 万个 MUSA 开发者 ，MUSA 开源项目超 300 个，MUSA Skills 超 1000 个。 IT之家注：MUSA（Meta-computing Unified System Architecture）是摩尔线程于 2022 年 3 月推出的全功能 GPU 计算加速统一系统架构，涵盖从芯片指令集到软件运行库的全栈技术体系。 张建中表示，摩尔线程从全功能 GPU 芯片开始，在过去的六年当中，从芯片到板卡到系统服务器、超节点应用，已经逐步打造终端和云端的双飞轮效应，让生态系统更加容易满足和帮助开",
+   "collected": "2026-12-29",
+   "tkey": "3856996a912c",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/870.htm",
+    "pageTitle": "摩尔线程官宣 MUSA 中国开发者数量超 100 万，开源项目超 300 个 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:38+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "AI 冲击音乐人“饭碗”，过半韩国音乐表演者预计将导致表演收入减少",
+   "link": "https://www.ithome.com/1/048/867.htm",
+   "published": "Tue, 29 Dec 2026 01:47:56 GMT",
+   "summary": "IT之家 12 月 29 日消息，据韩国《电子时报》今天（29 日）上午报道，韩国音乐表演者联合会最新调查显示，超半数韩国音乐表演者预计，AI 音乐的普及将导致自己的表演收入减少。八成受访者认为，利用自己的声音和演奏制作 AI 合成内容， 应事先征得本人同意 。 这项调查于本月 16 日至 27 日面向全体会员展开，了解音乐表演者对 AI 音乐普及的看法及权益保护诉求。结果显示，41.0% 的受访者对 AI 音乐普及 持负面态度 ，高于持正面态度的 25.7%。 此次调查共有 851 名会员参与， 其中 50.8% 预计未来表演收入减少，40.9% 预计演艺活动机会减少 。 部分音乐表演者已经感受到 AI 音乐普及带来的影响。15.4% 的受访者称，自己的演艺活动机会或工作量因此减少，8.3% 遭遇表演收入下滑",
+   "collected": "2026-12-29",
+   "tkey": "5400b54eb0bf",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/867.htm",
+    "pageTitle": "AI 冲击音乐人“饭碗”，过半韩国音乐表演者预计将导致表演收入减少 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:39+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "一段手机视频，GPT-6.3 Astra AI 还原出可漫步的 3D 卧室",
+   "link": "https://www.ithome.com/1/048/865.htm",
+   "published": "Tue, 29 Dec 2026 01:45:11 GMT",
+   "summary": "IT之家 12 月 29 日消息，科技媒体 XDA-Developers 昨日（12 月 28 日）发布博文， 报道称 GPT-6.3 Astra 仅凭一段手机视频，就生成了可以“走进去”的卧室 3D 模型。 作者马赫努尔 · 费萨尔（Mahnoor Faisal）用 iPhone（文中并未提及具体型号）拍摄了一段卧室环视视频，交给 OpenAI 的 GPT-6.3 Astra，让它生成可交互的 3D 模型。结果显示，该模型还原了卧室的大量细节，并能按要求设计新的桌面方案。 GPT-6.3 Astra 是 OpenAI 本月初发布的模型，网友已解锁该模型的多种用途，包括但不限于从碎纸堆中重建被撕碎的文件、仅凭手部动作推测手机 PIN 码，以及只用手机摄像头播放黑胶唱片。 作者在提示词中提出了明确要求：尽可能忠实",
+   "collected": "2026-12-29",
+   "tkey": "48dedeba1e13",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/865.htm",
+    "pageTitle": "一段手机视频，GPT-6.3 Astra AI 还原出可漫步的 3D 卧室 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:39+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "索尼 PS5 Pro 原生运行微软 Win11 跑分曝光，追平 RTX 3070 Ti",
+   "link": "https://www.ithome.com/1/048/853.htm",
+   "published": "Tue, 29 Dec 2026 01:30:57 GMT",
+   "summary": "IT之家 12 月 29 日消息，科技媒体 Windows Latest 昨日（12 月 28 日）发布博文，报道称索尼 PlayStation 5 Pro 原生运行 Windows 11 系统后执行跑分测试， GeekBench GPU 得分追平桌面版 RTX 3070 Ti 显卡。 IT之家曾于 12 月 24 日报道，GitHub 开发者 mr-Native 开源了 PSWloader 项目，可让索尼 PlayStation 5 游戏主机原生运行 Windows 11，将主机变成一台基于 AMD 硬件的 Windows 游戏 PC。 PSWloader 项目不借助虚拟机，且没有绕过 Windows 11 系统安全启动和 TPM 2.0 要求，直接运行真正的 Windows 内核。项目发布后，部分开发者和普",
+   "collected": "2026-12-29",
+   "tkey": "9b1c455c18dd",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/853.htm",
+    "pageTitle": "索尼 PS5 Pro 原生运行微软 Win11 跑分曝光，追平 RTX 3070 Ti - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:39+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "通过对话就能检测可疑文件，国家计算机病毒协同分析平台推出智能体技能包",
+   "link": "https://www.ithome.com/1/048/850.htm",
+   "published": "Tue, 29 Dec 2026 01:30:16 GMT",
+   "summary": "IT之家 12 月 29 日消息，国家计算机病毒应急处理中心今天（29 日）上午宣布，国家计算机病毒协同分析平台正式面向广大用户提供智能体技能包。 IT之家获悉，安装后，用户可 无需手动登录协同分析平台网页端 ，在智能体提供的对话界面即可完成 可疑文件上传检测、文件信誉批量核验 等操作，也可直接通过提示词指挥智能体 自动通过协同分析平台对网络检索结果中的可疑文件进行安全鉴别 。 根据介绍，当前，各类 AI 大模型服务已经成为广大网民获取信息资讯、专业知识和软件工具等网络资源的主要渠道之一，其往往可以提供比传统渠道更高质量的内容，从而赢得了众多网民的青睐和信任。 然而，一些不法分子也正在通过 生成式引擎优化 （GEO）等技术手段，在互联网上批量制造并发布虚假内容，系统性污染大模型训练与检索的语料库，从而定向操控其",
+   "collected": "2026-12-29",
+   "tkey": "3e5b4ed82ea1",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/850.htm",
+    "pageTitle": "通过对话就能检测可疑文件，国家计算机病毒协同分析平台推出智能体技能包 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:39+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "VZMORE 预告 AX9 Max (Gen 2) 迷你主机，首批采用 LPCAMM2 内存模组",
+   "link": "https://www.ithome.com/1/048/845.htm",
+   "published": "Tue, 29 Dec 2026 01:11:57 GMT",
+   "summary": "IT之家 12 月 29 日消息，迷你主机制造商 VZMORE 当地时间 28 日宣布，将在 CES 2027 发布全新机型 AX9 Max (Gen 2)。该产品 基于 AMD 下一代锐龙 AI 处理器 (\"Medusa Point\") 。 在内存方面，AX9 Max (Gen 2) 并未选择传统的 DDR SO-DIMM 或板载 LPDDR，而是 采用 LPDDR5X-8533 LPCAMM2 内存模组 ，结合 LPDDR5X 的高速高能效和模块化设计的可更换性。这一机型也是首批选择 LPCAMM2 的迷你主机之一。 VZMORE AX9 Max (Gen 2) 配备 V-Boost Pro 技术，支持 80W 最高性能释放；提供 2 个 M.2 2280 (PCIe Gen4 ×4) 盘位。该迷你主机 预",
+   "collected": "2026-12-29",
+   "tkey": "c0a982da8de5",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/845.htm",
+    "pageTitle": "VZMORE 预告 AX9 Max (Gen 2) 迷你主机，首批采用 LPCAMM2 内存模组 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:39+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "微软更新 Copilot Cowork 模型清单：5 款 Claude 在列，自家 MAI 缺席",
+   "link": "https://www.ithome.com/1/048/844.htm",
+   "published": "Tue, 29 Dec 2026 01:11:28 GMT",
+   "summary": "IT之家 12 月 29 日消息，科技媒体 Windows Latest 昨日（12 月 28 日）发布博文， 报道称微软于圣诞节（25 日）更新 Copilot Cowork 列表，自家 MAI 系列模型依然缺席。 模型 说明 备注 Auto 为任务选择最合适的模型。 默认选项。包含 Fast (快速) 选项, 响应更快。Cowork 会根据请求的类型和复杂度, 从贵组织已启用的模型中挑选模型。 OpenAI GPT 6.2 Sol 智能高效, 适合处理高难度工作。 由 Microsoft 托管。即使租户关闭了 \"OpenAI 作为子处理器 \", 仍可使用。包含 Fast 选项, 该选项由 OpenAI 作为子处理器提供。 GPT 6.2 Astra 面向棘手问题的最新模型。 由 OpenAI 作为子处理器提",
+   "collected": "2026-12-29",
+   "tkey": "74a5a8eaee14",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/844.htm",
+    "pageTitle": "微软更新 Copilot Cowork 模型清单：5 款 Claude 在列，自家 MAI 缺席 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:39+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "英国监管机构提醒消费者：别把你的银行密码交给 AI 智能体",
+   "link": "https://www.ithome.com/1/048/841.htm",
+   "published": "Tue, 29 Dec 2026 01:05:37 GMT",
+   "summary": "IT之家 12 月 29 日消息，据路透社报道，当地时间 29 日，英国金融行为监管局（FCA）提醒消费者，切勿将银行账户密码或登录信息交给 AI 智能体。随着能够自主处理日常事务的 AI 智能体越来越受欢迎，英国金融行为监管局也加强了监管审查。 英国金融行为监管局公布的一项调查显示，八分之一的受访成年人 愿意拿出 100 英镑（IT之家注：现汇率约合 854.4 元人民币）交给 AI 智能体投资，不必每笔交易都经本人批准 。监管机构为此提醒用户，在让 AI 智能体代为操作前，务必弄清楚自己究竟给了它哪些权限。 个人 AI 智能体日渐普及，OpenAI 推出了 ChatGPT Dots，Meta 也推出了 Muse。英国金融行为监管局的数据显示，18 至 24 岁的年轻人中， 近三分之一用过个人 AI 智能体，",
+   "collected": "2026-12-29",
+   "tkey": "7e271af95baf",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/841.htm",
+    "pageTitle": "英国监管机构提醒消费者：别把你的银行密码交给 AI 智能体 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:39+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "三星首款“安卓本”新线索浮出水面，Bixby 代码暗示 AI 键唤醒、文本拖放等功能",
+   "link": "https://www.ithome.com/1/048/836.htm",
+   "published": "Tue, 29 Dec 2026 00:36:31 GMT",
+   "summary": "IT之家 12 月 29 日消息，外媒 Sammobile 今天（29 日）上午披露，三星正在开发搭载安卓和 One UI 的笔记本电脑。新版 Bixby 应用透露了三星语音助手在电脑上的部分使用方式：或支持 通过 AI 按键唤醒 Bixby 。 应用开发者法哈德 · 阿里 · 贾韦德在分析 Bixby 5.0.20.14 版时发现，应用内有一段代码 专门判断设备是否为笔记本电脑 。一旦识别出电脑，Bixby 就会在设置页面显示专门的说明文字，并有望支持文本拖放。 此前，Galaxy 手机用户就可允许 Bixby 在锁屏状态下工作。新版 Bixby 为电脑上的同一选项编写了专门的说明，其中提到了 AI 按键。这意味着用户有望 在不解锁电脑的情况下，也能按下键盘上的 AI 键直接召唤 Bixby 。 AI 按键对",
+   "collected": "2026-12-29",
+   "tkey": "a5029a373250",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/836.htm",
+    "pageTitle": "三星首款“安卓本”新线索浮出水面，Bixby 代码暗示 AI 键唤醒、文本拖放等功能 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:39+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "华为何刚预热 FreeClip 2 耳夹耳机匠心系列：充电盒变身“玲珑宝匣”，用上细木镶嵌手艺",
+   "link": "https://www.ithome.com/1/048/831.htm",
+   "published": "Tue, 29 Dec 2026 00:17:02 GMT",
+   "summary": "IT之家 12 月 29 日消息，今天（29 日）上午，华为董事、终端 BG CEO@华为何刚 在微博发文，预热华为 FreeClip 2 耳夹耳机“匠心系列”。何刚直言，自己看到的实物“确实很精致，越看越喜欢”。 何刚透露，华为此次尝试把细木镶嵌的手艺放进一只小小的充电盒里，还有一个很特别的名字 —— 玲珑宝匣。 5 种木材，裁成 130 多枚木嵌片，10 层精密嵌套 ，一点点嵌合、敲平。盒盖上的“飞鸟缠枝”，盒底的“并蒂花开”，藏着很美好的祝福；金缃、瑞红两款配色，也带着新年的喜气。 今年 11 月，华为终端 BG 音频产品领域总经理杨光伟宣布，FreeClip 系列耳夹耳机 2024 年开售至今，发货量突破 1000 万台。在今年 6 月的华为 nova 16 系列及全场景新品发布会上，何刚宣布， 华为 ",
+   "collected": "2026-12-29",
+   "tkey": "435f511e417c",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/831.htm",
+    "pageTitle": "华为何刚预热 FreeClip 2 耳夹耳机匠心系列：充电盒变身“玲珑宝匣”，用上细木镶嵌手艺 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:39+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "华硕预告新一代灵耀双屏笔记本：“新一代 DUO”即将到来",
+   "link": "https://www.ithome.com/1/048/828.htm",
+   "published": "Mon, 28 Dec 2026 23:59:01 GMT",
+   "summary": "IT之家 12 月 29 日消息，今天（29 日）凌晨，华硕发布了新一代灵耀双屏（Zenbook DUO）笔记本电脑的预告片。不过，这段视频只让新机短暂露了个面，具体配置、售价和发售日期均未公布。 镜头跟随设计师走进工作室，记录其绘制草图、检查零部件、摆弄原型机的过程，片尾打出一行字：“新一代 DUO 即将到来（A New DUO is coming）。” 据悉，拉斯维加斯当地时间 1 月 5 日下午 3 时，华硕将揭晓新一代灵耀双屏的全部细节。 作为参考，2026 款灵耀双屏配备 两块 14 英寸 3K OLED 屏幕 ，最高支持 144Hz 刷新率，搭载 99Wh 电池和可拆卸键盘，最高可选第三代英特尔酷睿 Ultra X9 处理器。2027 款将在现款基础上升级。 除了预告新款笔记本电脑，华硕还透露，届时",
+   "collected": "2026-12-29",
+   "tkey": "10c045e4dbdb",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/828.htm",
+    "pageTitle": "华硕预告新一代灵耀双屏笔记本：“新一代 DUO”即将到来 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:39+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "《幻兽帕鲁》开发商 Pocketpair 高管认为 Steam 不应封禁 AI 游戏，交给评价机制自然淘汰即可",
+   "link": "https://www.ithome.com/1/048/827.htm",
+   "published": "Mon, 28 Dec 2026 23:53:31 GMT",
+   "summary": "IT之家 12 月 29 日消息，《幻兽帕鲁》开发商 Pocketpair 传播与发行负责人约翰・巴克利近日接受 GamesRadar 采访，他认为V社不应该禁止 AI 游戏上架 Steam，只需要让平台的评价机制自然淘汰那些垃圾作品就好。 Pocketpair 曾在此前承诺，不会在公司游戏项目中使用生成式 AI。约翰・巴克利则认为，Steam 平台不应该封禁使用 AI 的游戏，他还预测V社很快就会给 Steam 加上新标签，让玩家能从搜索结果中筛掉 AI 垃圾内容。 IT之家了解到，近期大量粗制滥造的游戏涌入 Steam 商店，引发玩家不满。这些游戏中有的使用 AI 山寨已有作品，有的使用 AI 开发却没有经过人类把关。最近这些问题在 Steam 新品节集中爆发，促使V社取消原定 2027 年 2 月举办的新",
+   "collected": "2026-12-29",
+   "tkey": "0e220d6c3696",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/048/827.htm",
+    "pageTitle": "《幻兽帕鲁》开发商 Pocketpair 高管认为 Steam 不应封禁 AI 游戏，交给评价机制自然淘汰即可 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:39+00:00"
+   }
+  },
+  {
+   "source": "Hacker News · Show HN",
+   "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+   "link": "https://omalled.com/projects/apps/uncraq/",
+   "published": "2026-12-29T00:28:19Z",
+   "summary": "9 points · 2 comments · I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with the Pearl Earring, it even outperforms models like OpenAI's Image 2.6 models, which struggle to remove only the craquelure and leave th",
+   "collected": "2026-12-29",
+   "tkey": "eda37c26d817",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://omalled.com/projects/apps/uncraq/",
+    "pageTitle": "Uncraq: Put Humpty Dumpty back together with AI in your browser | Daniel O’Malley",
+    "titleMatch": 0.8,
+    "checkedAt": "2026-12-29T04:30:40+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "How much does a shorter test log actually save during a bug fix?",
+   "link": "https://dev.to/mm_tamur/how-much-does-a-shorter-test-log-actually-save-during-a-bug-fix-5097",
+   "published": "Tue, 29 Dec 2026 04:22:52 +0000",
+   "summary": "Disclosure — This is an AI-generated write-up for the FailRecall project. It uses recorded CLI usage and upstream test results from the v0.5 release. A test report can be 90% shorter and still cost another round trip. In one Node test, the compressed version contained the failure count, a duration and a pointer to the original log. The model needed the actua",
+   "collected": "2026-12-29",
+   "tkey": "f6da5e43d050",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/mm_tamur/how-much-does-a-shorter-test-log-actually-save-during-a-bug-fix-5097",
+    "pageTitle": "How much does a shorter test log actually save during a bug fix? - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:40+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "From Announced Capacity to Useful AI Compute",
+   "link": "https://dev.to/anil_nhayade_0a5eba0ee64e/from-announced-capacity-to-useful-ai-compute-110j",
+   "published": "Tue, 29 Dec 2026 04:21:33 +0000",
+   "summary": "A large AI infrastructure announcement is good news for teams that need computing capacity. It does not tell an engineering team how much capacity to buy, where to run each workload, or what the business will pay for a completed task. L&T's digital infrastructure arm, Vyoma.AI, launched LTN Compute with NVIDIA on 28 December 2026, with plans for a gigawatt-s",
+   "collected": "2026-12-29",
+   "tkey": "64e85284dd5e",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/anil_nhayade_0a5eba0ee64e/from-announced-capacity-to-useful-ai-compute-110j",
+    "pageTitle": "From Announced Capacity to Useful AI Compute - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:44+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Google Antigravity Year-End Mega Drop (v2.43.1): Free Remote Agents, 2-Way Plugin Sync, Mobile UI & Stitch Design",
+   "link": "https://dev.to/pulsar-k/google-antigravity-year-end-mega-drop-v2431-free-remote-agents-2-way-plugin-sync-mobile-ui--12f4",
+   "published": "Tue, 29 Dec 2026 04:20:35 +0000",
+   "summary": "Between December 22 and December 29, 2026, Google Antigravity shipped one of the densest holiday release waves of any AI development platform this year — spanning Desktop App v2.43.0 / v2.43.1 , Remote Agents unlocked on every personal Google Account tier (including Free) , two-way Desktop-to-Web plugin sync , native Android & iOS 26 mobile triage , the Stit",
+   "collected": "2026-12-29",
+   "tkey": "f1f3689b0e44",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/pulsar-k/google-antigravity-year-end-mega-drop-v2431-free-remote-agents-2-way-plugin-sync-mobile-ui--12f4",
+    "pageTitle": "Google Antigravity Year-End Mega Drop (v2.43.1): Free Remote Agents, 2-Way Plugin Sync, Mobile UI & Stitch Design - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:47+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Trovare i conflitti tra i worktree di Claude Code prima del merge, con git merge-tree e osFoundry",
+   "link": "https://dev.to/bbt-it/trovare-i-conflitti-tra-i-worktree-di-claude-code-prima-del-merge-con-git-merge-tree-e-osfoundry-3fjk",
+   "published": "Tue, 29 Dec 2026 04:20:17 +0000",
+   "summary": "main Questa è la risposta completa per un piccolo repository: tre branch del tipo che le sessioni worktree di Claude Code si lasciano dietro, tutti puliti rispetto a main , e una coppia che produrrà conflitti di merge tra worktree di Claude Code in prices.csv nel momento in cui atterra il secondo dei due. Per ottenere questa lista non è stato fatto alcun mer",
+   "collected": "2026-12-29",
+   "tkey": "2277c9c1d446",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/bbt-it/trovare-i-conflitti-tra-i-worktree-di-claude-code-prima-del-merge-con-git-merge-tree-e-osfoundry-3fjk",
+    "pageTitle": "Trovare i conflitti tra i worktree di Claude Code prima del merge, con git merge-tree e osFoundry - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:42+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Production Incident #007: Traffic Doubled. No New Instances Launched.",
+   "link": "https://dev.to/abdullahbinamin/production-incident-007-traffic-doubled-no-new-instances-launched-33mi",
+   "published": "Tue, 29 Dec 2026 04:18:13 +0000",
+   "summary": "Traffic doubled. Latency climbed, the load balancer started returning errors, and the Auto Scaling group sat exactly where it had been all morning — same desired capacity, same instance count, no scaling activity at all. When an ASG does not scale, I do not start by raising the maximum size. First I split the failure in two, because the two halves have compl",
+   "collected": "2026-12-29",
+   "tkey": "b6e4ea657d7b",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/abdullahbinamin/production-incident-007-traffic-doubled-no-new-instances-launched-33mi",
+    "pageTitle": "Production Incident #007: Traffic Doubled. No New Instances Launched. - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:39+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Will AI Reduce Jobs in the Future or Create More Employment Opportunities?",
+   "link": "https://dev.to/anilkkcs/will-ai-reduce-jobs-in-the-future-or-create-more-employment-opportunities-3pp1",
+   "published": "Tue, 29 Dec 2026 04:17:05 +0000",
+   "summary": "Artificial Intelligence is changing the way people work, and it has naturally raised concerns about job security. Many people are wondering whether AI will eventually replace human workers or create new employment opportunities. The honest answer is that AI will do both. It will reduce demand for certain types of jobs while creating new opportunities in othe",
+   "collected": "2026-12-29",
+   "tkey": "b39f6ba11293",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/anilkkcs/will-ai-reduce-jobs-in-the-future-or-create-more-employment-opportunities-3pp1",
+    "pageTitle": "Will AI Reduce Jobs in the Future or Create More Employment Opportunities? - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:39+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "The password was correct. So why did login return no session?",
+   "link": "https://dev.to/wowsql/the-password-was-correct-so-why-did-login-return-no-session-1067",
+   "published": "Tue, 29 Dec 2026 04:16:54 +0000",
+   "summary": "If your login handler assumes every successful password check returns an access token, adding two-factor authentication will break it. With 2FA turned on, the password is only the first step. The server answers with a challenge, and your code has to know what to do with it. I'm Saravana, and I build WoWSQL , a managed Postgres platform from Thoothukudi, Tami",
+   "collected": "2026-12-29",
+   "tkey": "dd46842751a4",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/wowsql/the-password-was-correct-so-why-did-login-return-no-session-1067",
+    "pageTitle": "The password was correct. So why did login return no session? - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:41+00:00"
+   }
+  },
+  {
+   "source": "少数派",
+   "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+   "link": "https://sspai.com/post/121835",
+   "published": "Tue, 29 Dec 2026 08:26:12 +0800",
+   "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ... 查看全文",
+   "collected": "2026-12-29",
+   "tkey": "964efca0080a",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://sspai.com/post/121835",
+    "pageTitle": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等 - 少数派",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:38+00:00"
+   }
+  },
+  {
+   "source": "雷锋网",
+   "title": "阿里、字节、腾讯激战AI办公一年，企业有何改变？",
+   "link": "https://www.leiphone.com/category/industrynews/tWWkJ2W2MUzyv2QJ.html",
+   "published": "Tue, 29 Dec 2026 10:28:00 +0800",
+   "summary": "AI办公这场仗，大厂打得再激烈，终究要回到企业的经营账本上。 作者丨 张嘉敏 编辑丨 胡 敏 过去一年， AI 办公几乎成了国内大厂争夺最为激烈的赛道之一。 尤其是进入下半年，阿里、字节、腾讯不约而同地开始收拢战线，将此前分散在不同业务线的产品、技术和人才资源集中起来，加大火力，争夺 AI 办公市场的头把交椅。 今年七八月份，腾讯将 QClaw 团队并入 WorkBuddy ，字节则将飞书的产研团队并入豆包，销售组织并入火山引擎。阿里也将旗下 QoderWork 、悟空、 MuleRun 三款办公 Agent 产品整合为千问办公，由陈宇森负责。 到了 12 月，阿里又往前走了一步，在 ATH 下成立企业 AI 事业部，将千问办公、钉钉、 Qoder 、瓴羊四大团队及旗下企业级软件产品纳入其中，并组建新的技术服务",
+   "collected": "2026-12-29",
+   "tkey": "18d4e7bec6a1",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.leiphone.com/category/industrynews/tWWkJ2W2MUzyv2QJ.html",
+    "pageTitle": "阿里、字节、腾讯激战AI办公一年，企业有何改变？ | 雷峰网",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T04:30:38+00:00"
+   }
   }
  ],
  "sources": {
+  "Sifted": {
+   "ok": 0
+  },
   "Product Hunt": {
    "ok": 0
   },
   "TechCrunch": {
-   "ok": 0
+   "ok": 2
   },
-  "Sifted": {
-   "ok": 0
-  },
-  "The Verge · AI": {
+  "OpenAI News": {
    "ok": 0
   },
   "Wired": {
    "ok": 0
   },
-  "OpenAI News": {
+  "Ars Technica": {
+   "ok": 0
+  },
+  "The Verge · AI": {
    "ok": 0
   },
   "ReadWrite": {
    "ok": 0
   },
-  "Ars Technica": {
-   "ok": 0
-  },
   "Techmeme": {
    "ok": 0
   },
+  "Hacker News · Freelance": {
+   "ok": 0
+  },
   "36氪": {
-   "ok": 0
-  },
-  "Hacker News · Revenue": {
-   "ok": 0
-  },
-  "DEV Community": {
-   "ok": 8
+   "ok": 4
   },
   "量子位": {
-   "ok": 0
-  },
-  "Hacker News · Freelance": {
    "ok": 0
   },
   "InfoQ 中国": {
    "ok": 0
   },
   "Hacker News · Agent": {
-   "ok": 0
-  },
-  "少数派": {
-   "ok": 0
-  },
-  "Hacker News · Show HN": {
-   "ok": 0
+   "ok": 1
   },
   "OSCHINA": {
+   "ok": 5
+  },
+  "爱范儿": {
+   "ok": 1
+  },
+  "Hacker News · Claude": {
+   "ok": 1
+  },
+  "Solidot": {
    "ok": 0
   },
   "IT之家": {
-   "ok": 0
+   "ok": 31
+  },
+  "Hacker News · Show HN": {
+   "ok": 1
   },
   "Hacker News · Startup": {
    "ok": 0
   },
-  "Hacker News · Claude": {
+  "Hacker News · Revenue": {
    "ok": 0
   },
-  "爱范儿": {
-   "ok": 0
+  "DEV Community": {
+   "ok": 7
+  },
+  "少数派": {
+   "ok": 1
   },
   "雷锋网": {
-   "ok": 0
-  },
-  "Solidot": {
-   "ok": 0
+   "ok": 1
   }
  },
  "errors": []
