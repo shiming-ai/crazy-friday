@@ -147,3 +147,36 @@
   #studio26 .arr28{display:none}
   #studio26 .aytitle51 b:before{display:none}
 }
+
+/* V52 · 订阅卡紧凑版：标题与主按钮同行、数字并作一行、折叠项收细（面向合作方，克制但不简陋） */
+#products #camp .story19{padding:18px 20px 12px;border-radius:18px}
+#camp .eyebrow49{margin:0 0 7px;gap:6px}
+#products #camp .story19 .head52{display:flex;align-items:center;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;margin:0 0 5px}
+#products #camp .story19 .head52 h3{margin:0;flex:1 1 auto;min-width:0;font-size:clamp(21px,1.75vw,25px);line-height:1.22;letter-spacing:-.035em}
+#camp .story19 .head52 .cta52{flex:none;display:inline-flex;align-items:center;justify-content:center;height:36px;min-height:0;padding:0 13px;border:0;border-radius:9px;background:#8bf3c1;color:#06130d;font:650 13px/1 system-ui;white-space:nowrap;cursor:pointer}
+#camp .story19 .head52 .cta52:hover{background:#a6ffd2}
+#products #camp .story19 .lead51{margin:0 0 8px;font-size:13.5px;line-height:1.62;color:#a8bab2}
+#camp .story19 .facts52{display:flex;align-items:center;flex-wrap:wrap;gap:2px 12px;margin:0 0 2px}
+#camp .story19 .inventory34{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 0;margin:0;padding:0}
+#camp .story19 .inventory34 span{display:inline;padding:0;border:0;background:none;border-radius:0;font-size:11.5px;line-height:1.5;color:#7f968c;white-space:nowrap}
+#camp .story19 .inventory34 b{display:inline;margin:0 3px 0 0;font:600 13px/1.2 Arial;letter-spacing:-.01em;color:#e4f1eb;font-variant-numeric:tabular-nums}
+#camp .story19 .inventory34 span+span:before{content:'·';margin-right:7px;margin-left:1px;color:#3d564c;font-weight:700}
+#camp .story19 .eyebrow49 .sub52{margin-left:auto;flex:none;font-size:12.5px;font-weight:600;color:#9de6c6;text-decoration:none;display:inline-flex;align-items:center;min-height:28px;white-space:nowrap}
+#camp .story19 .eyebrow49 .sub52:hover{color:#b9ffdd}
+#camp .story19 details{margin:6px 0 0;padding:8px 0 0}
+#camp .story19 details summary{font-size:13px;line-height:1.5}
+#camp .scope30 a{padding:6px 0 0}
+@media(max-width:850px){
+  #products #camp .story19{padding:15px 16px 9px}
+  #products #camp .story19 .head52 h3{font-size:21px}
+  #camp .story19 .head52 .cta52{height:34px;padding:0 11px;font-size:12.5px}
+  #products #camp .story19 .lead51{font-size:13px;margin-bottom:7px}
+  #camp .story19 details{margin-top:5px;padding-top:7px}
+  #camp .story19 details summary{font-size:12.5px}
+}
+@media(max-width:340px){
+  #products #camp .story19 .head52 h3{font-size:19px}
+  #camp .story19 .inventory34 b{font-size:12px}
+  #camp .story19 .inventory34 span{font-size:11px}
+  #camp .story19 .eyebrow49 .sub52{margin-left:0}
+}
