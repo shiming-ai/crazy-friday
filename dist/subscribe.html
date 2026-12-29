@@ -135,7 +135,7 @@ footer{margin-top:36px;padding-top:16px;border-top:1px solid #16221d;color:#6f86
   <h2>先看东西，再决定</h2>
   <p class="lead" style="font-size:14.5px;color:#a9bcb4">每天的情报公开可读，付费解锁的是完整玩法库、工具清单、案例范式与每日推送。</p>
   <div class="links">
-    <a href="brief/2026-12-29.html">今日简报 →</a>
+    <a id="briefLink" href="brief/2026-12-29.html">今日简报 →</a>
     <a href="index.html#studio26">全部情报 →</a>
     <a href="feed.xml">RSS 订阅 →</a>
   </div>
@@ -173,8 +173,9 @@ footer{margin-top:36px;padding-top:16px;border-top:1px solid #16221d;color:#6f86
   function flash(el,label){var old=el.textContent;el.textContent='已复制';setTimeout(function(){el.textContent=label||old},1500)}
   var mail=document.getElementById('mail'),note=document.getElementById('note'),
       out=document.getElementById('out'),mk=document.getElementById('mkcopy'),mt=document.getElementById('mailto');
-  /* 订单号：本页生成一次，用于付款备注与开通核对 */
-  var order='SH'+new Date().toISOString().slice(0,10).replace(/-/g,'')+'-'+Math.random().toString(36).slice(2,6).toUpperCase();
+  /* 订单号：本页生成一次，用于付款备注与开通核对（按北京时间取日期，避免凌晨落到前一天） */
+  var _d=new Date(Date.now()+8*3600e3);
+  var order='SH'+_d.getUTCFullYear()+(String(_d.getUTCMonth()+1).padStart(2,'0'))+(String(_d.getUTCDate()).padStart(2,'0'))+'-'+Math.random().toString(36).slice(2,6).toUpperCase();
   function build(){
     var m=(mail.value||'').trim(),n=(note.value||'').trim();
     var s='你好，我要订阅 AI 营 Pro（¥299/年）｜订单号：'+order;
@@ -191,7 +192,14 @@ footer{margin-top:36px;padding-top:16px;border-top:1px solid #16221d;color:#6f86
   mt.addEventListener('click',function(){
     mt.href='mailto:shim16506@gmail.com?subject='+encodeURIComponent('AI营Pro订阅')+'&body='+encodeURIComponent(build());
   });
+  /* 邮箱/备注变化时同步更新邮件正文，点击时不会发到旧内容 */
+  function syncMt(){try{mt.href='mailto:shim16506@gmail.com?subject='+encodeURIComponent('AI营Pro订阅')+'&body='+encodeURIComponent(build());}catch(e){}}
+  mail.addEventListener('input',syncMt);note.addEventListener('input',syncMt);syncMt();
 })();
+</script>
+<script>
+/* 今日简报链接：按 sitemap 里最新一期自动指向，避免日期写死后过期 */
+fetch('sitemap.xml').then(function(r){return r.text()}).then(function(t){var m=t.match(/brief\/(\d{4}-\d{2}-\d{2})\.html/);var a=document.getElementById('briefLink');if(m&&a)a.href='brief/'+m[1]+'.html'}).catch(function(){});
 </script>
 </body>
 </html>
