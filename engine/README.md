@@ -63,6 +63,15 @@ python3 scripts/scheduler.py --selftest --at "2026-12-29T08:00:05+08:00"
 - Secrets：`MODELADD_API_KEY`（必需）；推送通道变量见第 5 节。
 - 与沙箱同步：沙箱端 `pipeline.py` 在 `RADAR_GIT_SYNC=1` 时跑前 `git pull --rebase --autostash`、成功后 `git add engine/data dist && commit && push`，两端以仓库为单一事实来源。
 
+## 4.4 运行环境（runtime.env）
+
+由容器 `workspace-init/init` 自启的调度器进程环境里没有 `AGENTOS_RUNTIME_ID`，会导致 `publish.js` 无法发布预览位。已做两层修复：
+
+- `engine/config/runtime.env`（`chmod 600`，已加入 `.gitignore`，不入库）保存 `AGENTOS_RUNTIME_ID`；`pipeline.publish_site()` 调用发布脚本前从这里补齐环境变量。
+- `/.PlnPyKFp4CRfFtgC1/workspace-init/init` 的自启段启动调度器前 `source` 同一文件。
+
+若沙箱重建导致 runtime id 变化，更新 `config/runtime.env` 即可（或重新以交互环境启动调度器）。
+
 ## 4.5 增长与收录（自动）
 
 - 每条情报生成静态页 `dist/i/<日期>-<批次>-<序号>.html`（11 个板块、NewsArticle 结构化数据、canonical、上下篇、订阅 CTA `咨询年度订阅 ¥299/年`、联系入口），由 `radar.build()` 调用 `scripts/sitepages.py` 生成。
@@ -70,9 +79,17 @@ python3 scripts/scheduler.py --selftest --at "2026-12-29T08:00:05+08:00"
 - 发布后云端自动跑 `scripts/indexnow.py`：用站点根目录的 `<32位key>.txt` 向 IndexNow 提交当天新增 URL（Bing / Yandex 等），不需要额外账号。
 - 推送/分发链接默认指向 Pages：`https://shiming-ai.github.io/crazy-friday/i/<日期>-<批次>-<序号>.html`；`notify.py` 生成的每日摘要（`data/db/digest/`）附「可复制分发文案」（小红书 / 朋友圈 / 微信群一句话版），可直接粘贴发布。
 
+## 4.6 每日简报页（brief）
+
+- `dist/brief/<YYYY-MM-DD>.html`：一天的每日简报。顶部「今日看点」按评分取 Top3（每条含 为什么值钱 / 信息差与商业价值 / 今天就能做 / 可测试的收费方式），下面按早报 / 午报 / 晚报列出当日全部条目，底部订阅 CTA。随每批发布由 `sitepages.brief_html()` 刷新，并写入 `sitemap.xml`。
+- 首页情报区底部 `.ayfoot51` 的「今日简报 →」入口（`#brief51`）随日期自动指向当天简报页。
+- 推送与分发链接均指向该页：`brief/<date>.html`（页面可被搜索收录，也适合直接转发）。
+
 ## 5. 情报推送（每批 Top3）
 
 每批发布并通过线上验收后，`pipeline.py` 自动调用 `notify.py`：把该批 Top3（按评分）推到已配置的通道，同时把摘要写入 `data/db/digest/YYYY-MM-DD-<slot>.md`（当天汇总 `YYYY-MM-DD.md`）。推送失败不影响发布结果，记录在 `data/runs/<run>.json` 的 `notify` 字段。
+
+推送内容：每条精选含 为什么值钱 / 信息差 / 今天就能做 / 可测试收费 四行要点 + 读完整拆解链接，末尾附「今日简报」与「本批全部」链接。飞书走 interactive 卡片，邮件走 HTML 卡片（纯文本兜底），企业微信/钉钉/Server酱/PushPlus 走 markdown。小红书/朋友圈/微信群分发文案只写入落盘摘要（digest），不随推送发出。
 
 | 通道 | 配置项（`config/push.json`） | 环境变量 |
 |---|---|---|
