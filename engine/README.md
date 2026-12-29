@@ -63,6 +63,13 @@ python3 scripts/scheduler.py --selftest --at "2026-12-29T08:00:05+08:00"
 - Secrets：`MODELADD_API_KEY`（必需）；推送通道变量见第 5 节。
 - 与沙箱同步：沙箱端 `pipeline.py` 在 `RADAR_GIT_SYNC=1` 时跑前 `git pull --rebase --autostash`、成功后 `git add engine/data dist && commit && push`，两端以仓库为单一事实来源。
 
+## 4.5 增长与收录（自动）
+
+- 每条情报生成静态页 `dist/i/<日期>-<批次>-<序号>.html`（11 个板块、NewsArticle 结构化数据、canonical、上下篇、订阅 CTA `咨询年度订阅 ¥299/年`、联系入口），由 `radar.build()` 调用 `scripts/sitepages.py` 生成。
+- 同时产出 `dist/sitemap.xml`、`dist/robots.txt`、`dist/feed.xml`（最新 30 条 RSS）。
+- 发布后云端自动跑 `scripts/indexnow.py`：用站点根目录的 `<32位key>.txt` 向 IndexNow 提交当天新增 URL（Bing / Yandex 等），不需要额外账号。
+- 推送/分发链接默认指向 Pages：`https://shiming-ai.github.io/crazy-friday/i/<日期>-<批次>-<序号>.html`；`notify.py` 生成的每日摘要（`data/db/digest/`）附「可复制分发文案」（小红书 / 朋友圈 / 微信群一句话版），可直接粘贴发布。
+
 ## 5. 情报推送（每批 Top3）
 
 每批发布并通过线上验收后，`pipeline.py` 自动调用 `notify.py`：把该批 Top3（按评分）推到已配置的通道，同时把摘要写入 `data/db/digest/YYYY-MM-DD-<slot>.md`（当天汇总 `YYYY-MM-DD.md`）。推送失败不影响发布结果，记录在 `data/runs/<run>.json` 的 `notify` 字段。
