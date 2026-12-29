@@ -170,11 +170,11 @@ def page_html(day, ed, it, prev_row, next_row):
   {sec("关键数据", it.get("metric"))}
   <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
   <div class="pager">{prev_html}{next_html}</div>
-  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../index.html?from=item&amp;ref={esc(it["id"])}#camp">看 AI 营 Pro →</a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../index.html?from=item&amp;ref={esc(date)}-{esc(it["id"])}#camp">咨询年度订阅 ¥299/年 →</a></div>
 </article>
 <footer>
   <span>© Crazy Friday · AI 营每日商业情报</span>
-  <a href="../index.html#studio26">查看全部情报 →</a>
+  <a href="../index.html?from=item&amp;ref={esc(date)}-{esc(it["id"])}#contact43">联系时铭 →</a>
 </footer>
 </main>
 </body>

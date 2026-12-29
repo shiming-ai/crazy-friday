@@ -38,7 +38,7 @@ import radar  # noqa: E402
 
 DIGEST_DIR = ROOT / "data" / "db" / "digest"
 SENT_FILE = DIGEST_DIR / ".sent.json"
-DEFAULT_SITE = "https://aec1c733f27788ffe.app.workbuddy.host/?sharecode=NTZJL7MCZ3"
+DEFAULT_SITE = "https://shiming-ai.github.io/crazy-friday/"
 CONFIG_PATH = Path(os.environ.get("AIYING_PUSH_CONFIG", str(ROOT / "config" / "push.json")))
 
 
@@ -81,7 +81,8 @@ def site_parts(cfg):
     u = urllib.parse.urlparse(s)
     q = urllib.parse.parse_qs(u.query)
     share = (q.get("sharecode") or [""])[0]
-    return f"{u.scheme}://{u.netloc}", share
+    base = f"{u.scheme}://{u.netloc}" + u.path.rstrip("/")
+    return base, share
 
 
 def read_url(cfg, date_str, item_id):
@@ -144,6 +145,27 @@ def build_message(cfg, date_str, slot, items, top_n=3):
         f'<div style="font-size:13px;color:#666;border-top:1px solid #eee;padding-top:12px">'
         f'{more + " · " if more else ""}<a href="{home}" style="color:#0a8f6a">看全部 →</a></div></div>'
     )
+    # 可直接复制到小红书 / 朋友圈 / 微信群的分发文案（确定性生成，不额外调模型）
+    if top:
+        it = top[0]
+        u1 = read_url(cfg, date_str, it["id"])
+        step1 = ((it.get("steps") or [""])[0] or "").strip()
+        lines_md += [
+            "",
+            "---",
+            "",
+            "### 可复制分发文案（小红书 / 朋友圈）",
+            "",
+            f"{it.get('title', '')}",
+            "",
+            f"{short(it.get('why'), 80)}",
+            (f"今天就能做：{short(step1, 80)}" if step1 else ""),
+            f"完整拆解（免费看）：{u1}",
+            "",
+            "#AI工具 #AI变现 #副业 #独立开发 #出海",
+            "",
+            f"（微信群一句话版）{it.get('title', '')} —— {short(it.get('why'), 60)} {u1}",
+        ]
     title = f"AI营 · {day} {batch['name']} Top{len(top)}"
     return title, "\n".join(lines_md).strip(), "\n".join(lines_txt).strip(), html
 
