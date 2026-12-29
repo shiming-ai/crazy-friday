@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:30:04+00:00",
+ "updated": "2026-12-29T11:30:04+00:00",
  "items": [
   {
    "source": "Product Hunt",
@@ -3233,65 +3233,1315 @@
     "titleMatch": 1.0,
     "checkedAt": "2026-12-29T04:30:38+00:00"
    }
+  },
+  {
+   "source": "Techmeme",
+   "title": "Sources: Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital, doubling its valuation to $1B+; Apple removed the app in October over sexual content (Bloomberg)",
+   "link": "https://www.techmeme.com/261229/p3#a261229p3",
+   "published": "Tue, 29 Dec 2026 05:45:02 -0500",
+   "summary": "Bloomberg : Sources: Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital, doubling its valuation to $1B+; Apple removed the app in October over sexual content — Two-year-old Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a funding round …",
+   "collected": "2026-12-29",
+   "tkey": "1fe65370d3cf",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.techmeme.com/261229/p3#a261229p3",
+    "pageTitle": "Techmeme: Sources: Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital, doubling its valuation to $1B+; Apple removed the app in October over sexual content (Bloomberg)",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:31+00:00"
+   }
+  },
+  {
+   "source": "Techmeme",
+   "title": "A look at Ohio State's bet on an \"AI first\" curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar for freshmen, and more (Douglas Belkin/Wal",
+   "link": "https://www.techmeme.com/261229/p1#a261229p1",
+   "published": "Tue, 29 Dec 2026 02:10:01 -0500",
+   "summary": "Douglas Belkin / Wall Street Journal : A look at Ohio State's bet on an “AI first” curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar for freshmen, and more — Universities say they need to embrace artificial intelligence to stay relevant. But students and faculty …",
+   "collected": "2026-12-29",
+   "tkey": "4543585a9dfa",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.techmeme.com/261229/p1#a261229p1",
+    "pageTitle": "Techmeme: A look at Ohio State's bet on an “AI first” curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar for freshmen, and more (Douglas Belkin/Wall Street J",
+    "titleMatch": 0.96,
+    "checkedAt": "2026-12-29T11:30:31+00:00"
+   }
+  },
+  {
+   "source": "Techmeme",
+   "title": "Robbyant, a Chinese humanoid robotics startup founded by Ant Group in 2024, raised an ~$840M Series A, sources say at a ~$3B valuation, to develop AI models (Kane Wu/Reuters)",
+   "link": "https://www.techmeme.com/261228/p24#a261228p24",
+   "published": "Mon, 28 Dec 2026 22:45:01 -0500",
+   "summary": "Kane Wu / Reuters : Robbyant, a Chinese humanoid robotics startup founded by Ant Group in 2024, raised an ~$840M Series A, sources say at a ~$3B valuation, to develop AI models — Chinese AI company Robbyant, founded by fintech firm Ant Group, said on Tuesday it raised 6 billion yuan ($840 million) in a Series A financing.",
+   "collected": "2026-12-29",
+   "tkey": "17a77025c0fa",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.techmeme.com/261228/p24#a261228p24",
+    "pageTitle": "Techmeme: Robbyant, a Chinese humanoid robotics startup founded by Ant Group in 2024, raised an ~$840M Series A, sources say at a ~$3B valuation, to develop AI models (Kane Wu/Reuters)",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:31+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "I asked Claude for JSON on 20 messy invoices. Zero of 40 replies were valid JSON until I added one flag.",
+   "link": "https://dev.to/discovia-media/i-asked-claude-for-json-on-20-messy-invoices-zero-of-40-replies-were-valid-json-until-i-added-one-mei",
+   "published": "Tue, 29 Dec 2026 11:25:39 +0000",
+   "summary": "Level: Intermediate. About 20 minutes. Needs a Claude Code login and Python or any language that reads JSON. Pulling numbers out of messy documents is one of the most useful things you can ask Claude to do. It's also where people hit a boring wall: the answer is correct, but your program can't read it. Claude Code has an option for that, --json-schema . I wa",
+   "collected": "2026-12-29",
+   "tkey": "dffd7b04c7ba",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/discovia-media/i-asked-claude-for-json-on-20-messy-invoices-zero-of-40-replies-were-valid-json-until-i-added-one-mei",
+    "pageTitle": "I asked Claude for JSON on 20 messy invoices. Zero of 40 replies were valid JSON until I added one flag. - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:27+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Testing Open-Source elDoc IDP OSS - Document AI on Poor-Quality Scans and Complex Multi-Page PDFs",
+   "link": "https://dev.to/quietmethod01/testing-open-source-eldoc-idp-oss-document-ai-on-poor-quality-scans-and-complex-multi-page-pdfs-1p7e",
+   "published": "Tue, 29 Dec 2026 11:25:38 +0000",
+   "summary": "A document AI pipeline that works beautifully on a clean, single-page PDF may behave very differently when it encounters a faded receipt, a rotated utility bill or a scanned PDF containing several unrelated business documents. These are two different engineering problems: Image quality: Can the system recover usable information from imperfect visual input? D",
+   "collected": "2026-12-29",
+   "tkey": "4017e80d33f8",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/quietmethod01/testing-open-source-eldoc-idp-oss-document-ai-on-poor-quality-scans-and-complex-multi-page-pdfs-1p7e",
+    "pageTitle": "Testing Open-Source elDoc IDP OSS - Document AI on Poor-Quality Scans and Complex Multi-Page PDFs - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:40+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Claude Code Hooks: What Each One Does",
+   "link": "https://dev.to/damir-karimov/claude-code-hooks-what-each-one-does-25j6",
+   "published": "Tue, 29 Dec 2026 11:24:52 +0000",
+   "summary": "A Claude Code hook sees an action before it happens, but only if the hook is wired to the tool the agent picked. This part goes through the nine hooks in my harness: what each one refuses, which ones refuse nothing, and which two I removed. Planning it turned up a gap in Part 1. I wrote there that every change the agent makes passes the first gate. Tools of ",
+   "collected": "2026-12-29",
+   "tkey": "0c7de82f38e4",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/damir-karimov/claude-code-hooks-what-each-one-does-25j6",
+    "pageTitle": "Claude Code Hooks: What Each One Does - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "How to Compare LLM API Providers: A Practical Checklist for Developers",
+   "link": "https://dev.to/xsgunfzqkobl/how-to-compare-llm-api-providers-a-practical-checklist-for-developers-7kd",
+   "published": "Tue, 29 Dec 2026 11:24:42 +0000",
+   "summary": "How to Compare LLM API Providers: A Practical Checklist for Developers Every team that ships an AI feature faces the same decision: which LLM API provider do we build on? Most teams answer it like a consumer purchase — read a headline, pick a familiar name, move on. Six months later they are rewriting their integration layer or stuck on a model that no longe",
+   "collected": "2026-12-29",
+   "tkey": "3c126411ea78",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/xsgunfzqkobl/how-to-compare-llm-api-providers-a-practical-checklist-for-developers-7kd",
+    "pageTitle": "How to Compare LLM API Providers: A Practical Checklist for Developers - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:29+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Shipping a Two-Origin Open Agentic Web Trust Mesh (Zero Daemons, Live MCP + TLS 1.3 ML-KEM)",
+   "link": "https://dev.to/r7lab/shipping-a-two-origin-open-agentic-web-trust-mesh-zero-daemons-live-mcp-tls-13-ml-kem-e16",
+   "published": "Tue, 29 Dec 2026 11:24:05 +0000",
+   "summary": "Most \"agentic web\" demos stop at a single-page chat box wired to mock JSON. For the Open Agentic Web Challenge (Cognizant AI Lab + MIT NANDA + Mozilla + AWS), we wanted to prove the hard part of the MVP 0.3 spec in production: two independent HTTPS origins discovering each other, asking explicit visitor consent, exchanging only allowlisted sly_data , probing",
+   "collected": "2026-12-29",
+   "tkey": "2e1f70488cfd",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/r7lab/shipping-a-two-origin-open-agentic-web-trust-mesh-zero-daemons-live-mcp-tls-13-ml-kem-e16",
+    "pageTitle": "Shipping a Two-Origin Open Agentic Web Trust Mesh (Zero Daemons, Live MCP + TLS 1.3 ML-KEM) - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Creating your own streaming service with AWS",
+   "link": "https://dev.to/jbvk/creating-your-own-streaming-service-with-aws-10aa",
+   "published": "Tue, 29 Dec 2026 11:23:50 +0000",
+   "summary": "Today, you can find several good places to store your videos for streaming. But sometimes you want to control the whole setup so you can add your own configuration. This was what I set out to do, build my own streaming solution instead of buying the solution from someone else. And this is my result, and it works well. I will go through how I set up this secu",
+   "collected": "2026-12-29",
+   "tkey": "5ab941627135",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/jbvk/creating-your-own-streaming-service-with-aws-10aa",
+    "pageTitle": "Creating your own streaming service with AWS - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:27+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Your agent doesn't need a better prompt. It needs a harness.",
+   "link": "https://dev.to/iamayuv/your-agent-doesnt-need-a-better-prompt-it-needs-a-harness-1ga5",
+   "published": "Tue, 29 Dec 2026 11:23:30 +0000",
+   "summary": "Your AI agent worked beautifully in the demo. Then it met real life — a long task, a changed screen, one irreversible click — and fell apart. The usual fix is a longer prompt. More instructions. More \"please be careful.\" A bigger model. Sometimes it helps for a day. Then it falls apart somewhere new. Here's the idea I keep coming back to, sharpened by a guid",
+   "collected": "2026-12-29",
+   "tkey": "d17768df54f9",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/iamayuv/your-agent-doesnt-need-a-better-prompt-it-needs-a-harness-1ga5",
+    "pageTitle": "Your agent doesn't need a better prompt. It needs a harness. - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:29+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Why Excel Silently Corrupts Shopify & WooCommerce Barcodes to 1.23E+11 (and How to Catch It Before Import)",
+   "link": "https://dev.to/crisplostudio/why-excel-silently-corrupts-shopify-woocommerce-barcodes-to-123e11-and-how-to-catch-it-before-5d17",
+   "published": "Tue, 29 Dec 2026 11:23:00 +0000",
+   "summary": "If you work with Shopify or WooCommerce stores that receive weekly supplier spreadsheets, you have probably seen a barcode like 036000291452 mysteriously turn into 3.60003E+11 —or quietly lose its leading zero and become 36000291452 . The worst part? Neither Shopify's nor WooCommerce's native CSV importer rejects it. The upload finishes with 200 OK , and you",
+   "collected": "2026-12-29",
+   "tkey": "ceec80f989e9",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/crisplostudio/why-excel-silently-corrupts-shopify-woocommerce-barcodes-to-123e11-and-how-to-catch-it-before-5d17",
+    "pageTitle": "Why Excel Silently Corrupts Shopify & WooCommerce Barcodes to 1.23E+11 (and How to Catch It Before Import) - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Combine three BTC hourly feeds into one table — Binance, Bybit and OKX with CCXT in Python",
+   "link": "https://dev.to/ccxt/combine-three-btc-hourly-feeds-into-one-table-binance-bybit-and-okx-with-ccxt-in-python-484g",
+   "published": "Tue, 29 Dec 2026 11:22:58 +0000",
+   "summary": "Use UTC opening times as keys and a column for each venue. Leave gaps intact when one exchange publishes a candle later than another. In CCXT, fetch_ohlcv returns a time-ordered array of candles for a symbol and timeframe. Run the example Save the code as example.py . Public market data requires no API key. python -m pip install ccxt pandas import ccxt impor",
+   "collected": "2026-12-29",
+   "tkey": "5c2e456a5938",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/ccxt/combine-three-btc-hourly-feeds-into-one-table-binance-bybit-and-okx-with-ccxt-in-python-484g",
+    "pageTitle": "Combine three BTC hourly feeds into one table — Binance, Bybit and OKX with CCXT in Python - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:27+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Your client's website returns 200 OK. It can still be dead.",
+   "link": "https://dev.to/abhinash_kumar/your-clients-website-returns-200-ok-it-can-still-be-dead-2ll0",
+   "published": "Tue, 29 Dec 2026 11:22:48 +0000",
+   "summary": "This month my agency checked 20 dental clinics in Delhi on Google. Two linked to a dead website: one domain had expired, and the other opened a parking page. A third site did not load in three tries. A parking page can return 200 OK, so a basic uptime check may miss it. Here are four quick checks that go further. 1. See where the link ends up curl -sL -o /de",
+   "collected": "2026-12-29",
+   "tkey": "d681af20ad68",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/abhinash_kumar/your-clients-website-returns-200-ok-it-can-still-be-dead-2ll0",
+    "pageTitle": "Your client's website returns 200 OK. It can still be dead. - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "MQTT from an ESP32: the exact bytes on the wire, captured from a real broker",
+   "link": "https://dev.to/breadboardnotes/mqtt-from-an-esp32-the-exact-bytes-on-the-wire-captured-from-a-real-broker-35ni",
+   "published": "Tue, 29 Dec 2026 11:22:40 +0000",
+   "summary": "What does an MQTT client actually send? You call client.connect() , the call returns, and everything underneath stays hidden. The bytes are smaller than you would expect: an MQTT connection is a fixed header of two bytes plus a protocol name, a client id and a keepalive, and a publish is a topic length, the topic and the payload. The whole conversation is a ",
+   "collected": "2026-12-29",
+   "tkey": "926e8e14dd30",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/breadboardnotes/mqtt-from-an-esp32-the-exact-bytes-on-the-wire-captured-from-a-real-broker-35ni",
+    "pageTitle": "MQTT from an ESP32: the exact bytes on the wire, captured from a real broker - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:36+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "专访美美团大模型负责人蔡勋梁：用5万张国产卡搞训练，换来了什么",
+   "link": "https://36kr.com/p/4133201263732232?f=rss",
+   "published": "2026-12-29 19:24:46  +0800",
+   "summary": "访谈｜杨轩 李炤锋 文｜李炤锋 编辑｜张雨忻 2023 年选择用国产 AI 芯片训练大模型时，美团 LongCat 大模型负责人蔡勋梁和团队算过一笔账：训练一个100B（千亿）参数级的大模型，需要几千张卡，“几千张卡其实直接用英伟达就行”，但要把模型训到万亿参数，所需的卡量会增加到几万张。 当时，海外高端GPU的供应限制日趋严格，要凑齐几万张同型号的卡，LongCat团队没有把握。“我们当时不是不能用英伟达的卡，但长远来看，将来要是拿不到足够的卡，训练规模就可能上不去。”蔡勋梁说。 三年前就决定用国产卡训练大模型，注定要面临很多挑战。当时，国产卡的单卡算力不及海外高端 GPU，要赶上同样的训练进度，往往得用更多的卡。而国产算力在大规模集群组网、卡间通信和训练稳定性等方面，尚处于探索阶段。据媒体报道，国内首个国产",
+   "collected": "2026-12-29",
+   "tkey": "047949863b5c",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/p/4133201263732232?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-29T11:30:29+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "神舞科技跨地域群体同步脑电超扫描系统正式发售",
+   "link": "https://36kr.com/p/4133140513679111?f=rss",
+   "published": "2026-12-29 19:07:11  +0800",
+   "summary": "当一场艺术演出被全国22个地区的参与者共同观看，当不同地域的脑电信号能够被同步采集，并与实验中的视听内容关联起来，一场跨越空间的群体脑科学实验便有了实现的可能。 2026年11月14日，在清华大学第三届艺术·心理·脑科学暨神经美学大会上，一场名为「天涯共此时」的大型跨地域超扫描脑电实验开展。 实验覆盖全国22个地区。会场内50余位参与者与全国各地的参与者佩戴神舞科技脑电采集设备，共同观看舞剧《妈祖》等视听材料。 神舞科技 跨地域群体同步脑电超扫描系统 将来自全国不同地域参与者的脑电数据、屏幕画面和现场音视频汇入同一时间轴，那些人与人之间肉眼看不见的神经反应，由此有了跨域空间、彼此连接的全新表达。 这意味着，研究者不仅能够在不同地域同步组织群体脑电实验，还能够将参与者的脑电活动与共同经历的视听内容建立时间关联，为",
+   "collected": "2026-12-29",
+   "tkey": "f5f8ebae46b3",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/p/4133140513679111?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-29T11:30:29+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "图灵奖得主萨顿的学生创立RL基模公司，赛砥英科完成千万级美元融资｜智能涌现首发",
+   "link": "https://36kr.com/p/4133152528492289?f=rss",
+   "published": "2026-12-29 18:30:57  +0800",
+   "summary": "文｜王欣逸 编辑｜张雨忻 “Hengshuai, I hope you are well.”这是萨顿18年前给姚恒帅发来的一封邮件的开头，彼时姚恒帅刚刚在ICML上发表了《Preconditioned Temporal Difference Learning（预条件时序差分学习）》，正着手申请北美的RL（Reinforcement Learning，强化学习）实验室。 当时RL还是个冷门方向��可选择的学校不多。在安德鲁·巴尔托（Andrew G.Barto，强化学习奠基人之一、后在2024年获得图灵奖）的引荐下，他收到了巴尔托的学生、同为2024年图灵奖得主的理查德·萨顿（Richard S.Sutton）的来信。随后，姚恒帅通过了萨顿与乔鲍·塞佩什瓦里（Csaba Szepesvári，阿尔伯塔大学教授、A",
+   "collected": "2026-12-29",
+   "tkey": "a80c700e082b",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/p/4133152528492289?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-29T11:30:29+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "Seedance2.6 测评｜完整版比Flash贵160%，但我们实测发现文戏根本不用花这笔钱",
+   "link": "https://36kr.com/p/4133103957550852?f=rss",
+   "published": "2026-12-29 18:20:43  +0800",
+   "summary": "引言｜AI视频越来越能打了，钱包还撑得住吗？ 两个人物凌空跃起，在高速移动中完成近身搏斗，镜头跟随着人物翻转、推进，拳头落下的瞬间，衣物、头发甚至空气中的尘土都随之发生变化。 这样的画面，放在一年前，可能还需要创作者反复生成、逐帧筛选，再通过后期剪辑勉强拼凑出来。如今，它已经成为各家AI视频模型发布时的保留节目。 视频来源：即梦AI官网https://jimeng.jianying.com/tools/jimeng-seedance-2-6? 最近，字节跳动带着新一代视频生成模型Seedance 2.6和轻量版Flash同时登场，在高动态表现、画面美感和指令遵循上进一步升级，也给创作者出了一道选择题： 贵了160%的完整版，到底值不值得买单？ 36氪AI测评独家梳理了抖音、B站和小红书三个平台的4,258条公开",
+   "collected": "2026-12-29",
+   "tkey": "54970e7c6f82",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/p/4133103957550852?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-29T11:30:29+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "玩家不按剧本走，AI游戏怎么接招？",
+   "link": "https://36kr.com/p/4133022027245058?f=rss",
+   "published": "2026-12-29 17:45:00  +0800",
+   "summary": "最近，美国和日本的Google Play「图书与工具书」分类畅销榜上，出现了一款有点难归类的应用。用户点进去，可以带兵打仗、上恋爱综艺，还可以当一回CEO，追着客户讨货款。 这款应用叫「WorldOS」，背后的开发商是美国创业公司Entropia。WorldOS把每部作品称为一个「世界」，创作者设定人物和规则，玩家说出自己想做什么，AI负责推演后果。 据SensorTower等平台数据推算，仅上线数个月，WorldOS年化营收便已经达到了千万美元水平。其中，日本是WorldOS表现最为突出的市场之一。 有意思的是，在不少AI娱乐产品还围绕着虚拟角色和情感陪伴做文章时，WorldOS已经把经营模拟、历史推演、恋爱综艺等看似没什么关联的内容，装进了同一个App里。 01. 预算不够，我去催了笔货款 打开WorldO",
+   "collected": "2026-12-29",
+   "tkey": "8226f4037369",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/p/4133022027245058?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-29T11:30:29+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "36氪「FRONTIER·2027未来生活前瞻企业100」启动",
+   "link": "https://36kr.com/p/4133044748674562?f=rss",
+   "published": "2026-12-29 16:33:08  +0800",
+   "summary": "1968年，3M公司的一位科学家斯宾塞·西尔弗，在实验室里试图研发一种粘性更强的胶水，却意外得到了一种粘性很弱、可以反复粘贴和揭下的胶黏剂。 在当时，这项实验似乎并没有达到预期。 这种胶水既不能牢固地粘住物品，也很难找到明确的商业用途。西尔弗尝试向公司内部介绍自己的发现，却始终没有找到合适的应用场景。 直到几年后，另一位3M员工阿特·弗莱在唱诗班排练时遇到了一个小麻烦，他夹在歌本里的书签总是容易掉出来。 他突然想到，西尔弗此前研发的那种胶水，或许可以用来固定书签，又能在需要时轻松取下。 于是，一张可以反复粘贴的黄色小纸片诞生了。 后来，它有了一个我们今天都很熟悉的名字——便利贴（Post-it）。 从最初的一项实验室发现，到后来成为办公室、学校和家庭里的常见用品，便利贴的诞生经历了一个颇为有趣的过程。 回头看，",
+   "collected": "2026-12-29",
+   "tkey": "9b68bdc81399",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/p/4133044748674562?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-29T11:30:30+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "从游戏出发，AI时代的下一门生意在哪？| 年终特稿",
+   "link": "https://36kr.com/p/4132926415759105?f=rss",
+   "published": "2026-12-29 16:00:00  +0800",
+   "summary": "11月27日，游戏科学创始人冯骥在发表的文章《后AI时代最重要的问题》里提到，他最近密集试玩了一批用AI做出来的网页游戏，有几款好玩到让他忘了时间。作为玩家，他很“上头”，但作为《黑神话：悟空》的制作人，他又有些担心：倘若人人都能做出一款像样的游戏，往后还有多少人能靠创作谋生？ 三周后，上海的中国游戏产业年会上，我们和很多游戏厂商谈起了过去一年围绕AI的尝试。从开发者手里的制作工具到玩家身边的虚拟伙伴，AI已经进入一款游戏从制作到运营的各个环节。 年末回看，游戏行业里真正值得记录的，是各家公司在这一轮AI浪潮里逐渐分化的选择。有人用AI省下一笔研发费用，有人想给老游戏添些新玩法，还有一批公司，找到了游戏之外的新战场。 01 游戏是很多科技公司的起点 今年12月的中国游戏产业年会期间，《2026中国游戏产业AI发",
+   "collected": "2026-12-29",
+   "tkey": "f42614f4d474",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/p/4132926415759105?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-29T11:30:30+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "马斯克的未来猜想，正被海淀北验证",
+   "link": "https://36kr.com/p/4131795630089731?f=rss",
+   "published": "2026-12-29 15:45:16  +0800",
+   "summary": "12月初，在特斯拉股东会上，马斯克抛出一个大胆判断：超级智能在未来有望治愈几乎所有人类疾病。 尽管这个判断颇具争议，但它也指向一条正在发生的技术主线：人类生命体正在走向可编程的工程化生命。 在中关村生命科学园，这条探索之路已进入验证阶段。 12月15日，国家药监局器审中心公示，一个被称为“北脑一号”的植入式脑机接口手部运动功能代偿系统，拟进入创新医疗器械特别审查程序。四肢瘫痪患者植入后，它通过对大脑意图信号采集、解码、驱动等，最终绕过受损脊髓帮患者完成抓握等动作。‌‌ 而这种在生命功能层做“接口工程”的尝试，只是生命科学园众多科创落地案例之一。 在北京北科创走廊的这片核心腹地，当生命技术成果相继出现，另一场关于生活的创新也在此发生，国誉星城便是发起者之一。 实景图 “生命谷”如何崛起？ 若要论及北京的城市底色，",
+   "collected": "2026-12-29",
+   "tkey": "385dd43f570c",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/p/4131795630089731?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-29T11:30:30+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "两部门：支持居民家庭购置家庭清洁机器人",
+   "link": "https://36kr.com/newsflashes/4133183847114504?f=rss",
+   "published": "2026-12-29 18:52:01  +0800",
+   "summary": "36氪获悉，国家发改委、财政部发布关于2027年实施大规模设备更新和消费品以旧换新政策的通知。其中提到，支持家庭安全节能适老更新改造、家庭清洁机器人购置。支持居民家庭厨房燃气安防配件和燃烧器具安全节能改造、卫生间节水和适老化改造、购置家庭清洁机器人。支持北方地区清洁取暖“煤改气”壁挂炉换新。支持北方地区清洁取暖“煤改气”用户更换燃气壁挂炉，加大对最低生活保障对象和特困人员所在家庭补助力度。",
+   "collected": "2026-12-29",
+   "tkey": "103096d1f7ff",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/newsflashes/4133183847114504?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-29T11:30:29+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "三星电子单季营业利润或再创新高，但机构开始下调盈利预期",
+   "link": "https://36kr.com/newsflashes/4133151549744646?f=rss",
+   "published": "2026-12-29 18:47:55  +0800",
+   "summary": "据外媒报道，受存储半导体价格上涨的推动，预计三星电子今年第四季度营业利润将达到127万亿韩元，连续第五个季度刷新纪录。但随着年末临近，机构的业绩预期正在下降。自12月17日发布业绩预测的5家券商，其第四季度营业利润预测平均值为125万亿韩元，主要是因为智能手机和PC出货疲软，内存出货量和价格上涨幅度预计无法达到预期。不过也有分析认为，三星电子刚好为明年的内存短缺做准备，部分内存出货将结转至以往淡季的第一季度。（财联社）",
+   "collected": "2026-12-29",
+   "tkey": "517f26d39ee6",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/newsflashes/4133151549744646?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-29T11:30:29+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "2027年“两新”政策“上新”，消费品以旧换新支持3个类别",
+   "link": "https://36kr.com/newsflashes/4133179122787840?f=rss",
+   "published": "2026-12-29 18:47:13  +0800",
+   "summary": "36氪获悉，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。在总体延续2026年支持内容的基础上，2027年设备更新作了进一步优化调整，包括支持住宅电梯更新和老旧小区加装电梯、住宅二次供水设施更新改造、教育文体和医疗养老设备更新，支持新能源城市公交车及动力电池更新等。2027年消费品以旧换新支持3个类别：一是支持个人消费者换购、新购新能源乘用车和新能源皮卡车；二是支持居民家庭厨房燃气安防配件和燃烧器具安全节能改造、卫生间节水和适老化改造，以及家庭清洁机器人购置；三是支持北方地区清洁取暖“煤改气”用户更换燃气壁挂炉。",
+   "collected": "2026-12-29",
+   "tkey": "8d14f5a829c2",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/newsflashes/4133179122787840?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-29T11:30:29+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "长飞光纤：子公司参与设立私募基金，出资3.51亿元",
+   "link": "https://36kr.com/newsflashes/4133150600259329?f=rss",
+   "published": "2026-12-29 18:43:01  +0800",
+   "summary": "36氪获悉，长飞光纤公告，公司全资子公司武汉市长飞资本管理有限责任公司作为有限合伙人参与设立江苏国泰海通长飞智能并购产业基金合伙企业（有限合伙），私募基金规模为14.18亿元，其中长飞资本以自有资金认缴出资3.51亿元，占出资总额的24.75%。该基金聚焦人工智能、光电子、激光、半导体及应用等领域产业并购整合和战略投资。本次投资不构成重大资产重组，亦不构成关联交易，无需经董事会或股东会审议。",
+   "collected": "2026-12-29",
+   "tkey": "577fe8cd5779",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/newsflashes/4133150600259329?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-29T11:30:29+00:00"
+   }
+  },
+  {
+   "source": "量子位",
+   "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+   "link": "https://www.qbitai.com/2026/12/520025.html",
+   "published": "Tue, 29 Dec 2026 06:47:36 +0000",
+   "summary": "国产算力快速适配",
+   "collected": "2026-12-29",
+   "tkey": "5995efe22062",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.qbitai.com/2026/12/520025.html",
+    "pageTitle": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重 – 量子位",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:29+00:00"
+   }
+  },
+  {
+   "source": "量子位",
+   "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+   "link": "https://www.qbitai.com/2026/12/519999.html",
+   "published": "Tue, 29 Dec 2026 03:17:30 +0000",
+   "summary": "教机器人新本领，只需三步",
+   "collected": "2026-12-29",
+   "tkey": "2fe0bb18ae57",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.qbitai.com/2026/12/519999.html",
+    "pageTitle": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！ – 量子位",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:29+00:00"
+   }
+  },
+  {
+   "source": "InfoQ 中国",
+   "title": "从问数到自建 Agent，出海企业正在把主动权还给业务一线",
+   "link": "https://www.infoq.cn/article/JxP3MAsGwU3ZaOvSpvGg?utm_source=rss&utm_medium=article",
+   "published": "Tue, 29 Dec 2026 16:11:28 GMT",
+   "summary": "点击查看原文>",
+   "collected": "2026-12-29",
+   "tkey": "1c3e2faff6fa",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.infoq.cn/article/JxP3MAsGwU3ZaOvSpvGg?utm_source=rss&utm_medium=article",
+    "pageTitle": "从问数到自建 Agent，出海企业正在把主动权还给业务一线 - InfoQ",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:24+00:00"
+   }
+  },
+  {
+   "source": "InfoQ 中国",
+   "title": "全球金融系统遭遇 AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线",
+   "link": "https://www.infoq.cn/article/UdNAhSydKP6rOIIKSIFW?utm_source=rss&utm_medium=article",
+   "published": "Tue, 29 Dec 2026 13:08:01 GMT",
+   "summary": "点击查看原文>",
+   "collected": "2026-12-29",
+   "tkey": "fd1fb7cfa338",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.infoq.cn/article/UdNAhSydKP6rOIIKSIFW?utm_source=rss&utm_medium=article",
+    "pageTitle": "全球金融系统遭遇 AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线 - InfoQ",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:24+00:00"
+   }
+  },
+  {
+   "source": "InfoQ 中国",
+   "title": "从一人卖家到全球品牌：Amazon Quick 如何让跨境电商用 AI 做到十倍效率",
+   "link": "https://www.infoq.cn/article/m4LTSRxlQkg5HqjQzMv3?utm_source=rss&utm_medium=article",
+   "published": "Tue, 29 Dec 2026 11:47:47 GMT",
+   "summary": "点击查看原文>",
+   "collected": "2026-12-29",
+   "tkey": "c2cc1c0a9dd4",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.infoq.cn/article/m4LTSRxlQkg5HqjQzMv3?utm_source=rss&utm_medium=article",
+    "pageTitle": "从一人卖家到全球品牌：Amazon Quick 如何让跨境电商用 AI 做到十倍效率 - InfoQ",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:24+00:00"
+   }
+  },
+  {
+   "source": "OSCHINA",
+   "title": "蚂蚁开源全双工语音模型 LLaDA3.0-Live，AI 说到一半能听你插话",
+   "link": "https://www.oschina.net/news/504633",
+   "published": "Tue, 29 Dec 2026 17:59:17 +0800",
+   "summary": "蚂蚁集团开源发布中英双语全双工语音模型 LLaDA3.0-Live。它能一边说话一边继续接收用户的声音，用户插话它能停，用户只应一声\"嗯\"它知道不该停。 LLaDA3.0-Live 架构主要包括三部分： 听的部分是持续工作的流式音频编码器，每 400 毫秒处理一段新声音，AI 正在播放回复时新的语音照样送进来。 判断的部分叫 Thinker，结...",
+   "collected": "2026-12-29",
+   "tkey": "8e0df3a8cb19",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.oschina.net/news/504633",
+    "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
+    "titleMatch": 0.05,
+    "checkedAt": "2026-12-29T11:30:23+00:00"
+   }
+  },
+  {
+   "source": "OSCHINA",
+   "title": "Anthropic 承认 Claude 桌面版检测代码越界，已停用 Umber Finch",
+   "link": "https://www.oschina.net/news/504629/anthropic-removes-test-code-to-catch-resellers",
+   "published": "Tue, 29 Dec 2026 16:59:33 +0800",
+   "summary": "12 月 27 日前后，Claude 桌面版用户在一块不起眼的代码里翻出一个叫 Umber Finch 的模块，质疑 Anthropic 在偷看他们的电脑。争论发酵两天后，Anthropic 停用了这个模块，从 Windows 和 macOS 客户端里把它删掉，并承诺删除测试期间收集的数据。 Anthropic 在帮助中心给出的说明里，承认问题出在代码上：这次测试本意只...",
+   "collected": "2026-12-29",
+   "tkey": "b39349122d6c",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.oschina.net/news/504629/anthropic-removes-test-code-to-catch-resellers",
+    "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
+    "titleMatch": 0.0,
+    "checkedAt": "2026-12-29T11:30:23+00:00"
+   }
+  },
+  {
+   "source": "OSCHINA",
+   "title": "Mugsun 1.0 开源中后台上线，顺带发了 uni-app x 五端组件库 v1.1.0",
+   "link": "https://www.oschina.net/news/504628",
+   "published": "Tue, 29 Dec 2026 16:52:24 +0800",
+   "summary": "做企业后台和跨端项目的时候，来来回回总会卡在同一堆基础问题上。权限和多租户要重搭，客户突然提信创要切达梦金仓，页面上线后想看个报错回放又嫌第三方 SDK 太重。Mugsun 最早就是给自己留的底子，最近把文档和在线体验整理完，全部按 MIT 协议放出来了，不搞加密包，也没设收费门槛。 后端 mugsun-boot 基于 JDK 21...",
+   "collected": "2026-12-29",
+   "tkey": "33de3db3af73",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.oschina.net/news/504628",
+    "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
+    "titleMatch": 0.05,
+    "checkedAt": "2026-12-29T11:30:23+00:00"
+   }
+  },
+  {
+   "source": "OSCHINA",
+   "title": "2027 年，Code2Video 会长出更多重磅能力",
+   "link": "https://my.oschina.net/u/9771256/blog/19854851",
+   "published": "Tue, 29 Dec 2026 15:55:36 +0800",
+   "summary": "最近这段时间，一批用代码直接“算”出来的视频密集刷屏：从 30 亿 Token 复原圆明园、15 亿 Token 漫游《清明上河图》，到 Claude Opus 5.6 跑通函数式 3D 动画，再到用 Blender 代码跑出 480 Hz 物理仿真的拉力赛短片。把这些案子连起来看，我对 2027 年的 Code2Video、视频模型定价以及游戏引擎的变化，有了几个很明确...",
+   "collected": "2026-12-29",
+   "tkey": "b5e182070eec",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://my.oschina.net/u/9771256/blog/19854851",
+    "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
+    "titleMatch": 0.0,
+    "checkedAt": "2026-12-29T11:30:23+00:00"
+   }
+  },
+  {
+   "source": "OSCHINA",
+   "title": "谷歌分享基于 ADK 和 MCP 搭建供应链 AI 平台的工程经验",
+   "link": "https://www.oschina.net/news/504615/google-supply-chain-ai-platform-with-adk-and-mcp",
+   "published": "Tue, 29 Dec 2026 14:54:45 +0800",
+   "summary": "数据中心里最贵的零件不是服务器，而是冷水机组、发电机、变压器这类长周期机电设备，它们制造周期在 9 到 12 个月以上，一批设备漏单就可能让整个机房大厅延期。这些资产的采购、交付、排期分散在 ERP 采购单、供应商承诺门户、总协议、工程 BOM 和施工计划里，加起来上百个数据源、十几个业务系统。 Google 开发者博客...",
+   "collected": "2026-12-29",
+   "tkey": "70798b8158de",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.oschina.net/news/504615/google-supply-chain-ai-platform-with-adk-and-mcp",
+    "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
+    "titleMatch": 0.0,
+    "checkedAt": "2026-12-29T11:30:23+00:00"
+   }
+  },
+  {
+   "source": "OSCHINA",
+   "title": "🔥企业数据 安全访问平台 v6.6.0 发布",
+   "link": "https://www.oschina.net/news/504614",
+   "published": "Tue, 29 Dec 2026 14:45:35 +0800",
+   "summary": "ApiGo 是面向企业的 AI Agent受控数据访问网关与 API 与 MCP 构建平台。采用多数据库插件化架构设计，支持接入（mysql、oracle、postgresql、达梦、TiDB、Kingbase、StarRocks）等SQL或/NoSQL数据源。 帮助企业在不重构现有业务系统的情况下，将分散在数据库、ERP、MES、WMS、CRM 等系统中的数据和业务能力，快速转换为可...",
+   "collected": "2026-12-29",
+   "tkey": "4ebfa9705c83",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.oschina.net/news/504614",
+    "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
+    "titleMatch": 0.0,
+    "checkedAt": "2026-12-29T11:30:23+00:00"
+   }
+  },
+  {
+   "source": "爱范儿",
+   "title": "极飞发布新一代农业无人机，推出 RaaS 计划，农户不用买机器人也能用上机器人",
+   "link": "https://www.ifanr.com/1705128?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "Tue, 29 Dec 2026 08:24:38 +0000",
+   "summary": "农业的未来也需要机械化智能化。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "collected": "2026-12-29",
+   "tkey": "56ad7b89a8d1",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ifanr.com/1705128?utm_source=rss&utm_medium=rss&utm_campaign",
+    "pageTitle": "极飞发布新一代农业无人机，推出 RaaS 计划，农户不用买机器人也能用上机器人 | 爱范儿",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "联想 ThinkBook 六合一 AI PC 概念笔记本曝光：双屏双铰链，可拆卸键盘",
+   "link": "https://www.ithome.com/1/049/356.htm",
+   "published": "Tue, 29 Dec 2026 11:19:12 GMT",
+   "summary": "IT之家 12 月 29 日消息，科技媒体 Windows Latest 今日独家曝光了联想 ThinkBook 6-in-1 AI PC 概念笔记本。这款运行 Windows 11 的设备配备两块屏幕、可拆卸键盘以及独特的双铰链结构，支持六种使用模式。 该媒体获得的宣传图片和文案显示，这款设备即将亮相，预计会在美国太平洋时间 2027 年 1 月 6 日下午 5 时（北京时间 1 月 7 日上午 9 时）开幕的 CES 2027 联想全球创新科技大会上展出。不过，由于距离正式亮相尚有一段时间，其规格、设计乃至产品名称都有可能发生变化。 键盘下方藏着第二块屏幕，比华硕灵耀双屏更轻薄 根据曝光的宣传资料， 这款概念笔记本机身厚度为 13.9 毫米，重量仅为 1.3 千克。 当键盘覆盖下方屏幕时，看起来与普通笔记本",
+   "collected": "2026-12-29",
+   "tkey": "b5ca4c366149",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/356.htm",
+    "pageTitle": "联想 ThinkBook 六合一 AI PC 概念笔记本曝光：双屏双铰链，可拆卸键盘 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:27+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "SK 海力士加速推进 sHBM 技术：英特尔、台积电为潜在合作方，Coral Rapids、Iron Rapids 至强处理器有望采用 3D 堆叠 DRAM",
+   "link": "https://www.ithome.com/1/049/348.htm",
+   "published": "Tue, 29 Dec 2026 11:03:24 GMT",
+   "summary": "IT之家 12 月 29 日消息，据 Wccftech 今日报道，SK 海力士正在美国圣何塞为下一代 3D 堆叠 DRAM 技术 sHBM 招募研发人员，其中明确提及要与台积电、英特尔等晶圆代工合作伙伴开展协作。 据《Economy Tribune》，SK 海力士上个月发布的另一份逻辑验证工程师招聘信息，直接将台积电和英特尔列为重要客户。岗位职责包括建立技术合作关系，以满足 3D 堆叠 DRAM 和晶圆代工相关需求，与主要客户共同开发下一代内存解决方案，并与 EDA（电子设计自动化）厂商搭建验证环境。 这一动向引发外界对双方未来合作的关注：英特尔后续服务器处理器 Coral Rapids、Iron Rapids 不排除采用将 DRAM 直接堆叠在逻辑芯片上方的设计。 这与 SK 海力士正在推进的 sHBM 技术",
+   "collected": "2026-12-29",
+   "tkey": "e225e777993a",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/348.htm",
+    "pageTitle": "SK 海力士加速推进 sHBM 技术：英特尔、台积电为潜在合作方，Coral Rapids、Iron Rapids 至强处理器有望采用 3D 堆叠 DRAM - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:27+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "卢放履新东风本田：消息称规划了三款新车，智能座舱、辅助驾驶引入华为和 Momenta 方案",
+   "link": "https://www.ithome.com/1/049/347.htm",
+   "published": "Tue, 29 Dec 2026 11:01:29 GMT",
+   "summary": "IT之家 12 月 29 日消息，本月早些时候，东风本田旗下“东本传播”公众号 18 日发文披露，卢放已出任东风本田董事长。据未来汽车 Daily 消息， 东风本田在卢放的牵头下，内部正在筹划关于产品、流程以及决策权的多项变革 。 ▲ 卢放 IT之家注意到，东风本田针对 2027-2029 年的新能源转型，规划了三款全新车型，分别为 MPV、SUV 和轿车车型，三款车型均挂本田的“H 标识”，并搭载 800V 高压平台和 5C 超充，并且在智能座舱和智能驾驶上， 同步引入华为和 Momenta 方案 。 “SUV 在 2027 年年底亮相，轿车最后发布。”知情人士透露，轿车要在 2028 年以及更晚一些才会发布，并且还在探讨三厢之外的猎装形态。 另外，借助岚图平台技术的复用以及对 IPD 流程的调整， 东风本田",
+   "collected": "2026-12-29",
+   "tkey": "6764590f0fe1",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/347.htm",
+    "pageTitle": "卢放履新东风本田：消息称规划了三款新车，智能座舱、辅助驾驶引入华为和 Momenta 方案 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:27+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "Mistral 坦言无法确认遭黑客复制走的具体数据内容，敦促用户速换密码及 API 密钥",
+   "link": "https://www.ithome.com/1/049/346.htm",
+   "published": "Tue, 29 Dec 2026 10:57:22 GMT",
+   "summary": "IT之家 12 月 29 日消息，AI 公司 Mistral 近日披露 有身份不明的第三方未经授权访问了旗下 Vibe 沙盒环境 。该事件可能导致部分用户的源代码、上传文件及 AI 对话记录等敏感信息面临泄露风险。 Mistral 表示，此次攻击在数小时内得到控制，遭到入侵的沙盒环境也已关闭。公司已经直接通知受影响客户，并与相关主管部门开展独立调查，同时采取必要措施加强平台安全防护。 目前，Mistral 尚未公布具体受影响用户数量，不过该公司已从 12 月 24 日开始向受影响客户发送安全通知。公司确认此次事件仅影响攻击发生期间处于活动状态的沙盒，攻击发生前已经关闭或之后创建的环境不在此次访问范围内。 不过，Mistral 表示， 目前无法准确获悉每个沙盒中存储了哪些数据，也无法确定攻击者实际复制了哪些内容 ",
+   "collected": "2026-12-29",
+   "tkey": "17957b24deaa",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/346.htm",
+    "pageTitle": "Mistral 坦言无法确认遭黑客复制走的具体数据内容，敦促用户速换密码及 API 密钥 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "科龙发布无音感磁悬浮技术：噪音降至 13 分贝，刷新全球空调静音纪录",
+   "link": "https://www.ithome.com/1/049/345.htm",
+   "published": "Tue, 29 Dec 2026 10:55:36 GMT",
+   "summary": "IT之家 12 月 29 日消息，在今日举办的科龙空调 2027 超级技术暨新品发布会上，科龙“无音感磁悬浮技术”正式发布。官方宣称，该技术可将空调运行噪音降至 13 分贝，刷新全球空调静音纪录，同时支持 10 秒速冷、20 秒速热，叠加 AI 节能算法后省电效率可达 50%。 据介绍，家用空调长期面临“静音、高效、省电”难以兼顾的痛点。为解决这一问题，科龙无音感磁悬浮技术摒弃了传统机械轴承与转轴，使无音感磁悬浮电机进入“悬浮”运转状态，从而让摩擦噪音趋近于零，并从根源上消除轴承磨损。 在整机降噪设计上，内机端，采用无音感磁悬浮电机，搭配第三代错频降噪贯流风扇与渐变蜗舌风道，降低送风噪音；外机端，依托多槽极稀土永磁压缩机从振动源头抑制噪声，辅以多重微孔吸音包覆阻断噪声传递。 官方表示，其噪音测试在机身前、后、左",
+   "collected": "2026-12-29",
+   "tkey": "5a4d7a4397db",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/345.htm",
+    "pageTitle": "科龙发布无音感磁悬浮技术：噪音降至 13 分贝，刷新全球空调静音纪录 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "2027 年“两新”政策“上新”：消费品以旧换新明确支持三个类别，家庭清洁机器人首次纳入支持",
+   "link": "https://www.ithome.com/1/049/343.htm",
+   "published": "Tue, 29 Dec 2026 10:52:11 GMT",
+   "summary": "IT之家 12 月 29 日消息，国家发展改革委、财政部于 12 月 28 日联合印发《关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知》（发改环资〔2026〕1897 号），明确 2027 年“两新”政策继续实施，但消费品以旧换新的支持方向出现明显调整。 2027 年政策在总体延续 2026 年支持内容的基础上，进一步优化支持领域，其中消费品以旧换新将重点支持新能源乘用车和新能源皮卡车、家庭安全节能及适老化改造、家庭清洁机器人购置，以及北方地区清洁取暖“煤改气”用户更换燃气壁挂炉。 《通知》同时要求各地一视同仁对待线上、线下经营主体以及不同所有制、不同注册地、不同规模的经营主体，依法查处骗补套补、“先涨后补”等行为，涉嫌犯罪的移送司法机关。 在设备更新方面，2027 年政策将重点围绕民生改善、绿",
+   "collected": "2026-12-29",
+   "tkey": "c2819959dfd4",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/343.htm",
+    "pageTitle": "2027 年“两新”政策“上新”：消费品以旧换新明确支持三个类别，家庭清洁机器人首次纳入支持 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "行业最高 3313 万可视色立体色域：TCL 推出 SQD-Mini LED 技术及 X11M、Q10N / Pro 系列电视，6299-99999 元",
+   "link": "https://www.ithome.com/1/049/341.htm",
+   "published": "Tue, 29 Dec 2026 10:43:31 GMT",
+   "summary": "IT之家 12 月 29 日消息，在今天的 TCL SQD-Mini LED 电视冬季新品发布会中，TCL 推出了 SQD-Mini LED 技术及 115 吋 X11M、Q10N Pro、Q10N 三款新品。 据 TCL 介绍，SQD-Mini LED 技术应用了超级量子点 II 材料，结合高温热注入技术使光谱纯净度提升 24%。同时应用华星高阶 HVA 屏技术，配合 5nm 钴绚染料分子的晶粹高色阻，实现了 100% BT.2020 全局高色域与行业最高的 3313 万可视色立体色域。 产品方面，其中 X11M 为 115 英寸，定价为 99999 元，其采用超薄纯平一体化机身造型，整机厚度为 32mm，支持座装或壁挂安装方式。搭载了 20736 个万象分区，控光效果等效于 62208 个 RGB 控色分区",
+   "collected": "2026-12-29",
+   "tkey": "75d73fa39c05",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/341.htm",
+    "pageTitle": "行业最高 3313 万可视色立体色域：TCL 推出 SQD-Mini LED 技术及 X11M、Q10N / Pro 系列电视，6299-99999 元 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "车门把手、组合驾驶辅助系统安全要求即将落地：新申报车型 2027 年 1 月 1 日起执行",
+   "link": "https://www.ithome.com/1/049/337.htm",
+   "published": "Tue, 29 Dec 2026 10:21:16 GMT",
+   "summary": "IT之家 12 月 29 日消息，工业和信息化部装备工业发展中心 12 月 28 日向各车辆生产企业及检验机构发布《关于做好〈公告〉标准实施及整改工作的通知》，明确多项汽车、摩托车国家标准自 2027 年 1 月 1 日起分批执行。 《通知》要求，新申请型式批准的车型须按标准实施节点执行。其中： GB 15740-2024《汽车防盗装置》规定，M 类和 N 类汽车的防盗装置及 M1 类汽车的动力止动装置自 2027 年 1 月 1 日起执行；最大设计总质量不大于 2000kg 的 N1 类汽车动力止动装置延至 2028 年 1 月 1 日。 GB 11562-2025《轻型汽车驾驶员前方视野要求及测量方法》方面，除 4.8 和 4.9 中关于视野辅助系统的要求外，新申请型式批准车型自 2027 年 1 月 1 ",
+   "collected": "2026-12-29",
+   "tkey": "019cf6243e42",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/337.htm",
+    "pageTitle": "车门把手、组合驾驶辅助系统安全要求即将落地：新申报车型 2027 年 1 月 1 日起执行 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "全球首次：中国电信联合中兴完成面向 6G 的 50Gb/s 前传光模块试验，零丢包",
+   "link": "https://www.ithome.com/1/049/328.htm",
+   "published": "Tue, 29 Dec 2026 10:12:01 GMT",
+   "summary": "IT之家 12 月 29 日消息，中国电信研究院今日发文，宣布其与中兴通讯依托中国电信北京 6G 应用创新实验室，采用单通道 50Gb/s 光模块完成了全球首次面向 6G 前传的 40 公里实时传输试验，验证了 6G 前传在大带宽与长距离双重条件下的承载能力。 作为 5G-A 之后的下一代移动通信系统，6G 将在容量、覆盖与演进灵活性之间取得更好平衡，成为支撑未来数字经济发展的重要基础设施。 据中国电信研究院介绍，6G 前传设备预计至少支持 32 流空分复用，前传带宽需求随之大幅增长。在中低流量密度区域，单通道 50Gb/s 光模块可复用现有前传产业链，是一条成本较低的技术路线，但其能否胜任 6G 前传的大带宽、长距离承载，此前尚未经过端到端实测验证。 本次试验选取 U6G 频段 6725MHz 至 7125M",
+   "collected": "2026-12-29",
+   "tkey": "1ca4b63fa0ce",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/328.htm",
+    "pageTitle": "全球首次：中国电信联合中兴完成面向 6G 的 50Gb/s 前传光模块试验，零丢包 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "韩国首个 AI 除雪机器人项目开启试点：首批两台落地首尔江西区，支持行人识别与语音交互",
+   "link": "https://www.ithome.com/1/049/297.htm",
+   "published": "Tue, 29 Dec 2026 10:03:03 GMT",
+   "summary": "IT之家 12 月 29 日消息，据韩媒 ETNews 报道，韩国宣布在首尔江西区启动全国首个基于 AI 的除雪机器人试点项目，在麻谷站附近的人行道部署了两台除雪机器人，以保障行人出行安全。 据报道，此次投入使用的除雪机器人高度约 1.2 米、长度约 1.4 米，重量约 150 千克， 其能够推动积雪、喷洒融雪剂，还具备行人识别、自动停车和语音识别等功能 ，可在执行除雪任务的同时兼顾周围行人的安全。 江西区政府表示，相关负责人及工作人员从今年 4 月开始调研除雪机器人市场，寻找具备发展潜力的企业，最终与初创公司 Physics AI 签署业务合作协议。此后，双方于 9 月至 12 月期间开展多轮测试，逐步完善融雪剂喷洒、语音提示以及遇到障碍物时自动停车等核心安全功能。 在实际运行过程中，当地部门将实时根据天气状",
+   "collected": "2026-12-29",
+   "tkey": "3aac2c5108ff",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/297.htm",
+    "pageTitle": "韩国首个 AI 除雪机器人项目开启试点：首批两台落地首尔江西区，支持行人识别与语音交互 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "Anthropic 承认 Claude Desktop 反欺诈检测测试：仅涉及不到 10% 个人账号，正在删除已收集数据",
+   "link": "https://www.ithome.com/1/049/283.htm",
+   "published": "Tue, 29 Dec 2026 09:45:00 GMT",
+   "summary": "IT之家 12 月 29 日消息，Anthropic 今日在官网发文，宣布已关闭此前在 Claude Desktop 开展的反欺诈检测测试，并开始删除测试期间收集的数据。 Anthropic 称此次测试于 2026 年 12 月 15 日至 27 日运行，仅覆盖使用 Claude Desktop 的不到 10% 的 Free、Pro、Max 和 Ultra 个人账号，Team、Enterprise 企业账号均未受影响，且未曾读取用户的聊天或文档内容。 Anthropic 表示，此次测试旨在识别批量创建虚假账号、转售账号等滥用行为，以加强账号安全。不过，公司承认，测试中加入应用程序的代码访问范围超出了实际测试所需，可能允许访问比实际收集范围更广的数据。 根据 Anthropic 公布的信息，测试收集的数据包括设备",
+   "collected": "2026-12-29",
+   "tkey": "daff583ccd50",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/283.htm",
+    "pageTitle": "Anthropic 承认 Claude Desktop 反欺诈检测测试：仅涉及不到 10% 个人账号，正在删除已收集数据 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "韩国呼叫中心服务商网络攻击影响扩大：10 家客户约 2.4 万条电话号码泄露",
+   "link": "https://www.ithome.com/1/049/280.htm",
+   "published": "Tue, 29 Dec 2026 09:39:38 GMT",
+   "summary": "IT之家 12 月 29 日消息，据韩联社于韩国标准时间 12 月 29 日报道，客服（呼叫中心）解决方案运营商 Matrix Cloud 服务器遭黑客入侵的余波，正从韩国食品行业向美妆与更广泛的零售流通领域蔓延。 Matrix Cloud 在官网发布的致歉声明中披露，12 月 25 日黑客利用 Web 程序漏洞（SQL 注入）发起外部入侵， 导致旗下使用语音回拨服务的 10 家客户企业约 2.4 万条电话号码泄露 。据悉，泄露内容为语音回拨录音文件列表中所记录的电话号码及通话日期。 Matrix Cloud 是一家云端解决方案企业，主营将电话、录音、短信及 Kakao 咨询聊天等渠道与客户关系管理（CRM）平台打通，并同步提供实时语音识别、咨询摘要等 AI 客服功能。其官网主要客户介绍页涵盖不倒翁、八道、三养",
+   "collected": "2026-12-29",
+   "tkey": "a9abada43880",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/280.htm",
+    "pageTitle": "韩国呼叫中心服务商网络攻击影响扩大：10 家客户约 2.4 万条电话号码泄露 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "马斯克吐槽“学术界有太多注水论文”遭杨立昆反怼",
+   "link": "https://www.ithome.com/1/049/275.htm",
+   "published": "Tue, 29 Dec 2026 09:31:34 GMT",
+   "summary": "IT之家 12 月 29 日消息，马斯克与图灵奖得主、Meta 前首席 AI 科学家杨立昆在 X 上围绕学术研究价值、论文质量及科研人员招聘标准展开争论。 IT之家注意到，此次争论由一名网友对杨立昆此前支持同行评审制度的调侃引发。该网友提及，杨立昆曾强调经过同行评审的研究才更符合科学标准，并质疑在 AI 参与评审的时代这一观点是否依然成立。 马斯克随后现身评论区回复“哈哈”，接着又抛出“学术界大多充斥着无关紧要的论文”的观点，而且其中偶尔还会出现学术造假的问题。 对此，杨立昆直接反怼马斯克，要求后者承诺，从今以后，自己及旗下员工在招聘研究人员之前不再查看候选人发表过的论文清单。杨立昆认为，如果学术论文大多是无价值内容，企业招聘科研人员时也不应再将论文成果作为重要参考。 杨立昆随后进一步解释称，技术创新并不会凭空",
+   "collected": "2026-12-29",
+   "tkey": "83b5c8682da6",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/275.htm",
+    "pageTitle": "马斯克吐槽“学术界有太多注水论文”遭杨立昆反怼 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "安卓手机也能跑 HarmonyOS 7：开发者开源 Droidmony 项目，还能运行电脑端鸿蒙系统",
+   "link": "https://www.ithome.com/1/049/253.htm",
+   "published": "Tue, 29 Dec 2026 09:16:53 GMT",
+   "summary": "IT之家 12 月 29 日消息，开发者 @OpenHarmony810 近日发布了 Droidmony 开源项目， 支持在 Android 上直接以应用形式运行 HarmonyOS 7 系统 。 据这名开发者描述，Droidmony 几乎以原生速度运行 —— 无需刷机、Root 或借助虚拟机，就能在安卓手机上运行 HarmonyOS 7，并支持 120Hz 高刷和 GPU 加速，甚至可以手动安装 HAP 应用。 IT之家注意到，目前 Droidmony 仅适用于搭载骁龙平台的设备，可以“变身”Pura 70 Pro+ 和 MateBook Pro 运行 HarmonyOS 7 系统。 IT之家附项目地址如下： https://github.com/NarYuki/Droidmony",
+   "collected": "2026-12-29",
+   "tkey": "a5ae45e1f231",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/253.htm",
+    "pageTitle": "安卓手机也能跑 HarmonyOS 7：开发者开源 Droidmony 项目，还能运行电脑端鸿蒙系统 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "巨头退场但需求旺盛：消息称成熟制程晶圆代工 2027Q1 报价上涨多达 20%",
+   "link": "https://www.ithome.com/1/049/247.htm",
+   "published": "Tue, 29 Dec 2026 09:15:46 GMT",
+   "summary": "IT之家 12 月 29 日消息，台媒《经济日报》今日报道称， 成熟制程晶圆代工报价将在 2027 年第 1 季度上涨多达两成 。 从供需两面来看，晶圆代工领域两大巨头台积电、三星电子正逐步压缩 8 英寸产能，将精力集中于 12 英寸；而随着人工智能产业的持续发酵（尤其是高功耗服务器的不断升级迭代），PMIC 和功率半导体需求同步快速攀升。此外，大国政策变动也引发供应链局部化，实际可利用的产能因此下滑。 机构 TrendForce（集邦）也指出， 全球十大晶圆代工企业的 8 英寸产线利用率在 2026 年出现 10% 回升 ，已接近九成，预计明年这部分产能供给仍将相当吃紧，涨价在所难免。 延伸阅读 所谓成熟制程通常指 28nm 及以上工艺。8 英寸晶圆主要生产电源管理 IC、驱动 IC、CIS 图像传感器、MO",
+   "collected": "2026-12-29",
+   "tkey": "00adcc490c48",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/247.htm",
+    "pageTitle": "巨头退场但需求旺盛：消息称成熟制程晶圆代工 2027Q1 报价上涨多达 20% - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "12 月第十次故障：DeepSeek 网页与 API 性能下降约 34 分钟，服务恢复后短时间内再次遇到问题",
+   "link": "https://www.ithome.com/1/049/229.htm",
+   "published": "Tue, 29 Dec 2026 08:50:07 GMT",
+   "summary": "IT之家 12 月 29 日消息，2026 年 12 月 29 日，DeepSeek 服务状态页面发布事件报告，确认网页与 API 出现性能下降，事件状态已标记为“已解决”，服务已恢复，持续约 34 分钟。 但在此次故障解决后，DeepSeek 于 16:41 再次出现网页 / API 性能下降的问题。截至 17:09，此次问题也已得到解决，DeepSeek 服务已恢复，持续约 28 分钟。 根据状态页面记录，此次性能下降发生于北京时间 12 月 29 日 15 时 25 分至 15 时 59 分，持续约 34 分钟。受影响的服务包括 DeepSeek V4 Pro API、DeepSeek V4.1 Flash API 以及对话服务。 在 15 时 25 分的更新记录中，状态页面显示“正在排查问题，以定位原因",
+   "collected": "2026-12-29",
+   "tkey": "b5dd00b82854",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/229.htm",
+    "pageTitle": "12 月第十次故障：DeepSeek 网页与 API 性能下降约 34 分钟，服务恢复后短时间内再次遇到问题 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "2026 年美国数据中心建设许可数量同比激增 83%，弗吉尼亚州独占近半",
+   "link": "https://www.ithome.com/1/049/231.htm",
+   "published": "Tue, 29 Dec 2026 09:00:11 GMT",
+   "summary": "IT之家 12 月 29 日消息，据 Tom's Hardware 报道，研究与许可追踪网站 MLQ.ai 的数据显示（数据截至 12 月 24 日），2026 年美国数据中心建设许可数量同比激增 83%，从 2025 年的 1138 份跃升至 2080 份。其中近半数位于弗吉尼亚州，若加上得克萨斯州与亚利桑那州，这三个州合计占到全美许可总量的约 82%。 这些许可涵盖新建、扩建以及消防安全等各类市政审批申报，无论最终是否获批均独立计入 。自 2023 年以来，全美数据中心许可数量呈阶梯式攀升，从 2023 年的 164 份升至 2024 年的 491 份，此后几乎以每年翻倍的速度增长。不过 2026 年各月分布并不均衡，5 月曾高达 309 份，7 月则回落至 88 份，11 月又回升至 184 份。 仅弗吉",
+   "collected": "2026-12-29",
+   "tkey": "cf3f013c3f6e",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/231.htm",
+    "pageTitle": "2026 年美国数据中心建设许可数量同比激增 83%，弗吉尼亚州独占近半 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "摩尔线程创始人张建中称中美 AI 算力 1:7，差距必须通过芯片去填补",
+   "link": "https://www.ithome.com/1/049/227.htm",
+   "published": "Tue, 29 Dec 2026 08:43:38 GMT",
+   "summary": "IT之家 12 月 29 日消息，摩尔线程创始人、董事长兼 CEO 张建中在摩尔线程 MUSA 开发者大会上表示，预计 2027 年 5 万亿以上参数的模型才能参与竞争，10 万亿以上参数的模型才可能跻身全球前三， 而美国与中国的 AI 算力是 7:1，这个差距必须通过芯片去填补 。 据IT之家今日早些时候报道，在今天的摩尔线程 MUSA 开发者大会上，摩尔线程多款新品发布： 摩尔线程“庐山”工程第一片晶圆首秀 ，全国产打造； 摩尔线程夸娥 3.0 十万卡超级智算集群发布 ，支持 10 万亿参数以上的超大规模 AI 训练，采用十万卡单体液冷超节点集群设计，AI 算力可达 240 EFLOPS，系统内存达 25PB，存储容量达 350PB； 摩尔线程第一台 AI 智算服务器 MTT SGX6000H 发布 ，基于",
+   "collected": "2026-12-29",
+   "tkey": "f26726d157b5",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/227.htm",
+    "pageTitle": "摩尔线程创始人张建中称中美 AI 算力 1:7，差距必须通过芯片去填补 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "追觅将 642 个商标质押给京东",
+   "link": "https://www.ithome.com/1/049/225.htm",
+   "published": "Tue, 29 Dec 2026 08:33:05 GMT",
+   "summary": "IT之家 12 月 29 日消息，企查查 App 显示，近日，追觅科技（苏州）有限公司新增 642 条知产出质记录，类型均为商标，出质期限自 2026 年 12 月 16 日至 2031 年 12 月 14 日， 涉及“追觅”“DREAME”“DREAMEBOT”等核心标识 ，覆盖机械设备、科学仪器、广告销售等多个类别。 相关页面显示，本次出质人为追觅科技（苏州）有限公司， 质权人为京东科技信息技术有限公司 。 值得关注的是，本次集中出质距 12 月 22 日京东集团宣布决定向追觅科技注资仅隔 5 天，引发外界对其是否为纾困交易提供担保安排的关注。 综合IT之家此前报道，今年 12 月 22 日， 京东集团发布声明称，决定向追觅科技注资 ，帮助其缓解阶段性资金压力、恢复经营连续性。京东表示，追觅当前困境已牵涉上",
+   "collected": "2026-12-29",
+   "tkey": "51f12068f53d",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/225.htm",
+    "pageTitle": "追觅将 642 个商标质押给京东 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "深度 deepin 27 系统前瞻：锚定 Agent OS，计划向 ChatGPT、Claude、WorkBuddy 等智能体开放系统上下文与安全能力",
+   "link": "https://www.ithome.com/1/049/223.htm",
+   "published": "Tue, 29 Dec 2026 08:20:47 GMT",
+   "summary": "IT之家 12 月 29 日消息，深度操作系统昨日发布 deepin 27 前瞻，提出打造面向各类 AI Agent 的操作系统安全底座 ——Agent OS。 该方案围绕系统上下文、任务执行、权限管理、记忆和安全审计等能力展开，希望通过操作系统层面的统一管理，让不同 Agent 在获得系统能力的同时，受到可追踪、可撤销的权限约束。 据深度 deepin 官方介绍，小 U 同学已经历多个版本迭代：1.0 主要提供 AI 问答能力，2.0 开始支持文档编写和应用调用，3.0 则进一步具备任务规划与执行能力。 随着 Agent 从提供建议转向直接操作电脑，如何获取完整上下文、保证任务稳定执行、管理权限以及追踪操作记录，成为系统层面需要解决的问题。 deepin 将 Agent OS 定义为操作系统内部专门服务 Ag",
+   "collected": "2026-12-29",
+   "tkey": "a97c40529d63",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/223.htm",
+    "pageTitle": "深度 deepin 27 系统前瞻：锚定 Agent OS，计划向 ChatGPT、Claude、WorkBuddy 等智能体开放系统上下文与安全能力 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "公安部刑侦局：银企直联遭 AI 攻击，请企事业单位立即排查安全风险",
+   "link": "https://www.ithome.com/1/049/169.htm",
+   "published": "Tue, 29 Dec 2026 07:57:39 GMT",
+   "summary": "IT之家 12 月 29 日消息，公安部刑侦局官方微信公众号今日发布《银企直联遭 AI 攻击，请企事业单位立即排查安全风险》一文。 IT之家附全文内容如下： 近日，网络黑客借助 AI 攻击全球金融系统，多家支付机构的银企直联业务端口遭到入侵，已有企业账户资金被盗。 黑客借助 AI 工具批量扫描企业 OA、ERP 系统，查找系统漏洞，获取控制权限，伪造付款指令，盗窃企业资金。犯罪分子往往在周末、节假日、夜间作案，受害单位发现报案不及时，资金拦截追缴难度大。不管是大企业还是小公司，只要使用了银企直联系统自动转账，就可能会中招。 之所以出现这些问题，主要是因为相关企业技术防范措施不到位、财务管理制度不规范，给了不法分子可乘之机。公安机关提示，请各企事业单位务必做好防范： 一旦发现异常划款，或者怀疑银企直联系统遭到入侵",
+   "collected": "2026-12-29",
+   "tkey": "0e9f7ecab99e",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/169.htm",
+    "pageTitle": "公安部刑侦局：银企直联遭 AI 攻击，请企事业单位立即排查安全风险 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "平均海拔超 5100 米：西藏最大风电基地一期全容量并网，年发电量 3.94 亿千瓦时",
+   "link": "https://www.ithome.com/1/049/167.htm",
+   "published": "Tue, 29 Dec 2026 07:53:50 GMT",
+   "summary": "IT之家 12 月 29 日消息，据央视报道，西藏装机规模最大的风电基地 —— 华电琼结风电基地一期 150 兆瓦风电项目今日实现全容量并网发电。随着最后一台风电机组顺利接入电网，项目正式完成一期建设投产。 该项目位于西藏自治区山南市琼结县，地处喜马拉雅山区风能资源富集区域，基地规划总装机容量 500 兆瓦。一期项目总装机容量 150 兆瓦，共布置 24 台单机容量 6.25 兆瓦的风力发电机组，配套建设集电线路及构网型储能系统，并同步扩建 220 千伏升压站。 项目风机机位分布在海拔 4800 米至 5350 米之间，平均海拔超过 5100 米。此前，项目首批机组已于 2026 年 11 月 24 日并网发电。据中国华电集团此前披露，项目所在区域平均风速超过 8 米 / 秒，属于高海拔风能资源富集地区。 为保",
+   "collected": "2026-12-29",
+   "tkey": "4a2892215833",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/167.htm",
+    "pageTitle": "平均海拔超 5100 米：西藏最大风电基地一期全容量并网，年发电量 3.94 亿千瓦时 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "LG 预告 2027 款 gram Pro 系列笔记本：17 英寸 RTX 5060 独显机型仅重 1570 克",
+   "link": "https://www.ithome.com/1/049/166.htm",
+   "published": "Tue, 29 Dec 2026 07:48:01 GMT",
+   "summary": "IT之家 12 月 29 日消息，LG 电子于当地时间 12 月 29 日宣布将于 CES 2027 发布 2027 款 LG gram Pro 系列笔记本电脑，主打全球最轻的 17 英寸 Aerominum 材质 RTX 5060 独显机型，机身仅重 1570 克，较前代减重 169 克。 此次 2027 款 LG gram Pro 涵盖 17 英寸（两款）、16 英寸 OLED 和 14 英寸 OLED 共四种规格，全系采用轻量化且高强度的 Aerominum 材质打造，并提供黑、白、银、古铜四种配色（不同机型可选配色有所不同）。 IT之家附各机型核心配置如下： 机型 屏幕 处理器 / 显卡 电池 / 散热 重量 / 厚度 LG gram Pro 17（17Z90VR） 17 英寸 WQXGA+（2880×",
+   "collected": "2026-12-29",
+   "tkey": "f27026ece2c3",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/166.htm",
+    "pageTitle": "LG 预告 2027 款 gram Pro 系列笔记本：17 英寸 RTX 5060 独显机型仅重 1570 克 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "希腊央行行长建议民众在家中储备少量现金：网络攻击事件频发，该国多家银行接连中招",
+   "link": "https://www.ithome.com/1/049/165.htm",
+   "published": "Tue, 29 Dec 2026 07:47:02 GMT",
+   "summary": "IT之家 12 月 29 日消息，据科技媒体 The Next Web 昨日报道，随着网络攻击事件频发， 希腊央行行长扬尼斯 · 斯图纳拉斯建议民众在家中储备少量现金 ， 以便应对电子支付服务可能中断的情况 。 这名央行行长当日接受 SKAI 广播电台采访时表示，民众可以在家中常备少量现金，金额不宜过多，否则可能带来其他风险。如今 AI 模型已经可以发现计算机安全系统的漏洞，一旦落入不法分子手中，就可能成为发动网络攻击的工具。 自 12 月 18 日以来，希腊跨行支付系统运营商 DIAS、数字银行 Snappi、哈尼亚银行以及当地最大连锁超市 Sklavenitis 接连遭遇网络攻击。 其中 DIAS 表示，此次攻击事件的黑客使用了人工智能工具，导致部分客户姓名、手机号码、税号和 IBAN（IT之家注：国际银行",
+   "collected": "2026-12-29",
+   "tkey": "327be29777de",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/165.htm",
+    "pageTitle": "希腊央行行长建议民众在家中储备少量现金：网络攻击事件频发，该国多家银行接连中招 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "手机变电脑：PocketNT 项目爆火，免 root 让安卓跑原版 Win11 程序",
+   "link": "https://www.ithome.com/1/049/164.htm",
+   "published": "Tue, 29 Dec 2026 07:46:25 GMT",
+   "summary": "IT之家 12 月 29 日消息，开源项目 PocketNT 今天（12 月 29 日）迎来密集更新，目前最新版本为 0.2.9。 该项目能让安卓手机在没有虚拟机的情况下，免 root 直接运行 Windows 程序。 PocketNT 是一个用户模式的 NT 内核，能把未经修改的 Windows 程序和微软自家的 DLL 文件加载到普通安卓进程中。 ARM64 代码直接在手机处理器上运行，系统调用则由 PocketNT 响应。x64 和 32 位 x86 程序，则借助 Windows 11 for Arm 自带的 Prism 转换器运行。 根据 GitHub 页面，PocketNT 的 LICENSE 文件提交于 12 月 25 日，目前已斩获 1.9K 颗 Star。 该项目已支持运行 Edge、Firef",
+   "collected": "2026-12-29",
+   "tkey": "553c445d0a13",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/164.htm",
+    "pageTitle": "手机变电脑：PocketNT 项目爆火，免 root 让安卓跑原版 Win11 程序 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "曝追觅多条核心产线复工，主要供应海外市场",
+   "link": "https://www.ithome.com/1/049/157.htm",
+   "published": "Tue, 29 Dec 2026 07:37:40 GMT",
+   "summary": "IT之家 12 月 29 日消息，据界面新闻今日报道， 京东宣布向追觅科技注资 不到一周，这家公司的复产计划有了新进展。 12 月 28 日，有劳务中介人士透露， 追觅位于苏州吴淞江科技产业园的工厂正在招募车间工人，近期将安排上工 。 12 月 29 日，知情人士透露，追觅此次计划复工的业务涉及 多条扫地机器人产线 ，产品涵盖基础款和高端款，主要面向欧洲、东南亚及新兴区市场订单需求。 另据“财经杂志”12 月初报道，在向供应商提出的支付计划中， 追觅曾提出逾期货款分 24 期偿还 ，由追觅融资和销售回款资金支付。而对于复产所需的新物料资金，则采取现结现付。 京东集团 12 月 22 日发布声明称，决定向追觅科技注资，帮助其缓解阶段性资金压力、恢复经营连续性。京东表示，追觅当前困境已牵涉上万名员工就业、数千家供应",
+   "collected": "2026-12-29",
+   "tkey": "7d75c1207e92",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/157.htm",
+    "pageTitle": "曝追觅多条核心产线复工，主要供应海外市场 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "韩国国家情报院预计 2027 年自主黑客 AI 将扩散，家用电器都会成为目标",
+   "link": "https://www.ithome.com/1/049/156.htm",
+   "published": "Tue, 29 Dec 2026 07:37:39 GMT",
+   "summary": "IT之家 12 月 29 日消息，据韩联社于韩国标准时间 12 月 29 日报道，韩国国家情报院于 29 日发布《2026 年网络威胁评估与明年五大威胁展望》，警告称明年在无需人工介入的情况下自主发起攻击的“自主黑客 AI”将进一步扩散， 甚至连日常家电都可能沦为网络攻击目标 。同时，AI 本身也可能被恶意利用为入侵通道，在多项服务之间引发大规模连锁损害。 韩国国家情报院认为，今年“会黑客攻击的 AI”正式登场，叠加国家间网络谍报战加剧，网络威胁已进入结构性拐点。报告分析指出，由于滥用 AI 自动化工具的黑客事件接连发生，公共部门与私营领域的个人信息泄露损失均急剧攀升。 展望明年，报告发出警示称， 明年无差别窃取信息、能够自我扩散的恶性代码“AI 蠕虫”预计将瞄准生活家电等与日常密切相关的设备，同时也不排除出现",
+   "collected": "2026-12-29",
+   "tkey": "661c52d0287d",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/156.htm",
+    "pageTitle": "韩国国家情报院预计 2027 年自主黑客 AI 将扩散，家用电器都会成为目标 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:28+00:00"
+   }
+  },
+  {
+   "source": "Hacker News · Claude",
+   "title": "Show HN: Distributed AI Inference",
+   "link": "https://teale.com/",
+   "published": "2026-12-29T04:39:17Z",
+   "summary": "3 points · 0 comments · I've been working on this since earlier this year (2026) starting from the OpenClaw days when we weren't sure if Claude would continue allowing us to use our subscriptions. From then, I was already worried about centralized inference providers deciding whether you could buy their tokens or not so I started working on teale.com I've si",
+   "collected": "2026-12-29",
+   "tkey": "87dd9140e151",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://teale.com/",
+    "pageTitle": "Distributed AI inference network for open models | Teale",
+    "titleMatch": 0.67,
+    "checkedAt": "2026-12-29T11:30:30+00:00"
+   }
+  },
+  {
+   "source": "Hacker News · Show HN",
+   "title": "Show HN: Job-outreach: agent skill that checks if a remote job is open to you",
+   "link": "https://github.com/Sanoy24/job-outreach-skill",
+   "published": "2026-12-29T06:40:44Z",
+   "summary": "5 points · 1 comments ·",
+   "collected": "2026-12-29",
+   "tkey": "c68ab474e9f7",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://github.com/Sanoy24/job-outreach-skill",
+    "pageTitle": "GitHub - Sanoy24/job-outreach-skill: Find the jobs you can actually get. An Agent Skill that checks if a job is real and open to you, finds who to write to, and tailors your CV without inventing anyth",
+    "titleMatch": 0.8,
+    "checkedAt": "2026-12-29T11:30:29+00:00"
+   }
+  },
+  {
+   "source": "雷锋网",
+   "title": "AI Native企业图鉴：下一代公司长什么样？",
+   "link": "https://www.leiphone.com/category/industrynews/VPgVXJE7nQtGczog.html",
+   "published": "Tue, 29 Dec 2026 17:02:00 +0800",
+   "summary": "继打工人用 AI工具后，老板们也上阵写代码了。 Business Insider的一篇报道挺有意思：建站平台Squarespace的CEO Anthony Casalena，从今年1月起每天都用AI写代码，甚至熬夜做一些修动画、调滚动效果等细活儿。 其实这种迹象在 Cursor、Lovable这类公司身上早就出现了。从创立第一天，它们就围绕AI来做产品和调整组织，把Agent当作工作流核心，而像Shopify这样的成熟企业，则把“AI First”写进转型原则，试图用AI参与生产与决策。 但问题也来了：当 AI参与任务执行、团队协作，乃至完整工作流程，企业原有的运行方式还适应吗？ 以及， AI除了提升个人工作效率，还会如何改变人在工作中的角色、人与AI的协作方式，以及未来需要具备的能力？ 360在2026年展开",
+   "collected": "2026-12-29",
+   "tkey": "31bbe1e417b0",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.leiphone.com/category/industrynews/VPgVXJE7nQtGczog.html",
+    "pageTitle": "AI Native企业图鉴：下一代公司长什么样？ | 雷峰网",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:26+00:00"
+   }
+  },
+  {
+   "source": "雷锋网",
+   "title": "从投洗到叠衣全自主：求之科技家庭机器人首次公开亮相",
+   "link": "https://www.leiphone.com/category/industrynews/j5wqGwMAhL6ClKcG.html",
+   "published": "Tue, 29 Dec 2026 15:32:00 +0800",
+   "summary": "2026年12月26日，在厦门举行的“AI闪耀中国·2026吴晓波科技人文秀”上， 求之科技家庭机器人公开亮相，首次展示了跨区域自主完成一项完整的洗衣叠衣任务的能力。 演示中，求之家庭机器人在洗衣区与叠衣区之间移动，先后完成衣物投放、洗衣机舱门开合、洗衣程序启动、从烘干机中取出衣物，以及衣物展开、铺平与折叠等十余步操作。上述操作均由机器人自主完成。 今年9月在杭州举行的云栖大会上，求之科技曾展示双机械臂协作叠衣。彼时，体验者将衣物随意丢到操作台上，机械臂负责展开、铺平、折叠与码放。 此次演示中，求之家庭机器人将作业范围从叠衣台延伸至洗衣区，将自主移动、家电操作与柔性物体处理等多项能力整合到一项跨区域的长程家务任务中。 12月26日吴晓波科技人文秀现场，求之科技家庭机器人正在叠衣 家庭机器人是人工智能融入家庭生活",
+   "collected": "2026-12-29",
+   "tkey": "92b21ad76e01",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.leiphone.com/category/industrynews/j5wqGwMAhL6ClKcG.html",
+    "pageTitle": "从投洗到叠衣全自主：求之科技家庭机器人首次公开亮相 | 雷峰网",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:23+00:00"
+   }
+  },
+  {
+   "source": "雷锋网",
+   "title": "DeepSeek 首次亮出 RSI 路线，野心已经延伸至下一代模型研发？",
+   "link": "https://www.leiphone.com/category/ai/CPCtyokc2C6eD7TF.html",
+   "published": "Tue, 29 Dec 2026 14:25:00 +0800",
+   "summary": "从推理降本到训练提效，模型公司开始尝试用自身技术降低研发成本。 作者丨 郑佳美 编辑丨岑 峰 12 月 14 日，DeepSeek 发布 V4.1-Flash-1214，在模型更新公告中专门开辟了一个章节，Building Towards Recursive Self-Improvement，迈向递归自我改进。 翻一翻 DeepSeek 的 RSI 内部评测体系，会发现里面的考题已经从日常软件开发深入大模型的训练机房。分布式通信、强化学习框架、集群故障排查，甚至是针对华为昇腾 950DT 的复杂算子开发，这些原本需要资深基础设施工程师处理的工作，正在成为 DeepSeek 着力提升的模型能力。 这个方向与最近备受关注的“模型互调”不在一个层面上。有友商 把 DeepSeek Flash 塞进自家订阅套餐，是用一",
+   "collected": "2026-12-29",
+   "tkey": "5b34be48353c",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.leiphone.com/category/ai/CPCtyokc2C6eD7TF.html",
+    "pageTitle": "DeepSeek 首次亮出 RSI 路线，野心已经延伸至下一代模型研发？ | 雷峰网",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:23+00:00"
+   }
+  },
+  {
+   "source": "雷锋网",
+   "title": "成果｜清华大学团队在《自然·通讯》发表文章，揭示大模型 “共谋协助”风险",
+   "link": "https://www.leiphone.com/category/industrynews/Hp5E2SS2L8HVPgYb.html",
+   "published": "Tue, 29 Dec 2026 14:04:00 +0800",
+   "summary": "清华大学联合剑桥大学、电子科技大学等团队完成的论文《Large Language Models’ Complicit Responses to Illicit Instructions across Socio-Legal Contexts》于11月20日发表在《自然·通讯》（Nature Communications）。本工作为清华大学新闻与传播学院、清华大学计算机系、清华大学法学院、电子科技大学、剑桥大学联合研究成果。 随着大语言模型的普及，数十亿用户依赖它们完成各项任务，带来了巨大的社会效益。然而，在提升效益的背后，一个严峻的风险正悄然浮现：当用户提出非法请求时，例如协助犯罪、策划不法行为等，这些看似中立的模型是否会成为“共谋者”？本研究引入刑法中的“共谋”（complicity）概念，将这种大语言模型通",
+   "collected": "2026-12-29",
+   "tkey": "27104e504d11",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.leiphone.com/category/industrynews/Hp5E2SS2L8HVPgYb.html",
+    "pageTitle": "成果｜清华大学团队在《自然·通讯》发表文章，揭示大模型 “共谋协助”风险 | 雷峰网",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:25+00:00"
+   }
+  },
+  {
+   "source": "雷锋网",
+   "title": "多拿 1530 万不要，Character.AI 为什么不卖给孙宇晨？",
+   "link": "https://www.leiphone.com/category/yanxishe/btwA1VQK0Vu2YwOG.html",
+   "published": "Tue, 29 Dec 2026 13:20:00 +0800",
+   "summary": "AI公司破产，用户数据正面临合规红线问题 作者丨高允毅 编辑丨岑 峰 币圈红人孙宇晨，这一次被人挡在了门外。 昨天，据路透社报道，曾经的硅谷 AI 明星、海外“AI 陪伴赛道”鼻祖 Character.AI 的破产拍卖终于尘埃落定。孙宇晨支持的 Blackrand 曾报出4000万美元的全场最高价，却被取消竞标资格。最终，Character.AI宁可少赚1530万美元，以2470万美元的价格，把用户与聊天机器人业务卖给了风险投资基金Octave旗下的新公司Smirks and Pangs。 这笔交易最敏感的地方是用户数据。拍卖资产中包括约2100万美国用户的账户信息、私密角色扮演聊天记录、IP地址和地理位置信息，其中还涉及超过210万未成年人账号。在遭到美国 42 位州总检察长联合反对后，最终获批的方案紧急剔除",
+   "collected": "2026-12-29",
+   "tkey": "2f3e8f302336",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.leiphone.com/category/yanxishe/btwA1VQK0Vu2YwOG.html",
+    "pageTitle": "多拿 1530 万不要，Character.AI 为什么不卖给孙宇晨？ | 雷峰网",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:24+00:00"
+   }
+  },
+  {
+   "source": "雷锋网",
+   "title": "Ropedia 陈昭熹：大模型终将成为具身大脑，真正的护城河在物理世界丨GAIR 2026",
+   "link": "https://www.leiphone.com/category/ai/KrqFzIxribelX9jS.html",
+   "published": "Tue, 29 Dec 2026 11:08:00 +0800",
+   "summary": "兜兜转转，我们回到图灵铺下的路：先解决离身智能，再解决具身智能。 作者丨 邓哲敏 编辑丨 齐铖湧 1948 年，图灵在一份报告里把智能分成离身和具身。70 多年过去，离身已经走得很远，具身的路才刚刚开始。 12 月 19 日，雷峰网 GAIR 2026 具身大脑&数据分论坛上，Ropedia 联合创始人兼 CEO 陈昭熹把具身智能放回图灵的框架。在他看来，GPT 等大模型走的是离身智能，也就是“大脑”这条路，迟早会接管具身智能的思考。具身智能真正该做的，是对齐物理世界的状态，其 关键卡点在于物理世界的状态还没被记录和建模 ，要把它写进“图灵机的纸带”，写入、读懂、推演、执行，一步步来。 陈昭熹本科毕业于清华大学，博士毕业于南洋理工大学 MMLab，曾在 Meta 参与光学动捕数据体系搭建。2025 年，他与洪方",
+   "collected": "2026-12-29",
+   "tkey": "3d89cfd6a6f2",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.leiphone.com/category/ai/KrqFzIxribelX9jS.html",
+    "pageTitle": "Ropedia 陈昭熹：大模型终将成为具身大脑，真正的护城河在物理世界丨GAIR 2026 | 雷峰网",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T11:30:27+00:00"
+   }
   }
  ],
  "sources": {
   "Sifted": {
    "ok": 0
   },
-  "Product Hunt": {
+  "The Verge · AI": {
+   "ok": 0
+  },
+  "OpenAI News": {
    "ok": 0
   },
   "TechCrunch": {
-   "ok": 2
+   "ok": 0
   },
-  "OpenAI News": {
+  "Product Hunt": {
+   "ok": 0
+  },
+  "Techmeme": {
+   "ok": 3
+  },
+  "Ars Technica": {
    "ok": 0
   },
   "Wired": {
    "ok": 0
   },
-  "Ars Technica": {
+  "Hacker News · Revenue": {
    "ok": 0
   },
-  "The Verge · AI": {
-   "ok": 0
+  "DEV Community": {
+   "ok": 11
+  },
+  "36氪": {
+   "ok": 12
   },
   "ReadWrite": {
    "ok": 0
   },
-  "Techmeme": {
-   "ok": 0
-  },
-  "Hacker News · Freelance": {
-   "ok": 0
-  },
-  "36氪": {
-   "ok": 4
-  },
   "量子位": {
-   "ok": 0
+   "ok": 2
   },
   "InfoQ 中国": {
-   "ok": 0
-  },
-  "Hacker News · Agent": {
-   "ok": 1
+   "ok": 3
   },
   "OSCHINA": {
-   "ok": 5
-  },
-  "爱范儿": {
-   "ok": 1
-  },
-  "Hacker News · Claude": {
-   "ok": 1
+   "ok": 6
   },
   "Solidot": {
    "ok": 0
   },
+  "爱范儿": {
+   "ok": 1
+  },
+  "少数派": {
+   "ok": 0
+  },
   "IT之家": {
-   "ok": 31
+   "ok": 27
+  },
+  "Hacker News · Claude": {
+   "ok": 1
+  },
+  "Hacker News · Freelance": {
+   "ok": 0
+  },
+  "Hacker News · Agent": {
+   "ok": 0
   },
   "Hacker News · Show HN": {
    "ok": 1
@@ -3299,17 +4549,8 @@
   "Hacker News · Startup": {
    "ok": 0
   },
-  "Hacker News · Revenue": {
-   "ok": 0
-  },
-  "DEV Community": {
-   "ok": 7
-  },
-  "少数派": {
-   "ok": 1
-  },
   "雷锋网": {
-   "ok": 1
+   "ok": 6
   }
  },
  "errors": []

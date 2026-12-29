@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>技术服务商为人工智能开源项目定制社区回复审核与防骗流程 · AI营情报</title>
+<meta name="description" content="围绕真实恶意评论事件，出售维护者审核规范和培训。">
+<link rel="canonical" href="https://shiming-ai.github.io/crazy-friday/i/2026-12-29-pm-03.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crazy Friday · AI营">
+<meta property="og:title" content="技术服务商为人工智能开源项目定制社区回复审核与防骗流程">
+<meta property="og:description" content="围绕真实恶意评论事件，出售维护者审核规范和培训。">
+<meta property="og:url" content="https://shiming-ai.github.io/crazy-friday/i/2026-12-29-pm-03.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../friday.svg">
+<link rel="alternate" type="application/rss+xml" title="AI营每日情报" href="../feed.xml">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8bf3c1;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
+.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em}
+.top .brand img{width:26px;height:24px}
+.top .back{font-size:13px;color:#a8c4b9;padding:8px 0}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:#84a89b;font-size:12.5px;letter-spacing:.02em}
+.crumb b{color:#8bf3c1;font-weight:600}
+h1{font-size:clamp(25px,4.4vw,36px);line-height:1.24;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:17px;line-height:1.65;color:#cfe0d8;margin:0 0 6px}
+.source{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;font-size:13px;color:#8bf3c1;word-break:break-all}
+.sec{margin-top:22px;padding-top:18px;border-top:1px solid #182520}
+.sec h2{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#79d7ae;margin:0 0 7px}
+.sec p{margin:0;font-size:16px;line-height:1.78;color:#d3e0d9}
+.sec.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sec.two>div+div{padding-left:18px;border-left:1px solid #182520}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.clean li{font-size:15.5px;line-height:1.65;color:#d3e0d9}
+ul.tools li b{color:#fff;font-weight:650}
+ul.tools code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8fd8b8;background:#0b1310;border:1px solid #1d2f28;padding:2px 6px;border-radius:6px;margin:0 4px;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid #22362e;border-radius:999px;background:#0b1310;color:#c1e3d5}
+ol.steps{margin:0;padding-left:21px}
+ol.steps li{font-size:16px;line-height:1.75;color:#d3e0d9;margin:6px 0;padding-left:3px}
+ol.steps li::marker{color:#7fd9b0;font-weight:700}
+.score{margin-top:24px;padding:14px 16px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;color:#93aba1;font-size:12.5px;line-height:1.65}
+.score b{color:#8bf3c1}
+.pager{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;min-width:0;display:block;padding:13px 15px;border:1px solid #1f302a;border-radius:14px;background:#0b1210;color:#d7e7df;font-size:13.5px;line-height:1.5}
+.pager a small{display:block;color:#7f9a8f;font-size:11.5px;margin-bottom:3px;letter-spacing:.04em}
+.pager a:hover{border-color:#356453;text-decoration:none}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;padding:18px;border:1px solid #1f3a30;border-radius:16px;background:linear-gradient(140deg,#0e1a16,#0a100e)}
+.cta b{display:block;font-size:16px;color:#f2faf6}
+.cta span{font-size:13px;color:#9bb5aa}
+.cta a{flex:none;padding:11px 15px;border-radius:11px;background:#8bf0be;color:#06130d;font-weight:700;font-size:14px}
+.cta a:hover{text-decoration:none;background:#a6ffd2}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:640px){
+  main{padding:20px 15px 44px}
+  .lead{font-size:16px}
+  .sec p,ol.steps li{font-size:15.5px}
+  .sec.two{grid-template-columns:1fr;gap:14px}
+  .sec.two>div+div{padding-left:0;border-left:0;border-top:1px solid #182520;padding-top:14px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "技术服务商为人工智能开源项目定制社区回复审核与防骗流程", "description": "围绕真实恶意评论事件，出售维护者审核规范和培训。", "datePublished": "2026-12-29T19:34:51+08:00", "dateModified": "2026-12-29T19:34:51+08:00", "inLanguage": "zh-CN", "articleSection": "风险提示", "author": {"@type": "Organization", "name": "Crazy Friday · AI营"}, "publisher": {"@type": "Organization", "name": "Crazy Friday"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://shiming-ai.github.io/crazy-friday/i/2026-12-29-pm-03.html"}, "isPartOf": {"@type": "WebSite", "name": "Crazy Friday · AI营", "url": "https://shiming-ai.github.io/crazy-friday/"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><img src="../friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="../index.html?date=2026-12-29&amp;slot=pm#studio26">← 回到 AI 营情报</a>
+</header>
+<main>
+<article>
+  <div class="crumb"><span>12.29 晚报 19:30</span><span>·</span><b>风险提示</b><span>·</span><span>AI营评分 8.5</span></div>
+  <h1>技术服务商为人工智能开源项目定制社区回复审核与防骗流程</h1>
+  <p class="lead">围绕真实恶意评论事件，出售维护者审核规范和培训。</p>
+  <div class="sec"><h2>发生了什么</h2><p>12月25日，OSCHINA转述BleepingComputer报道，攻击者针对GitHub上活跃的bug报告发布看似对症的修复建议，诱导开发者运行恶意命令。研究者统计到36个账号在45个仓库中发布50条相关评论，涉及OpenAI的Codex等项目。</p><a class="source" href="https://www.oschina.net/news/504555" target="_blank" rel="noopener noreferrer">OSCHINA · Fri, 25 Dec 2026 · 查看原始来源 ↗</a></div>
+  <div class="sec"><h2>信息差与商业价值</h2><p>开源项目的安全管理可以从社区协作流程切入。面向AI开发工具维护者，提供高风险回复的人工审核规则、官方回复模板和贡献者培训，把一次新闻提醒变成可重复使用的项目治理材料。</p></div>
+  <div class="sec"><h2>目标客户与真实需求</h2><p>维护AI编程工具、智能体框架和开发者社区的小团队。目标客户需要帮助贡献者区分官方建议与未经核实的第三方回复，并希望减少维护者反复解释安全注意事项的工作。</p></div>
+  <div class="sec"><h2>工具与入口</h2><ul class="clean tools"><li><b>GitHub</b> <code>平台内搜索“AI Agent”“Codex”</code> — 查看公开项目的贡献指南及社区沟通方式，为客户设计审核和举报流程。</li><li><b>OSCHINA</b> <code>站内搜索“攻击者针对 issue 报错细节”</code> — 核对公开事件事实，制作不包含可执行恶意内容的防骗培训案例。</li><li><b>ChatGPT</b> <code>平台内搜索“ChatGPT”</code> — 根据公开事件生成审核清单和无害的培训情景题，由人工校对后交付。</li></ul></div>
+  <div class="sec two"><div><h2>启动成本</h2><p>前期验证预算0元，使用公开资料和已有文档、模型工具，不采购安全检测软件。</p></div><div><h2>上手时间</h2><p>预计3小时完成首版材料。 · 进阶</p></div></div>
+  <div class="sec"><h2>可测试的收费方式</h2><p>试报价499元/个项目，交付社区安全说明、维护者审核清单、5条标准回复模板及一次30分钟线上培训。</p></div>
+  <div class="sec"><h2>获客渠道</h2><ul class="chips"><li>GitHub：搜索“AI Agent”“AI coding assistant”，通过仓库公开的合作邮箱向维护者发送审核清单样张，不在无关Issue下推广。</li><li>OSCHINA：搜索“开源项目维护”“Codex”，发布社区回复防骗指南，面向项目负责人征集试用反馈。</li></ul></div>
+  <div class="sec"><h2>今天就能做</h2><ol class="steps"><li>摘录公开报道中的事件规模与风险表现，30分钟内完成一页防骗提示。</li><li>编写维护者审核清单，覆盖回复来源确认、官方说明核对、可疑内容举报及升级处理。</li><li>制作不包含真实命令和恶意链接的模拟评论，让维护者练习判断是否需要人工复核。</li><li>整理贡献指南补充文本、标准回复和培训材料，制作可预览的交付样张。</li><li>联系5位开源项目负责人，询问其是否愿意试用并为定制版本付费。</li></ol></div>
+  <div class="sec"><h2>风险与验证</h2><p>维护者可能认可风险但没有采购预算，审核材料也不能保证识别全部恶意回复。先邀请2位维护者试用样张，确认是否愿意付费定制；服务范围限定为流程治理和安全培训。</p></div>
+  <div class="sec"><h2>关键数据</h2><p>研究者统计到36个账号、45个仓库、50条相关评论，涉及OpenAI的Codex等项目。</p></div>
+  <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
+  <div class="pager"><a href="2026-12-29-pm-04.html"><small>← 上一条</small>独立教师用人工智能备课工作流制作中小学信息科技实践课包</a><a href="2026-12-29-pm-02.html"><small>下一条 →</small>独立开发者用主数据平台搭建业务事件驱动的智能体工作流</a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../subscribe.html?from=item&amp;ref=2026-12-29-pm-03">开通年度订阅 ¥299/年 →</a></div>
+</article>
+<footer>
+  <span>© Crazy Friday · AI 营每日商业情报</span>
+  <a href="../index.html?from=item&amp;ref=2026-12-29-pm-03#contact43">联系时铭 →</a>
+</footer>
+</main>
+</body>
+</html>

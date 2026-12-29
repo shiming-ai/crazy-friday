@@ -1,15 +1,26 @@
 [
-  {
-    "date": "2026-12-28",
-    "file": "2026-12-28-product-brief.md",
-    "status": "approved",
-    "sourceTitles": [
-      "独立开发者用对话生成接口，为中小企业交付数据查询助手",
-      "技术顾问可用腾讯云治理指南接企业大模型用量审计订单",
-      "独立开发者用模型路由帮企业压低调用成本，按实测效果收费"
-    ],
-    "createdAt": "2026-12-28T20:12:47+00:00",
-    "approvedAt": "2026-12-29T10:40:00+08:00",
-    "prototype": "projects/10-ai-bill-detective/"
-  }
+ {
+  "date": "2026-12-28",
+  "file": "2026-12-28-product-brief.md",
+  "status": "approved",
+  "sourceTitles": [
+   "独立开发者用对话生成接口，为中小企业交付数据查询助手",
+   "技术顾问可用腾讯云治理指南接企业大模型用量审计订单",
+   "独立开发者用模型路由帮企业压低调用成本，按实测效果收费"
+  ],
+  "createdAt": "2026-12-28T20:12:47+00:00",
+  "approvedAt": "2026-12-29T10:40:00+08:00",
+  "prototype": "projects/10-ai-bill-detective/"
+ },
+ {
+  "date": "2026-12-29",
+  "file": "2026-12-29-product-brief.md",
+  "status": "draft-pending-approval",
+  "sourceTitles": [
+   "南京启动首批词元券兑付，个人可接企业算力补贴申报辅导单",
+   "独立开发者可用低价推理模型接海外电商客服自动化订单",
+   "海外求职者用智能体提前找岗位，个人可做职位订阅服务"
+  ],
+  "createdAt": "2026-12-29T11:35:25+00:00"
+ }
 ]

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>个人运维用狐獴监控平台接单，为小型智能体团队搭建告警系统 · AI营情报</title>
+<meta name="description" content="把服务器监控工具打包成部署服务，按节点数量收费。">
+<link rel="canonical" href="https://shiming-ai.github.io/crazy-friday/i/2026-12-29-pm-01.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crazy Friday · AI营">
+<meta property="og:title" content="个人运维用狐獴监控平台接单，为小型智能体团队搭建告警系统">
+<meta property="og:description" content="把服务器监控工具打包成部署服务，按节点数量收费。">
+<meta property="og:url" content="https://shiming-ai.github.io/crazy-friday/i/2026-12-29-pm-01.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../friday.svg">
+<link rel="alternate" type="application/rss+xml" title="AI营每日情报" href="../feed.xml">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8bf3c1;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
+.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em}
+.top .brand img{width:26px;height:24px}
+.top .back{font-size:13px;color:#a8c4b9;padding:8px 0}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:#84a89b;font-size:12.5px;letter-spacing:.02em}
+.crumb b{color:#8bf3c1;font-weight:600}
+h1{font-size:clamp(25px,4.4vw,36px);line-height:1.24;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:17px;line-height:1.65;color:#cfe0d8;margin:0 0 6px}
+.source{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;font-size:13px;color:#8bf3c1;word-break:break-all}
+.sec{margin-top:22px;padding-top:18px;border-top:1px solid #182520}
+.sec h2{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#79d7ae;margin:0 0 7px}
+.sec p{margin:0;font-size:16px;line-height:1.78;color:#d3e0d9}
+.sec.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sec.two>div+div{padding-left:18px;border-left:1px solid #182520}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.clean li{font-size:15.5px;line-height:1.65;color:#d3e0d9}
+ul.tools li b{color:#fff;font-weight:650}
+ul.tools code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8fd8b8;background:#0b1310;border:1px solid #1d2f28;padding:2px 6px;border-radius:6px;margin:0 4px;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid #22362e;border-radius:999px;background:#0b1310;color:#c1e3d5}
+ol.steps{margin:0;padding-left:21px}
+ol.steps li{font-size:16px;line-height:1.75;color:#d3e0d9;margin:6px 0;padding-left:3px}
+ol.steps li::marker{color:#7fd9b0;font-weight:700}
+.score{margin-top:24px;padding:14px 16px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;color:#93aba1;font-size:12.5px;line-height:1.65}
+.score b{color:#8bf3c1}
+.pager{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;min-width:0;display:block;padding:13px 15px;border:1px solid #1f302a;border-radius:14px;background:#0b1210;color:#d7e7df;font-size:13.5px;line-height:1.5}
+.pager a small{display:block;color:#7f9a8f;font-size:11.5px;margin-bottom:3px;letter-spacing:.04em}
+.pager a:hover{border-color:#356453;text-decoration:none}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;padding:18px;border:1px solid #1f3a30;border-radius:16px;background:linear-gradient(140deg,#0e1a16,#0a100e)}
+.cta b{display:block;font-size:16px;color:#f2faf6}
+.cta span{font-size:13px;color:#9bb5aa}
+.cta a{flex:none;padding:11px 15px;border-radius:11px;background:#8bf0be;color:#06130d;font-weight:700;font-size:14px}
+.cta a:hover{text-decoration:none;background:#a6ffd2}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:640px){
+  main{padding:20px 15px 44px}
+  .lead{font-size:16px}
+  .sec p,ol.steps li{font-size:15.5px}
+  .sec.two{grid-template-columns:1fr;gap:14px}
+  .sec.two>div+div{padding-left:0;border-left:0;border-top:1px solid #182520;padding-top:14px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "个人运维用狐獴监控平台接单，为小型智能体团队搭建告警系统", "description": "把服务器监控工具打包成部署服务，按节点数量收费。", "datePublished": "2026-12-29T19:34:51+08:00", "dateModified": "2026-12-29T19:34:51+08:00", "inLanguage": "zh-CN", "articleSection": "工具新品", "author": {"@type": "Organization", "name": "Crazy Friday · AI营"}, "publisher": {"@type": "Organization", "name": "Crazy Friday"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://shiming-ai.github.io/crazy-friday/i/2026-12-29-pm-01.html"}, "isPartOf": {"@type": "WebSite", "name": "Crazy Friday · AI营", "url": "https://shiming-ai.github.io/crazy-friday/"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><img src="../friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="../index.html?date=2026-12-29&amp;slot=pm#studio26">← 回到 AI 营情报</a>
+</header>
+<main>
+<article>
+  <div class="crumb"><span>12.29 晚报 19:30</span><span>·</span><b>工具新品</b><span>·</span><span>AI营评分 9.1</span></div>
+  <h1>个人运维用狐獴监控平台接单，为小型智能体团队搭建告警系统</h1>
+  <p class="lead">把服务器监控工具打包成部署服务，按节点数量收费。</p>
+  <div class="sec"><h2>发生了什么</h2><p>12月28日，OSCHINA发布Meerkat（狐獴）服务器集群实时监控平台v1.0.0正式版消息。该平台通过部署在客户机上的Agent主动采集指标，经mTLS gRPC上报Collector，在Web Dashboard集中展示与告警。</p><a class="source" href="https://www.oschina.net/news/504570" target="_blank" rel="noopener noreferrer">OSCHINA · Mon, 28 Dec 2026 · 查看原始来源 ↗</a></div>
+  <div class="sec"><h2>信息差与商业价值</h2><p>监控软件和可用的监控系统是两种交付物。可以面向自行部署AI应用的小团队，出售节点接入、告警配置、异常处置手册和交付培训，而不是单独出售软件安装服务。</p></div>
+  <div class="sec"><h2>目标客户与真实需求</h2><p>自行部署智能体、模型接口或自动化任务的小型开发团队。目标客户是没有专职运维人员、需要集中查看多台服务器运行状态的负责人，付费理由是减少自行搭建和排查监控系统的时间。</p></div>
+  <div class="sec"><h2>工具与入口</h2><ul class="clean tools"><li><b>Meerkat（狐獴）</b> <a href="https://monitor.fssadmin.net/index.html" target="_blank" rel="noopener noreferrer"><code>https://monitor.fssadmin.net/index.html</code></a> — 核对部署要求、授权条款及监控配置方式，搭建客户监控环境。</li><li><b>Meerkat演示站</b> <a href="https://monitor.phpframe.org/" target="_blank" rel="noopener noreferrer"><code>https://monitor.phpframe.org/</code></a> — 查看实际面板，制作面向潜在客户的功能演示清单。</li></ul></div>
+  <div class="sec two"><div><h2>启动成本</h2><p>前期验证预算0元，使用公开演示站和已有测试设备；正式部署所需服务器及软件授权费用另行核实，由客户承担。</p></div><div><h2>上手时间</h2><p>预计半天完成演示，1天完成小规模试部署。 · 进阶</p></div></div>
+  <div class="sec"><h2>可测试的收费方式</h2><p>试报价699元/套，含3台服务器接入、基础监控面板、告警配置及操作手册；后续维护试报价199元/月，含月度巡检和配置调整。</p></div>
+  <div class="sec"><h2>获客渠道</h2><ul class="chips"><li>OSCHINA：搜索“Meerkat”“服务器集群监控”，发布测试环境部署记录和服务清单。</li><li>GitHub：搜索“AI Agent self-hosted”，通过项目公开的商务联系方式，向提供私有部署服务的团队发送监控演示方案。</li></ul></div>
+  <div class="sec"><h2>今天就能做</h2><ol class="steps"><li>打开官方演示站，30分钟内整理可展示的监控指标、告警能力和待核实功能。</li><li>核对软件授权、部署依赖及数据存储要求，明确哪些费用需要客户承担。</li><li>使用自有测试环境接入节点，记录从采集、展示到告警的完整流程。</li><li>制作一页交付报价单，列明接入节点数量、验收项目和不包含的运维责任。</li><li>联系5个提供AI应用私有部署的团队，邀请其预约一次演示。</li></ol></div>
+  <div class="sec"><h2>风险与验证</h2><p>首个正式版本的稳定性、商业授权及实际告警效果仍需核实。今天先在自有测试环境完成一次告警验证，确认授权允许相关服务后再接单，不承诺生产环境可用率。</p></div>
+  <div class="sec"><h2>关键数据</h2><p>Meerkat发布首个正式版本v1.0.0，提供指标采集、集中展示与告警能力，指标不经Telegraf直写InfluxDB。</p></div>
+  <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
+  <div class="pager"><a href="2026-12-29-pm-02.html"><small>← 上一条</small>独立开发者用主数据平台搭建业务事件驱动的智能体工作流</a><a hidden></a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../subscribe.html?from=item&amp;ref=2026-12-29-pm-01">开通年度订阅 ¥299/年 →</a></div>
+</article>
+<footer>
+  <span>© Crazy Friday · AI 营每日商业情报</span>
+  <a href="../index.html?from=item&amp;ref=2026-12-29-pm-01#contact43">联系时铭 →</a>
+</footer>
+</main>
+</body>
+</html>
