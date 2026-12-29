@@ -9,3 +9,4 @@ __pycache__/
 shots/
 .DS_Store
 engine/config/runtime.env
+engine/config/afdian.json
