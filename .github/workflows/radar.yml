@@ -96,6 +96,9 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+      - name: 提交搜索引擎（IndexNow，免账号）
+        if: ${{ inputs.dry_run != 'true' && success() }}
+        run: python3 engine/scripts/indexnow.py "$DATE"
 
   deploy:
     needs: publish
