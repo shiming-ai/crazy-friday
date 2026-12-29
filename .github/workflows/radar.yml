@@ -1,14 +1,15 @@
 name: AIying Intelligence Auto Publish
 
-# 云端定时（北京时间 08:00 / 12:30 / 19:30 = UTC 00:00 / 04:30 / 11:30）。
+# 云端定时（北京时间 08:20 / 12:50 / 19:50 = UTC 00:20 / 04:50 / 11:50）：
+# 沙箱常驻调度器在 08:00 / 12:30 / 19:30 先跑；云端晚 20 分钟兜底，先查仓库里是否已有该批次，有则幂等跳过并部署 Pages。
 # 与沙箱常驻调度器共用同一套 engine/scripts/pipeline.py；两边都开时靠幂等与归档去重，不会重复发布或覆盖历史。
 # Secrets：MODELADD_API_KEY（必需）；推送可选 WECOM_WEBHOOK / FEISHU_WEBHOOK / DINGTALK_WEBHOOK /
 # DINGTALK_SECRET / SERVERCHAN_KEY / PUSHPLUS_TOKEN / SMTP_HOST / SMTP_PORT / SMTP_USER / SMTP_PASS / SMTP_TO
 on:
   schedule:
-    - cron: "0 0 * * *"
-    - cron: "30 4 * * *"
-    - cron: "30 11 * * *"
+    - cron: "20 0 * * *"
+    - cron: "50 4 * * *"
+    - cron: "50 11 * * *"
   workflow_dispatch:
     inputs:
       slot:
