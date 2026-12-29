@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:30:04+00:00",
+ "updated": "2026-12-29T19:13:59+00:00",
  "items": [
   {
    "source": "Product Hunt",
@@ -4474,84 +4474,886 @@
     "titleMatch": 1.0,
     "checkedAt": "2026-12-29T11:30:27+00:00"
    }
+  },
+  {
+   "source": "The Verge · AI",
+   "title": "PlayStation has been training AI on your personal data for months",
+   "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "published": "2026-12-29T08:57:14-05:00",
+   "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]",
+   "collected": "2026-12-30",
+   "tkey": "122d51189c59",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "pageTitle": "PlayStation has been training AI on your personal data for months | The Verge",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:03+00:00"
+   }
+  },
+  {
+   "source": "TechCrunch",
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "collected": "2026-12-30",
+   "tkey": "8020cdb096bd",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "pageTitle": "Nvidia's biggest startup bets since 2023, from AI labs to robots | TechCrunch",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:02+00:00"
+   }
+  },
+  {
+   "source": "TechCrunch",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "published": "Tue, 29 Dec 2026 15:45:00 +0000",
+   "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+   "collected": "2026-12-30",
+   "tkey": "17e99b22f97c",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "pageTitle": "AI will get cheaper to use, and pricier to build, in 2027 | TechCrunch",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:02+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "AetherGrid",
+   "link": "https://dev.to/samuel_nyae/aethergrid-1m15",
+   "published": "Tue, 29 Dec 2026 19:13:22 +0000",
+   "summary": "Most job schedulers optimize for speed. We built AetherGrid to optimize for something harder: Correctness under failure. Here is a number that matters: 29 seconds → 0.124 seconds That is how much we reduced worst-case API latency during a PostgreSQL outage. Not by adding caching. Not by using a faster database. By fixing three architectural assumptions that ",
+   "collected": "2026-12-30",
+   "tkey": "c0e36a78ea4b",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/samuel_nyae/aethergrid-1m15",
+    "pageTitle": "AetherGrid - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:02+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "How to Build a GPU Cloud Cost Agent Using Public Pricing Data",
+   "link": "https://dev.to/transatlas/how-to-build-a-gpu-cloud-cost-agent-using-public-pricing-data-37c0",
+   "published": "Tue, 29 Dec 2026 19:13:13 +0000",
+   "summary": "A zero-dependency walkthrough: fetch a bounded slice of a public GPU price index, separate live from stale listings, keep on-demand and Spot apart, and output a caveated cost estimate — with timeouts, rate-limit handling and attribution handled up front. Author disclosure. I operate TensorFare, a GPU cloud price comparison service. This article is a technica",
+   "collected": "2026-12-30",
+   "tkey": "05dce00bcd2a",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/transatlas/how-to-build-a-gpu-cloud-cost-agent-using-public-pricing-data-37c0",
+    "pageTitle": "How to Build a GPU Cloud Cost Agent Using Public Pricing Data - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:02+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "A free expired domains API (no key) and an MCP server for AI assistants",
+   "link": "https://dev.to/continentalnet/a-free-expired-domains-api-no-key-and-an-mcp-server-for-ai-assistants-3n73",
+   "published": "Tue, 29 Dec 2026 19:12:16 +0000",
+   "summary": "I run two free sites for people who buy expiring and expired domains: continental.net (SEO data for domains that are about to drop) and domainsales.org (live domain auctions and what names really sell for). Both have open data you can use in your own tools. Expired domains API One GET request, JSON back, no key, CORS enabled: curl \"https://www.continental.ne",
+   "collected": "2026-12-30",
+   "tkey": "63a56cccaea4",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/continentalnet/a-free-expired-domains-api-no-key-and-an-mcp-server-for-ai-assistants-3n73",
+    "pageTitle": "A free expired domains API (no key) and an MCP server for AI assistants - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:02+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Building 80 free personality tests with Next.js on Cloudflare: what I learned",
+   "link": "https://dev.to/ihuzaifa/building-80-free-personality-tests-with-nextjs-on-cloudflare-what-i-learned-2032",
+   "published": "Tue, 29 Dec 2026 19:11:51 +0000",
+   "summary": "Disclosure: I'm Huzaifa, and I built Personiq — a site of free personality tests. This post is about the engineering choices behind it, what worked, and what I would do differently. The tests themselves are not the interesting part; the interesting part is how little infrastructure a content-heavy, interactive site actually needs. The shape of the problem A ",
+   "collected": "2026-12-30",
+   "tkey": "361960772b1f",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/ihuzaifa/building-80-free-personality-tests-with-nextjs-on-cloudflare-what-i-learned-2032",
+    "pageTitle": "Building 80 free personality tests with Next.js on Cloudflare: what I learned - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:02+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Stop Zigbee Mesh Dead Zones",
+   "link": "https://dev.to/mwhitaker1986/stop-zigbee-mesh-dead-zones-2neg",
+   "published": "Tue, 29 Dec 2026 19:11:00 +0000",
+   "summary": "The Hidden Weakness Many home automation setups fail due to a simple misunderstanding of the Zigbee protocol. Unlike Wi-Fi, which relies on a central access point, Zigbee uses a mesh network. Every plug, bulb, or sensor with a battery can act as a router, passing signals to other devices. However, this only works if the routers are placed correctly. A common",
+   "collected": "2026-12-30",
+   "tkey": "d2129eba35b4",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/mwhitaker1986/stop-zigbee-mesh-dead-zones-2neg",
+    "pageTitle": "Stop Zigbee Mesh Dead Zones - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:02+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "All 204 URLs were in our Next.js sitemap. Only 102 had their own entry.",
+   "link": "https://dev.to/madecki1/all-204-urls-were-in-our-nextjs-sitemap-only-102-had-their-own-entry-1p7n",
+   "published": "Tue, 29 Dec 2026 19:10:42 +0000",
+   "summary": "I work on Cmssy. When we published four articles in English and Polish, a check for all eight URLs in our sitemap came back green. Then we counted how many of those URLs appeared inside a element. Four. All English. Here's a shortened version of what we served, with the domain and paths changed. xmlns = \"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:xht",
+   "collected": "2026-12-30",
+   "tkey": "3eb984ff8648",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/madecki1/all-204-urls-were-in-our-nextjs-sitemap-only-102-had-their-own-entry-1p7n",
+    "pageTitle": "All 204 URLs were in our Next.js sitemap. Only 102 had their own entry. - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:02+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Automate Review Requests: 1 Ask, 1 Reminder, a Clear Stop Rule",
+   "link": "https://dev.to/fun_fun_19313eced54af3c68/automate-review-requests-1-ask-1-reminder-a-clear-stop-rule-30bm",
+   "published": "Tue, 29 Dec 2026 19:10:14 +0000",
+   "summary": "In short Trigger the request when a job is marked done or paid, then wait before sending. Send one request and at most one reminder, then stop for that customer. Ask every customer the same way; Google prohibits selectively soliciting positive reviews. Never offer discounts or gifts in exchange for a review. The simplest way to automate review requests is a ",
+   "collected": "2026-12-30",
+   "tkey": "952a802f08a0",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/fun_fun_19313eced54af3c68/automate-review-requests-1-ask-1-reminder-a-clear-stop-rule-30bm",
+    "pageTitle": "Automate Review Requests: 1 Ask, 1 Reminder, a Clear Stop Rule - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:02+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "🎣 Maybank Singapore: Three Fake Maybank2u Sites Went Up Weeks Before Its Cyberattack. The Phishing Lists We Checked Don't Have Them.",
+   "link": "https://dev.to/wildbots/maybank-singapore-three-fake-maybank2u-sites-went-up-weeks-before-its-cyberattack-the-phishing-5a8a",
+   "published": "Tue, 29 Dec 2026 19:09:58 +0000",
+   "summary": "If you bank with Maybank in Singapore: only sign in at maybank2u.com.sg or in the Maybank app. Three websites dressed up as Maybank2u appeared in October and November 2026: maybank-sg[.]com, maybanku2u.mayu2u[.]com and maybank2u-secure[.]com. They are not Maybank. On 24 December 2026, Maybank Singapore found unusual activity on Maybank2u SG, its online banki",
+   "collected": "2026-12-30",
+   "tkey": "8a27298347aa",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/wildbots/maybank-singapore-three-fake-maybank2u-sites-went-up-weeks-before-its-cyberattack-the-phishing-5a8a",
+    "pageTitle": "🎣 Maybank Singapore: Three Fake Maybank2u Sites Went Up Weeks Before Its Cyberattack. The Phishing Lists We Checked Don't Have Them. - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:02+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Your AI Agent Changed an Approved Request. Catch It with Python",
+   "link": "https://dev.to/freelaptops/your-ai-agent-changed-an-approved-request-catch-it-with-python-568l",
+   "published": "Tue, 29 Dec 2026 19:09:07 +0000",
+   "summary": "A reviewer approves one hour of read access for Sam. If an AI agent rebuilds the request after approval, a Python check can catch a switch to write access before the tool runs. Imagine a worker resuming a paused workflow. It gets an approval ID and asks the model to reconstruct the tool arguments from the conversation. The ticket still says “approved.” Which",
+   "collected": "2026-12-30",
+   "tkey": "38c2e7c9b030",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/freelaptops/your-ai-agent-changed-an-approved-request-catch-it-with-python-568l",
+    "pageTitle": "Your AI Agent Changed an Approved Request. Catch It with Python - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:02+00:00"
+   }
+  },
+  {
+   "source": "Hacker News · Agent",
+   "title": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
+   "link": "https://github.com/Ixway-Labs/ixway",
+   "published": "2026-12-29T19:07:27Z",
+   "summary": "1 points · 0 comments · Hey Hacker News! We wanted to share a project we've been working on for the past few months that we recently officially open-sourced (AGPL-3.0). My colleague and I kept finding ourselves in the same couple of conversations regarding AI visibility, governance and cost-control: so we started playing around with some of the existing solu",
+   "collected": "2026-12-30",
+   "tkey": "23aa5bdd8552",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://github.com/Ixway-Labs/ixway",
+    "pageTitle": "GitHub - Ixway-Labs/ixway: Open-source AI gateway for coding agents, apps and teams. See, govern and optimize every AI token your organization sends through it. Host it yourself. · GitHub",
+    "titleMatch": 0.73,
+    "checkedAt": "2026-12-29T19:14:03+00:00"
+   }
+  },
+  {
+   "source": "Hacker News · Agent",
+   "title": "Show HN: An AI plays the wizard in Wizard of Oz UX prototyping",
+   "link": "https://app.uxwoz.com/",
+   "published": "2026-12-29T17:12:42Z",
+   "summary": "1 points · 0 comments · Hey HN! I'm Zel, the human part behind UXWoz. When I was active in the Lean Startup community, the common suggestions for early feedback were paper prototypes and the Wizard of Oz method ( https://en.wikipedia.org/wiki/Wizard_of_Oz_experiment ). Startup founders mostly ignored that advice and built the full app anyway. I think it now ",
+   "collected": "2026-12-30",
+   "tkey": "6583fcd091a4",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://app.uxwoz.com/",
+    "pageTitle": "UXWoz: UX Wizard of Oz, clickable app mocks from one sentence",
+    "titleMatch": 0.2,
+    "checkedAt": "2026-12-29T19:14:03+00:00"
+   }
+  },
+  {
+   "source": "Hacker News · Agent",
+   "title": "Show HN: NyoCoder – Agentic AI for Visual Studio 2005-2026 (Windows XP+)",
+   "link": "https://github.com/randomNinja64/NyoCoder",
+   "published": "2026-12-29T14:20:05Z",
+   "summary": "1 points · 2 comments · I've been working on an open-source (MIT License) Visual Studio extension called NyoCoder and I figured I'd share it here. This extension brings AI-driven agentic development to Visual Studio 2005-2026. The software is written in .NET 4 (the 2005-2008 build is written in .NET 3.5) and runs on Windows XP or above. The agent can edit fi",
+   "collected": "2026-12-30",
+   "tkey": "efb75440f405",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://github.com/randomNinja64/NyoCoder",
+    "pageTitle": "GitHub - randomNinja64/NyoCoder: AI-Assisted Coding For Visual Studio 2005+ · GitHub",
+    "titleMatch": 0.56,
+    "checkedAt": "2026-12-29T19:14:03+00:00"
+   }
+  },
+  {
+   "source": "Hacker News · Claude",
+   "title": "Show HN: Thencee Handoffs – Share agent sessions with teammates or other agents",
+   "link": "https://github.com/quaylabshq/thencee",
+   "published": "2026-12-29T14:34:58Z",
+   "summary": "2 points · 0 comments · Hi HN, I'm Prathamesh. While designing a lot of features for a client using Codex/Claude Code, I used to make most of my design/feature level decisions in the sessions progressively to stitch the feature by the end, but when I used to share designs to my developer teammates they used to only get the final screens in Figma with some co",
+   "collected": "2026-12-30",
+   "tkey": "c5634c58d496",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://github.com/quaylabshq/thencee",
+    "pageTitle": "GitHub - quaylabshq/thencee: Open-source macOS desktop app for sharing project context, memories, skills, plans, and coding sessions. · GitHub",
+    "titleMatch": 0.2,
+    "checkedAt": "2026-12-29T19:14:03+00:00"
+   }
+  },
+  {
+   "source": "Hacker News · Claude",
+   "title": "Client-side load spreading in Claude Code: doing the right thing the wrong way",
+   "link": "https://minidump.net/client-side-load-spreading-claude-code/",
+   "published": "2026-12-29T14:09:13Z",
+   "summary": "1 points · 0 comments ·",
+   "collected": "2026-12-30",
+   "tkey": "52f8b9a8c0de",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://minidump.net/client-side-load-spreading-claude-code/",
+    "pageTitle": "Client-side load spreading in Claude Code: doing the right thing the wrong way",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:03+00:00"
+   }
+  },
+  {
+   "source": "Techmeme",
+   "title": "The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York",
+   "link": "https://www.techmeme.com/261229/p8#a261229p8",
+   "published": "Tue, 29 Dec 2026 10:15:01 -0500",
+   "summary": "Cecilia Kang / New York Times : The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 — In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.",
+   "collected": "2026-12-30",
+   "tkey": "09abfd04e8ac",
+   "verify": {
+    "ok": true,
+    "status": 403,
+    "finalUrl": "https://www.techmeme.com/261229/p8#a261229p8",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-29T19:14:03+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "华为 MatePad Pro 13.2 2023 等平板获 HarmonyOS 7.0.0.130 升级，实装 AI 快捷栏等功能",
+   "link": "https://www.ithome.com/1/049/437.htm",
+   "published": "Tue, 29 Dec 2026 15:59:42 GMT",
+   "summary": "IT之家 12 月 29 日消息，华为 MatePad Pro 13.2 2023 等旧款平板现已开启鸿蒙 HarmonyOS 7.0.0.130 SP6 版本升级，带来了 AI 快捷栏，同时还新增小艺帮记跨端同步、笔记胶带、文件标签、轮班制闹钟等功能。 ▲ IT之家开箱：华为 MatePad Pro 13.2 英寸「罗兰紫」图赏 IT之家附华为 MatePad Pro 13.2 2023 等平板此次更新内容如下： 亮点功能 桌面 1.桌面新增 AI 快捷栏，按住 AI 圆环可直接说话，点击可探索更多 AI 服务（设置 > 桌面和个性化 > 桌面设置 > AI 快捷栏）。 2.在桌面不同区域下滑，您可快速打开通知中心、控制中心或小艺搜索，提升操作效率，从桌面上方区域下滑进入小艺搜索，左下方区域下滑进入通知中心，",
+   "collected": "2026-12-30",
+   "tkey": "06c8f01490e5",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/437.htm",
+    "pageTitle": "华为 MatePad Pro 13.2 2023 等平板获 HarmonyOS 7.0.0.130 升级，实装 AI 快捷栏等功能 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:02+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "万志强谈魅族花 3000 万定制 4 英寸小方屏，称再不会有人为行业创新干这种“傻事”",
+   "link": "https://www.ithome.com/1/049/433.htm",
+   "published": "Tue, 29 Dec 2026 15:24:30 GMT",
+   "summary": "IT之家 12 月 29 日消息，魅族 AI 小方块已定档 1 月 6 日 14:30 发布。根据魅族科技官方最新预热，魅族花费 3000 万为 AI 小方块定制了一块 4 英寸柔性 AMOLED 小方屏，支持原生 10bit 色深、120Hz 多档高刷。 DreamGoGo 创始人、前星纪魅族中国区 CMO 万志强今日发文，谈及了魅族花 3000 万定制 4 英寸小方屏。他表示： 一块屏幕定制费 3000 万，大旗舰手机都很少这么干的。 再不会有人为了行业创新干这种“傻事”了 ，目前我看到所有的手机厂商，那些年产值几千亿的巨头们，之前在单款新形态 AI Device 上的投入， 没有超过魅族小方块的 。 有网友质疑，称花 3000 万定制小方屏不如采购当年的骁龙 8 至尊版旗舰芯给魅族 22 手机。对此，万志",
+   "collected": "2026-12-30",
+   "tkey": "cd44e4f2f92f",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/433.htm",
+    "pageTitle": "万志强谈魅族花 3000 万定制 4 英寸小方屏，称再不会有人为行业创新干这种“傻事” - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:02+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "元点机器人官宣达成全球首个 5000 台消费级人形机器人量产交付",
+   "link": "https://www.ithome.com/1/049/430.htm",
+   "published": "Tue, 29 Dec 2026 14:56:05 GMT",
+   "summary": "IT之家 12 月 29 日消息，乐享科技旗下 Zeroth 元点机器人今日在苏州举行 5,000 台人形机器人量产下线交付仪式。官方表示，这一节点标志着 元点 M1 成为全球首款达成这一量产规模的消费级人形机器人 。 目前，乐享科技已累计完成百余项原创专利布局，其中发明专利占比超 70%。在发布会现场，元点机器人还邀请媒体和用户走进元点自建的人形机器人量产工厂， 成为全球首家向媒体全链路开放自建量产工厂的消费级人形机器人企业 。 IT之家从元点机器人官方获悉，元点机器人自建了约 2,000 平方米的元点机器人自主量产工厂， 目前日产能保持超过 100 台 。 作为参考， 今年 1 月，元点在美国发布了人形机器人 M1 。该机器人高度约 38.1cm，起售价 2,899 美元 （IT之家注：现汇率约合 19,3",
+   "collected": "2026-12-30",
+   "tkey": "40f26495f71c",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/430.htm",
+    "pageTitle": "元点机器人官宣达成全球首个 5000 台消费级人形机器人量产交付 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:02+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "字节跳动发布 SeedWorld 世界模型：支持 4D 场景构建、子弹时间及多视角生成",
+   "link": "https://www.ithome.com/1/049/429.htm",
+   "published": "Tue, 29 Dec 2026 14:53:54 GMT",
+   "summary": "IT之家 12 月 29 日消息，字节跳动今日发文，宣布正式推出 SeedWorld 世界模型，并探索 Programmable World Model（可编程世界模型）新范式。 世界模型不仅需要模拟真实世界的外观，还需要理解并呈现世界运行的内在规律。 据字节官方介绍，SeedWorld 支持生成具有高真实感、原生音效和清晰几何结构的动态世界，允许用户精准控制场景空间布局、物体运动、相机视角及事件逻辑。 SeedWorld 具备世界场景生成和多视角一致性呈现能力，可模拟物理规律并进行长时间场景推演。官方称，该模型在多项公开世界模型基准测试中取得最佳成绩，涉及物理预测、视听物理、相机控制、交互导航和长时模拟等方面。 在场景构建方面，SeedWorld 支持通过文本提示词、图片、视频、草图和三维几何体创建世界。用户",
+   "collected": "2026-12-30",
+   "tkey": "30eea1833b4d",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/429.htm",
+    "pageTitle": "字节跳动发布 SeedWorld 世界模型：支持 4D 场景构建、子弹时间及多视角生成 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:02+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "蔚来 Banyan 榕 4.0.0 开启推送：更新超 40 项功能，世界模型 NWM 3.0 正式上车",
+   "link": "https://www.ithome.com/1/049/428.htm",
+   "published": "Tue, 29 Dec 2026 14:47:58 GMT",
+   "summary": "IT之家 12 月 29 日消息，蔚来宣布为当前 Banyan 榕 3.5.0 及以上的 ES6、EC7、ET7、ES8、ET5、ET5T 车主开启 Banyan 榕 4.0.0 CN 版本的分批次推送（EC6 与 ES7 因备案流程尚未启动）。 这是 Banyan 榕智能系统的第 44 个版本，覆盖智能辅助驾驶与智能座舱两大板块，新增及优化功能超过 40 项。 本次升级的核心是辅助驾驶技术架构全面切换至蔚来世界模型 NWM 3.0。NWM 3.0 引入 Tubelet 时空联合编码与 4D 时空压缩技术，将注意力机制的端侧计算资源降低 36 倍，同时通过算法、芯片与底盘控制的整车联合优化，实现底盘控制时延降低 78%、整车控制时延下降 54%。 在训练端，新版本采用显式空间与隐式空间双闭环强化学习，并引入奖励",
+   "collected": "2026-12-30",
+   "tkey": "56f187a33289",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/428.htm",
+    "pageTitle": "蔚来 Banyan 榕 4.0.0 开启推送：更新超 40 项功能，世界模型 NWM 3.0 正式上车 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:02+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "韩国警方破获利用 AI 参与美国大学入学考试作弊案，30 人被移送检方",
+   "link": "https://www.ithome.com/1/049/427.htm",
+   "published": "Tue, 29 Dec 2026 14:43:03 GMT",
+   "summary": "IT之家 12 月 29 日消息，据韩国《朝鲜日报》（Chosun Ilbo）当地时间 12 月 29 日报道，韩国警方已逮捕并将 30 名涉嫌在美国大学入学考试中进行有组织作弊的人员移送检方，涉案人员包括留学机构院长、中间人、考生及家长。 ACT 考试作弊嫌疑人搜查扣押现场，图源：首尔地方警察厅 首尔警察厅网络调查队 29 日通报称，已于本月 24 日以妨碍业务罪、教唆伪造证据罪及伪造证据罪等罪名，将 30 人移送首尔中央地方检察厅。 这 30 人包括首尔江南区某留学机构的 7 名相关人员、1 名充当中间人的人员、16 名参加考试的学生以及 6 名家长。 其中，主导此次升学作弊的机构院长以及负责泄露试题的中间人等 3 名核心涉案人员被羁押移送。 调查显示， 上述人员涉嫌在去年 4 月和 5 月举行的美国大学入",
+   "collected": "2026-12-30",
+   "tkey": "2f3927451cd3",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/427.htm",
+    "pageTitle": "韩国警方破获利用 AI 参与美国大学入学考试作弊案，30 人被移送检方 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:02+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "2027 年手机国补虽停但地方继续：深圳明年 1 月 1 日起 6000 元以上电子产品购新定额补贴 500 元",
+   "link": "https://www.ithome.com/1/049/426.htm",
+   "published": "Tue, 29 Dec 2026 14:41:39 GMT",
+   "summary": "IT之家 12 月 29 日消息，国家发展改革委、财政部于 12 月 28 日联合印发《 关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知 》（发改环资〔2026〕1897 号），明确 2027 年“两新”政策继续实施，但消费品以旧换新的支持方向出现明显调整。 据新闻联播解读，明年，冰箱、电视、手机等品类不再进入补贴范围。明年的补贴不再是广撒网的家电换新，而是精准落到了安全、适老和智能刚需上。 IT之家注意到，虽然明年起手机国补暂停，但是部分地区仍会继续补贴政策。据公众号“深圳商务”消息，深圳市 2027 年 1 月 1 日起，对个人消费者购买符合条件的新车、电子产品，将给予一次性购新补贴。 汽车购新补贴 2027 年 1 月 1 日起，对个人消费者购买新能源或符合国六排放标准的燃油乘用车新车的，",
+   "collected": "2026-12-30",
+   "tkey": "9e582217173a",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/426.htm",
+    "pageTitle": "2027 年手机国补虽停但地方继续：深圳明年 1 月 1 日起 6000 元以上电子产品购新定额补贴 500 元 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:02+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "谷歌 Gemini 4 测试环境遭入侵：Carbon、Hydrogen 部分模型代码被窃取，正与执法部门合作调查",
+   "link": "https://www.ithome.com/1/049/424.htm",
+   "published": "Tue, 29 Dec 2026 14:29:02 GMT",
+   "summary": "IT之家 12 月 29 日消息，谷歌今日发布安全公告，称公司于 2026 年 12 月 24 日至 25 日遭遇网络入侵事件。 其中一名攻击者利用涉及员工凭证的漏洞，未经授权访问谷歌托管 Gemini 模型的独立云端测试环境，并获取了两个 AI 模型部分版本的代码副本，分别为 Gemini 4 Hydrogen 和 Gemini 4 Carbon。 谷歌安全团队已阻断攻击者对测试环境的访问。谷歌表示，目前没有迹象显示模型遭到篡改、存在内部人员参与，或客户、用户及训练数据被未授权访问。IT之家后续将保持关注。 谷歌还表示，没有迹象表明攻击者访问了其他模型，包括尚未发布的下一代模型。此次事件没有影响谷歌产品和业务的正常运行，公司正与执法部门合作调查事件，并试图确认攻击者身份。 谷歌指出，近年来，公司及其他 AI ",
+   "collected": "2026-12-30",
+   "tkey": "332fe8356612",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/424.htm",
+    "pageTitle": "谷歌 Gemini 4 测试环境遭入侵：Carbon、Hydrogen 部分模型代码被窃取，正与执法部门合作调查 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:02+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "中国第一！华为乾崑智驾 ADS 累计辅助驾驶里程官宣突破 195 亿公里",
+   "link": "https://www.ithome.com/1/049/423.htm",
+   "published": "Tue, 29 Dec 2026 14:24:15 GMT",
+   "summary": "IT之家 12 月 29 日消息，在今天的阿维塔 T09 技术发布会上，华为智能汽车解决方案 BU CEO 靳玉志宣布， 华为乾崑智驾 ADS 累计辅助驾驶里程接近 200 亿公里（195 亿公里） ，中国第一，平均安全行驶里程已经达到中国司机的 6 倍。 今年 7 月，在 2026 华为乾崑媒体日上，华为智能汽车解决方案 BU CEO 靳玉志透露，从 2023 年到 2026 年，华为乾崑智驾的算力增长超过 20 倍。他表示， 未来 5 年，华为乾崑在算力研发上将持续投入，达到 700 到 800 亿元 。 IT之家从华为乾崑官网获悉最新数据 —— 乾崑智驾累计辅助驾驶里程已突破 196 亿公里。",
+   "collected": "2026-12-30",
+   "tkey": "471e6dc660d0",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/423.htm",
+    "pageTitle": "中国第一！华为乾崑智驾 ADS 累计辅助驾驶里程官宣突破 195 亿公里 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:02+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "GEEKOM 预告配备 LPCAMM2 的 X7 358H 笔电，支持 9600MT/s 内存速率",
+   "link": "https://www.ithome.com/1/049/421.htm",
+   "published": "Tue, 29 Dec 2026 14:20:44 GMT",
+   "summary": "IT之家 12 月 29 日消息，迷你主机与笔记本电脑制造商 GEEKOM（积核）今日宣布将以 \"Your AI Era, Powered by GEEKOM.\" 为主题参展 CES 2027。 该企业将在本届消费电子展上带来一系列产品，包括IT之家此前报道过的 A10 Ultra 迷你主机、GeekBook G16 Mega 笔记本电脑 ，还有四机合计 576GB 内存的 A10 Mega 集群方案。 IT之家注意到，展品中的 GeekBook P14 Ultra 笔电将结合英特尔酷睿 Ultra X7 处理器 358H 和至高 64GB 的 LPDDR5X-9600 LPCAMM2 。 尽管酷睿 Ultra X7 358H 在处理器级别支持 9600MT/s 的 LPDDR5X 内存，但英特尔在 \"Pant",
+   "collected": "2026-12-30",
+   "tkey": "bdfe4b5f9e13",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/421.htm",
+    "pageTitle": "GEEKOM 预告配备 LPCAMM2 的 X7 358H 笔电，支持 9600MT/s 内存速率 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:02+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "瑞莎推出 2499 元 mcDuck 开源双足机器人开发套件：ZERO 3W 主控、15 颗 TTL 舵机，同步推出五款配件",
+   "link": "https://www.ithome.com/1/049/419.htm",
+   "published": "Tue, 29 Dec 2026 14:12:28 GMT",
+   "summary": "IT之家 12 月 29 日消息，开源硬件厂商瑞莎（Radxa）昨日宣布推出 mcDuck 开源双足机器人开发套件并开放预售，预售价 2499 元。 京东 RADXA 瑞莎 Radxa mcDuck 麦克鸭【不含机身 3D 打印结构】 开源双足机器人开发套件 MicroDuck 替代方案 15 自由度 强化学习 Microduck 开发套件 2499 元 直达链接 据介绍，mcDuck 是一套 15 自由度的双足机器人开发套件，主控采用瑞莎 ZERO 3W 主板，搭载瑞芯微 RK3566 四核 Cortex-A55 处理器，集成 0.8 TOPS NPU，板载 Wi-Fi 6 与蓝牙 5.4。 其关节驱动由 15 颗飞特 HD-1910-C001 TTL 总线舵机承担，该舵机采用空心杯电机与金属齿牙箱，峰值堵转",
+   "collected": "2026-12-30",
+   "tkey": "7020854b0e0c",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/419.htm",
+    "pageTitle": "瑞莎推出 2499 元 mcDuck 开源双足机器人开发套件：ZERO 3W 主控、15 颗 TTL 舵机，同步推出五款配件 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:02+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "华为 Mate X8 大折旗舰机获鸿蒙 HarmonyOS 7.0.0.136 升级，小艺伴随式 AI 等功能上线",
+   "link": "https://www.ithome.com/1/049/417.htm",
+   "published": "Tue, 29 Dec 2026 14:06:48 GMT",
+   "summary": "IT之家 12 月 29 日消息，华为最新大折叠旗舰手机 —— Mate X8 今日开启了鸿蒙 HarmonyOS 7.0.0.136 SP15 版本升级，包体大小约 8.11GB。新版本带来了小艺伴随式 AI，同时提升了相机成片回看功能使用体验等。 IT之家附华为 Mate X8 此次更新内容如下： 小艺 新增小艺伴随式 AI 功能 ，双击底部小艺导航条开启伴随体验，小艺实时读懂屏幕，在阅读、社交、购物、游戏等场景中主动推荐功能与话题，跨多个应用也可以使用；您也可以就屏幕内容直接向小艺提问，让小艺帮您解答；开启伴随记录（设置 > 隐私和安全 > 数据和隐私 > 伴随式 AI > 伴随记录），还可以围绕记录内容进行提问以获得功能推荐。 相机 优化成片回看使用体验，在展开态点击左下角成片回看图标，可在拍摄过程中同",
+   "collected": "2026-12-30",
+   "tkey": "1ee69dd0616f",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/417.htm",
+    "pageTitle": "华为 Mate X8 大折旗舰机获鸿蒙 HarmonyOS 7.0.0.136 升级，小艺伴随式 AI 等功能上线 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:02+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "狂揽数百万播放量：UP 主耗时 5 天用 AI 打造 103 分钟《鬼灭之刃》电影，最终还是撞上版权红线",
+   "link": "https://www.ithome.com/1/049/416.htm",
+   "published": "Tue, 29 Dec 2026 14:00:21 GMT",
+   "summary": "IT之家 12 月 29 日消息，一位 UP 主“AIGC 焦千夜（Ezjie）”于 12 月 26 日在多个视频平台投稿了一部完全由 AI 制作、时长达 103 分钟的《鬼灭之刃》粉丝自制电影，相应视频在公开后迅速走红，但不到两天便因版权问题在 YouTube/X 平台被下架，B站目前仍能够正常播放。 根据 UP 主描述，这部 AI 生成作品改编自《鬼灭之刃》漫画最终决战篇章，整个项目由该 UP 主自己独立完成， 前后耗时约 5 天，使用了可灵 4.5、Antigravity、Claude 以及 AI 音乐生成工具 Suno 等产品打造 。整部作品共使用 1519 段 AI 生成的视频片段，并配有日语配音以及中、英双语字幕。 截至IT之家发稿， 目前相应电影在 B 站播放量已达 98.8 万次 。海外平台在遭",
+   "collected": "2026-12-30",
+   "tkey": "067343dde5f1",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/416.htm",
+    "pageTitle": "狂揽数百万播放量：UP 主耗时 5 天用 AI 打造 103 分钟《鬼灭之刃》电影，最终还是撞上版权红线 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:03+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "盖世小鸡 × 《DNF》联名影 87 全铝磁轴键盘发售，799 元",
+   "link": "https://www.ithome.com/1/049/411.htm",
+   "published": "Tue, 29 Dec 2026 13:41:44 GMT",
+   "summary": "IT之家 12 月 29 日消息，盖世小鸡 (GameSir) 今日发售了与 PC 端游戏《地下城与勇士：创新世纪》合作推出的联名款影 87 全铝磁轴键盘。这一型号以红色为基调， 将鬼剑士融入背板立绘和正面键帽细节 ，售价 799 元。 该联名款影 87 键盘 采用 80% (TKL, 87) 配列 ，方向键两侧集成智能彩屏与星阵纹理多功能可按压旋钮。其支持单模有线连接， 回报率 8kHz ，全键扫描率 8kHz、单键扫描率 64kHz，全链路延迟≤0.3ms，Rapid Trigger 精度 0.005mm。 这款键盘的 铝制外框经压铸喷砂、CNC、喷粉处理 ，左右两侧设有幻彩灯条，底部两档高度可调；内部采用 Gasket 固定结构，集成双灯位热插拔 PCB、碳纤维定位板、3 层阻尼填充。 该键盘 原装凯华黑",
+   "collected": "2026-12-30",
+   "tkey": "203da49f8d31",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/411.htm",
+    "pageTitle": "盖世小鸡 × 《DNF》联名影 87 全铝磁轴键盘发售，799 元 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:03+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "断网也能聊：谷歌 Gemini 测试端侧离线对话功能，支持下载 Gemma 4 模型",
+   "link": "https://www.ithome.com/1/049/410.htm",
+   "published": "Tue, 29 Dec 2026 13:41:36 GMT",
+   "summary": "IT之家 12 月 29 日消息，据 Android Authority 美国东部时间 12 月 29 日报道，通过对 Android 版 Google 应用最新 APK 的拆解发现，谷歌正在为 Gemini 筹备端侧离线对话功能。用户可通过下载本地 AI 模型，在手机无网络时直接于端侧生成回复。 在 Android 版 Google 应用 17.88.13.sa.arm64 版本中，Android Authority 手动调出了相关测试界面，其中将 Gemma 4 列为可下载的离线 AI 模型；在预览界面中点击该选项后，应用会弹出下载确认对话框。 其实，无网络生成 AI 回复并非全新概念，谷歌此前已允许用户通过 AI Edge Gallery 应用在智能手机上本地运行 Gemma 4。不过， Gemini 此",
+   "collected": "2026-12-30",
+   "tkey": "99e189c4eb4d",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/410.htm",
+    "pageTitle": "断网也能聊：谷歌 Gemini 测试端侧离线对话功能，支持下载 Gemma 4 模型 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:02+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "Valve 公布 2027 年上半年 Steam 活动安排：6 月新品节回归，春促 3 月 18 日开幕",
+   "link": "https://www.ithome.com/1/049/408.htm",
+   "published": "Tue, 29 Dec 2026 13:40:39 GMT",
+   "summary": "IT之家 12 月 29 日消息，Valve 现已公布了 Steam 2027 年上半年活动安排，确认 2027 年 6 月 Steam 新品节（Steam Next Fest）将于北京时间 6 月 15 日凌晨 1 点至 6 月 22 日凌晨 1 点举行，为期一周。这也是 Valve 取消原定于 2 月举办的新品节后，该活动再次回归。 根据 Valve 公布的日程，2026 年冬季特卖将持续至 2027 年 1 月 4 日，2027 年春季特卖定于 3 月 18 日至 3 月 25 日举行，夏季特卖则安排在 6 月 24 日至 7 月 8 日。IT之家随附具体日程安排如下： 活动时间 活动主题 1 月 14 日至 1 月 18 日 桌面伙伴节：展示能够在玩家进行其他操作时陪伴玩家的桌面游戏 1 月 25 日至",
+   "collected": "2026-12-30",
+   "tkey": "cacfb53e43a2",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/408.htm",
+    "pageTitle": "Valve 公布 2027 年上半年 Steam 活动安排：6 月新品节回归，春促 3 月 18 日开幕 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:02+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "摩尔线程张建中：中国要在全球智算产业实现领先，关键在于坚持自主研发、实现全产业链自主，推动生态共建",
+   "link": "https://www.ithome.com/1/049/407.htm",
+   "published": "Tue, 29 Dec 2026 13:26:11 GMT",
+   "summary": "IT之家 12 月 29 日消息，摩尔线程 MUSA 开发者大会今日如期举行，摩尔线程创始人、董事长兼 CEO 张建中发表演讲。 张建中在大会上表示：“AI 时代，算力自主权决定产业主动权。中国要在全球智算产业实现领先， 关键在于坚持自主研发、实现全产业链自主 ，推动生态共建。” 参考IT之家今日早些时候报道，摩尔线程发布了多款 AI 算力产品及解决方案，包括新一代旗舰级 GPU MTT S6000、数据中心级 AI 推理 GPU MTT T1000、AI 智算服务器 MTT SGX6000H，以及由 256 颗 MTT S6000 组成的 MTT C256 超节点。 其中，MTT S6000 面向云端大模型训练和推理场景，官方称其 AI 算力达到上一代 MTT S5000 的 3 倍，原生支持 FP4 至 F",
+   "collected": "2026-12-30",
+   "tkey": "e396434394df",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/407.htm",
+    "pageTitle": "摩尔线程张建中：中国要在全球智算产业实现领先，关键在于坚持自主研发、实现全产业链自主，推动生态共建 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:03+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "AI 开核：英伟达 RTX 40 系列显卡现可解锁隐藏 SM，4090 核心数从 16384 个增至 16896 个",
+   "link": "https://www.ithome.com/1/049/406.htm",
+   "published": "Tue, 29 Dec 2026 13:15:25 GMT",
+   "summary": "IT之家 12 月 29 日消息，据 VideoCardz，开源工具 nv-uefi-unlocker 最初用于解除英伟达 GeForce RTX 20、30 和 40 系列显卡部分 AI 算力限制，现在可以启用 Ada Lovelace 架构 GPU 上原本被屏蔽的流式多处理器（SM），使部分用户获得更多 CUDA 核心。 经测试，RTX 4080 的 CUDA 核心数可从默认的 9728 个增加至 10240 个（增加 512 个），相当于 RTX 4080 SUPER 的核心数；RTX 4090 则从 16384 个增加至 16896 个（增加 512 个）。 据项目开发者介绍，RTX 40 系列显卡的 SM 屏蔽方式并不完全相同。一部分通过硬件熔断机制永久屏蔽，另一部分采用了可重新配置的寄存器限制，该工",
+   "collected": "2026-12-30",
+   "tkey": "4521c3f872e3",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/406.htm",
+    "pageTitle": "AI 开核：英伟达 RTX 40 系列显卡现可解锁隐藏 SM，4090 核心数从 16384 个增至 16896 个 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:03+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "量产电车纽北圈速第一：53.99 万元起比亚迪腾势 Z 正式上市",
+   "link": "https://www.ithome.com/1/049/404.htm",
+   "published": "Tue, 29 Dec 2026 13:13:19 GMT",
+   "summary": "IT之家 12 月 29 日消息，比亚迪腾势 Z 今日正式上市（今年 7 月开启预售，预售价 68 万元起），至高独享终身免费闪充权益，全系赠送智能家用充电桩。IT之家汇总价格如下： Coupe 硬顶版：53.99 万元，零百 2.25s，碳纤维车顶，250L 后备箱 Spider 敞篷版：60.99 万元，电动软顶 + 蓝牙遥控开关篷，动力 1604ps Racing 赛道版：100.99 万元（每年中国区限量 65 台），动力 1604ps，零百 1.96s，下压力 1230kg 12 月 17 日，腾势汽车宣布，腾势 Z 以 6 分 50 秒 964 的成绩， 拿下量产电车纽北圈速第一 ，在世界最严苛的赛道上刷新了全球超跑的新纪录。 三个版本均搭载 500kW + 340kW + 340kW 三电机四驱系",
+   "collected": "2026-12-30",
+   "tkey": "0282cac978d6",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/404.htm",
+    "pageTitle": "量产电车纽北圈速第一：53.99 万元起比亚迪腾势 Z 正式上市 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:03+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "阿维塔 T09 大型六座旗舰 SUV 开启盲订：纯电 / 插混双动力，搭载华为乾崑 ADS 5+",
+   "link": "https://www.ithome.com/1/049/397.htm",
+   "published": "Tue, 29 Dec 2026 12:44:53 GMT",
+   "summary": "IT之家 12 月 29 日消息，阿维塔今晚举行了 T09 技术发布会，宣布这款大型六座旗舰 SUV 正式开启盲订，提供纯电和插电混动两种动力版本，计划于 2027 年第一季度上市。 根据官方公布的盲订权益，用户在活动期间支付 5000 元意向金 ，可同享预售及上市阶段权益，并额外享受优先品鉴、优先试驾、优先排产权益，以及获赠价值 2699 元的阿维塔智能指环。相关权益须在规定期限内支付大定定金并最终完成车辆交付后方可享受。 阿维塔 T09 是阿维塔与华为乾崑联合设计的首款高端旗舰 SUV，面向 50 万元级市场。外观上，阿维塔 T09 采用全新前脸设计，配备由 362 个不同立体高度 LOGO 点阵单元构成的浮雕结构格栅，结合高低差与倒角形成明暗层次；晶钻阵列灯组使用内外双层钻石切割工艺。蚌式前舱盖延续 VI",
+   "collected": "2026-12-30",
+   "tkey": "96dda86843e9",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/397.htm",
+    "pageTitle": "阿维塔 T09 大型六座旗舰 SUV 开启盲订：纯电 / 插混双动力，搭载华为乾崑 ADS 5+ - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:03+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "2027 年“两新”政策“上新”，新闻联播明确手机等品类不再进入国补范围",
+   "link": "https://www.ithome.com/1/049/394.htm",
+   "published": "Tue, 29 Dec 2026 12:26:05 GMT",
+   "summary": "IT之家 12 月 29 日消息，国家发展改革委、财政部于 12 月 28 日联合印发《 关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知 》（发改环资〔2026〕1897 号）， 明确 2027 年“两新”政策继续实施 ，但消费品以旧换新的支持方向出现明显调整。 在总体延续 2026 年支持内容的基础上，2027 年设备更新作了进一步优化调整，包括支持住宅电梯更新和老旧小区加装电梯、住宅二次供水设施更新改造、教育文体和医疗养老设备更新，支持新能源城市公交车及动力电池更新等。 IT之家附 2027 年消费品以旧换新支持 3 个类别如下： 一是支持个人消费者换购、新购新能源乘用车和新能源皮卡车； 二是支持居民家庭厨房燃气安防配件和燃烧器具安全节能改造、卫生间节水和适老化改造，以及家庭清洁机器人购置；",
+   "collected": "2026-12-30",
+   "tkey": "235c26571796",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/394.htm",
+    "pageTitle": "2027 年“两新”政策“上新”，新闻联播明确手机等品类不再进入国补范围 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:03+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "美国 AI 随时可能断供，多家欧洲企业转向 Mistral 及中国开源模型",
+   "link": "https://www.ithome.com/1/049/389.htm",
+   "published": "Tue, 29 Dec 2026 12:10:47 GMT",
+   "summary": "IT之家 12 月 29 日消息，据《商业内幕》（Business Insider）美国东部时间 12 月 29 日报道，在美国政府今年夏天实施 AI 模型访问限制后，多家欧洲企业开始重新评估对美国闭源 AI 提供商的依赖，转而将工作流迁移至法国 Mistral 以及中国开源权重模型等非美方案。 以下为原文完整译文： 来自华盛顿的一纸命令，让部分欧洲企业开始重新思考自己所使用的 AI 工具。 今年 6 月，美国政府以国家安全为由 —— 担心模型的安全护栏可能被绕过 —— 限制外国公民访问 Anthropic 旗下的 Fable 5 和 Mythos 5 模型，Anthropic 起初甚至暂停了所有用户对这两款模型的访问权限。 这一事件暴露了一个令人不安的现实： 如果服务商或其所在国政府突然切断访问权限，依赖闭源",
+   "collected": "2026-12-30",
+   "tkey": "293a2ea9cc83",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/389.htm",
+    "pageTitle": "美国 AI 随时可能断供，多家欧洲企业转向 Mistral 及中国开源模型 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:03+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅，已上架苹果 App Store 及安卓应用商店",
+   "link": "https://www.ithome.com/1/049/362.htm",
+   "published": "Tue, 29 Dec 2026 11:41:20 GMT",
+   "summary": "IT之家 12 月 29 日消息，腾讯元宝团队打造的个人 AI 助手“小元”已于 12 月 25 日上架苹果 App Store，支持 iPhone、iPad 免费下载。安卓版本于 12 月 29 日上架小米、华为、vivo 等各大应用商店，但目前仍需邀请码才能进入。 与腾讯元宝不同，“小元”定位为能够处理实际任务的 AI 个人助手，除聊天、提供建议外，还可帮助用户处理衣食住行中的各类事务。 餐饮和购物方面，小元支持查找餐厅、预订座位、点外卖，也可筛选商品及查询价格。出行方面，用户可通过一句话叫车，按时间、价格等条件筛选航班，规划旅游行程并随时调整。 办公方面，获得用户授权后，小元可创建、更新或取消会议，查询会议纪要和待办事项，还支持文案撰写、资料整理及复杂任务拆解。应用支持个性化记忆，可记住用户偏好并结合历史",
+   "collected": "2026-12-30",
+   "tkey": "82cbf7423685",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/362.htm",
+    "pageTitle": "腾讯推出个人 AI 助手“小元”：一句话点外卖、叫车、订餐厅，已上架苹果 App Store 及安卓应用商店 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:03+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "英国最大招聘公司掌门人：AI 正“吞噬”就业岗位，毕业生岗位四年暴跌近八成",
+   "link": "https://www.ithome.com/1/049/359.htm",
+   "published": "Tue, 29 Dec 2026 11:29:11 GMT",
+   "summary": "IT之家 12 月 29 日消息，据英国《卫报》当地时间 12 月 29 日报道，英国最大招聘公司 Reed 掌门人警告称，随着人工智能（AI）颠覆劳动力市场，英国的就业岗位正被这项技术“吞噬”。 Reed 首席执行官兼董事长詹姆斯・里德（James Reed）发出了面临“大规模调整”的预警。这家总部位于伦敦的公司报告称， 过去四年其网站上发布的毕业生岗位数量下降近 80%，从 18 万个骤降至 4 万个。 “劳动力市场上有相当大一部分领域的工作岗位，正实实在在地被人工智能‘吞噬’。” 里德在接受 BBC《今日》（Today）节目采访时表示 。 他补充说， 计算机编程和数据录入等领域受冲击尤为明显 ，但 AI 的影响范围比此前预想的更为广泛。 他认为，2026 年的就业市场由两股强大力量主导，并将在新的一年继续",
+   "collected": "2026-12-30",
+   "tkey": "6ffcbb1f705a",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/049/359.htm",
+    "pageTitle": "英国最大招聘公司掌门人：AI 正“吞噬”就业岗位，毕业生岗位四年暴跌近八成 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-29T19:14:03+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "英国招聘机构警告AI正吞噬就业岗位，应届毕业生受冲击尤为严重",
+   "link": "https://36kr.com/newsflashes/4133256671356416?f=rss",
+   "published": "2026-12-29 20:49:56  +0800",
+   "summary": "英国一家招聘机构的负责人表示，随着人工智能这一新兴技术持续对劳动力市场产生巨大影响，英国的就业岗位正在被AI“吞噬”。招聘公司Reed Specialist Recruitment Ltd.首席执行官James Reed表示，AI的“迅猛发展”以及工党政府提高雇主国民保险缴费的影响，是塑造2026年就业市场格局的两大因素。他警告称，应届毕业生招聘岗位的减少尤为明显。“在劳动力市场的许多领域，就业岗位确确实实正在被人工智能吞噬，”Reed周二在英国广播公司的《Today》节目中表示，“我在计算机编程、数据录入等领域看到了这种情况。”（新浪财经）",
+   "collected": "2026-12-30",
+   "tkey": "911938a466d8",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/newsflashes/4133256671356416?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-29T19:14:04+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "6部门：“十五五”实施市政公用设施服务品质提升工程，每万人拥有5G基站数达到50座以上",
+   "link": "https://36kr.com/newsflashes/4133292944369160?f=rss",
+   "published": "2026-12-29 20:43:00  +0800",
+   "summary": "36氪获悉，住房城乡建设部、国家发展改革委、工业和信息化部、交通运输部、国家广播电视总局、国家能源局6部门近日联合印发《全国城市基础设施建设“十五五”规划》。规划指出，实施市政公用设施服务品质提升工程。建设改造供水厂规模5000万立方米/日。更新改造3万座老旧低效热力站，开展智能化改造升级，完成智慧供热建设改造面积30亿平方米。新增非化石能源供热面积2亿平方米。每万人拥有5G基站数达到50座以上。建设改造城市绿地面积5万公顷。建设改造城市绿道2万公里。建设改造园林绿化垃圾资源化利用设施300处以上。实施路灯节能改造不少于700万盏。",
+   "collected": "2026-12-30",
+   "tkey": "abe38c51a7a6",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/newsflashes/4133292944369160?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-29T19:14:04+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "中国航天科工发布航天防务行业大模型",
+   "link": "https://36kr.com/newsflashes/4133290913851144?f=rss",
+   "published": "2026-12-29 20:40:56  +0800",
+   "summary": "36氪获悉，据中国航天科工消息，12月29日，中国航天科工集团有限公司在京举行航天防务行业大模型发布会，智能赋能装备发展全场景、科研生产全流程、经营管理全过程加速升级。据介绍，此次发布的大模型为航天防务领域首个行业大模型，汇聚了专业通识与高质量业务数据，覆盖典型高价值场景，具备行业通识强、感知与决策性能先进等特征，可面向业务实际需求，支撑研发设计应用自动化、数字化、智能化，经营管理数字助手、数字员工、数字专家三岗协同。",
+   "collected": "2026-12-30",
+   "tkey": "007e41589f5c",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/newsflashes/4133290913851144?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-29T19:14:04+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "启明星辰：AI安全业务尚处于起步阶段，相关业务收入占比较小",
+   "link": "https://36kr.com/newsflashes/4133213017040646?f=rss",
+   "published": "2026-12-29 19:59:29  +0800",
+   "summary": "36氪获悉，启明星辰发布异动公告，公司注意到近期媒体报道称人工智能工具被用于网络攻击，引发市场对网络与数据安全风险的讨论，网络安全相关板块关注度随之提升。公司围绕“AI赋能安全”与“AI应用及智能体安全”两条主线开展产品布局和场景化落地，部分产品已在运营商、金融、能源、政务等行业形成应用案例。公司的AI安全业务尚处于起步阶段，相关业务收入占公司营业收入的比例较小，预计不会对公司当期经营业绩产生重大影响。",
+   "collected": "2026-12-30",
+   "tkey": "35e95128332d",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/newsflashes/4133213017040646?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-29T19:14:04+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "建元信托接手威马汽车旗下亚太智能科技公司",
+   "link": "https://36kr.com/newsflashes/4133211433494025?f=rss",
+   "published": "2026-12-29 19:52:54  +0800",
+   "summary": "36氪获悉，天眼查App显示，近日，威马亚太智能科技（广州）有限公司发生工商变更，原股东威马智慧出行科技（上海）股份有限公司退出，新增建元信托旗下上海威驭信管企业管理有限公司为全资股东。值得一提的是，此前，上海威驭信管企业管理有限公司已接手威马融资租赁（天津）有限公司、威马新能源汽车销售（深圳）有限公司、晖马合远新能源汽车销售（厦门）有限公司、威马新能源汽车零部件（苏州）有限公司。",
+   "collected": "2026-12-30",
+   "tkey": "8191ebc1a2d4",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/newsflashes/4133211433494025?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-29T19:14:04+00:00"
+   }
   }
  ],
  "sources": {
-  "Sifted": {
-   "ok": 0
-  },
   "The Verge · AI": {
-   "ok": 0
-  },
-  "OpenAI News": {
-   "ok": 0
+   "ok": 1
   },
   "TechCrunch": {
+   "ok": 2
+  },
+  "Wired": {
    "ok": 0
   },
   "Product Hunt": {
    "ok": 0
   },
-  "Techmeme": {
-   "ok": 3
+  "DEV Community": {
+   "ok": 9
   },
-  "Ars Technica": {
+  "OpenAI News": {
    "ok": 0
   },
-  "Wired": {
+  "Sifted": {
+   "ok": 0
+  },
+  "ReadWrite": {
+   "ok": 0
+  },
+  "Ars Technica": {
    "ok": 0
   },
   "Hacker News · Revenue": {
    "ok": 0
   },
-  "DEV Community": {
-   "ok": 11
-  },
-  "36氪": {
-   "ok": 12
-  },
-  "ReadWrite": {
-   "ok": 0
-  },
-  "量子位": {
-   "ok": 2
-  },
-  "InfoQ 中国": {
+  "Hacker News · Agent": {
    "ok": 3
   },
-  "OSCHINA": {
-   "ok": 6
-  },
-  "Solidot": {
-   "ok": 0
-  },
-  "爱范儿": {
-   "ok": 1
-  },
-  "少数派": {
-   "ok": 0
-  },
-  "IT之家": {
-   "ok": 27
-  },
   "Hacker News · Claude": {
-   "ok": 1
+   "ok": 2
   },
   "Hacker News · Freelance": {
    "ok": 0
   },
-  "Hacker News · Agent": {
+  "Hacker News · Show HN": {
    "ok": 0
   },
-  "Hacker News · Show HN": {
+  "Techmeme": {
    "ok": 1
   },
   "Hacker News · Startup": {
    "ok": 0
   },
+  "爱范儿": {
+   "ok": 0
+  },
+  "IT之家": {
+   "ok": 24
+  },
+  "少数派": {
+   "ok": 0
+  },
+  "Solidot": {
+   "ok": 0
+  },
   "雷锋网": {
-   "ok": 6
+   "ok": 0,
+   "err": "HTTP Error 403: Forbidden"
+  },
+  "InfoQ 中国": {
+   "ok": 0
+  },
+  "量子位": {
+   "ok": 0
+  },
+  "36氪": {
+   "ok": 5
+  },
+  "OSCHINA": {
+   "ok": 0
   }
  },
- "errors": []
+ "errors": [
+  "雷锋网: HTTPError"
+ ]
 }

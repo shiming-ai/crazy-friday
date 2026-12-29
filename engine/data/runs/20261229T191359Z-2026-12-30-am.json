@@ -1,0 +1,171 @@
+{
+ "runId": "20261229T191359Z-2026-12-30-am",
+ "date": "2026-12-30",
+ "slot": "am",
+ "trigger": "github-actions",
+ "startedAt": "2026-12-29T19:13:59+00:00",
+ "model": "gpt-6.3-astra",
+ "steps": [
+  {
+   "step": "collect",
+   "ok": true,
+   "seconds": 3.3,
+   "pool": 311,
+   "failedSources": 1
+  },
+  {
+   "step": "verify",
+   "ok": true,
+   "seconds": 1.9,
+   "reachable": 302
+  },
+  {
+   "step": "compose",
+   "ok": true,
+   "seconds": 145.9,
+   "items": 10,
+   "target": 10,
+   "shortfall": 0
+  },
+  {
+   "step": "build",
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "step": "acceptance",
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "step": "notify",
+   "ok": true,
+   "seconds": 0.1
+  }
+ ],
+ "status": "ok",
+ "clues": 263,
+ "items": [
+  {
+   "id": "am-01",
+   "title": "外贸个人工作室可为人工智能散热厂商制作海外展会获客包",
+   "score": 8.9,
+   "cat": "需求信号",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/048/784.htm"
+  },
+  {
+   "id": "am-02",
+   "title": "独立开发者可向韩国软件企业试卖人工智能研发自动化服务",
+   "score": 8.3,
+   "cat": "需求信号",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/048/722.htm"
+  },
+  {
+   "id": "am-03",
+   "title": "半导体研究员可为海外投资团队制作人工智能存储产业跟踪表",
+   "score": 8.1,
+   "cat": "产业观察",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/048/777.htm"
+  },
+  {
+   "id": "am-04",
+   "title": "跨境电商顾问可用人工智能模拟采购为海外卖家排查商品信息缺口",
+   "score": 7.4,
+   "cat": "玩法拆解",
+   "source": "Hacker News · Agent",
+   "url": "https://epyhia.com/ai-shopping-agents-are-still-a-negotiation-not-a-market"
+  },
+  {
+   "id": "am-05",
+   "title": "独立工程师可用模型推理成本审计切入出海应用降本生意",
+   "score": 9.0,
+   "cat": "需求信号",
+   "source": "雷锋网",
+   "url": "https://www.leiphone.com/category/industrynews/p4tkQk6WksgRHYxw.html"
+  },
+  {
+   "id": "am-06",
+   "title": "独立音乐制作人可用人工智能演唱样带承接海外定制订单",
+   "score": 8.7,
+   "cat": "玩法拆解",
+   "source": "雷锋网",
+   "url": "https://www.leiphone.com/category/ai/HbpHZyHFdEmcX5fc.html"
+  },
+  {
+   "id": "am-07",
+   "title": "独立研究员可跟踪英伟达开放模型向海外投资团队卖情报",
+   "score": 8.4,
+   "cat": "产业观察",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/048/780.htm"
+  },
+  {
+   "id": "am-08",
+   "title": "法律科技小团队可用实务评测为出海合同助手提供验收服务",
+   "score": 8.3,
+   "cat": "需求信号",
+   "source": "雷锋网",
+   "url": "https://www.leiphone.com/category/industrynews/FzgaqFvXqOpDldbW.html"
+  },
+  {
+   "id": "am-09",
+   "title": "独立开发者用人工智能测试游戏关卡向海外工作室收服务费",
+   "score": 8.5,
+   "cat": "玩法拆解",
+   "source": "雷锋网",
+   "url": "https://www.leiphone.com/category/industrynews/WSK32LpqjjuX3j11.html"
+  },
+  {
+   "id": "am-10",
+   "title": "独立研究员为人工智能芯片投资机构制作海外交付风险简报",
+   "score": 8.1,
+   "cat": "平台规则",
+   "source": "雷锋网",
+   "url": "https://www.leiphone.com/category/chipdesign/yYAtUchKGfabiRwf.html"
+  }
+ ],
+ "publish": {
+  "ok": true,
+  "skipped": true
+ },
+ "acceptance": {
+  "local": [
+   {
+    "check": "archive_batch",
+    "ok": true,
+    "items": 10
+   },
+   {
+    "check": "archive_index",
+    "ok": true,
+    "count": 10
+   },
+   {
+    "check": "search_index",
+    "ok": true,
+    "indexed": 10
+   },
+   {
+    "check": "no_future_batch",
+    "ok": true,
+    "future": []
+   }
+  ],
+  "live": null,
+  "ok": true
+ },
+ "notify": {
+  "ok": true,
+  "key": "2026-12-30-am",
+  "digest": "data/db/digest/2026-12-30-am.md",
+  "sent": [
+   "ntfy"
+  ],
+  "failed": {}
+ },
+ "finishedAt": "2026-12-29T19:16:30+00:00",
+ "seconds": 151.3
+}
