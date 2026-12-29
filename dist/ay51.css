@@ -180,3 +180,16 @@
   #camp .story19 .inventory34 span{font-size:11px}
   #camp .story19 .eyebrow49 .sub52{margin-left:0}
 }
+
+/* V52.1 · 订阅卡收口：主按钮=「咨询年度订阅」，「查配套资源」降为右上文字链；手机端卡片提到情报列表之前 */
+#camp .story19 .eyebrow49 .sub52.sub52{background:none;border:0;padding:0;cursor:pointer;font-family:inherit;color:#9de6c6}
+#camp .story19 .eyebrow49 .sub52.sub52:hover{color:#b9ffdd}
+#camp .story19 .head52 a.cta52{text-decoration:none}
+#camp .story19 .head52 a.cta52:focus-visible{outline:2px solid #b9ffdd;outline-offset:2px}
+/* 851–980 窄桌面/平板横屏：情报工具条允许换行，消除右栏横向溢出 */
+#studio26 .aybar51{flex-wrap:wrap;row-gap:6px}
+#studio26 .aydate51{margin-left:auto}
+@media(max-width:850px){
+  #products #camp .story19{order:1;border-top:0}
+  #products #camp #studio26{order:2;margin:14px 0 0}
+}
