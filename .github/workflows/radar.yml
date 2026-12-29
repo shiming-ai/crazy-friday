@@ -1,8 +1,8 @@
 name: AIying Intelligence Auto Publish
 
-# 云端定时（备用/双保险）：北京时间 08:00 / 12:30 / 19:30 = UTC 00:00 / 04:30 / 11:30
-# 与沙箱常驻调度器共用同一套 engine/scripts/pipeline.py；两边都开时依靠幂等与归档去重，不会重复发布。
-# 需要的 Secrets：MODELADD_API_KEY（必需）；推送可选 WECOM_WEBHOOK / FEISHU_WEBHOOK / DINGTALK_WEBHOOK /
+# 云端定时（北京时间 08:00 / 12:30 / 19:30 = UTC 00:00 / 04:30 / 11:30）。
+# 与沙箱常驻调度器共用同一套 engine/scripts/pipeline.py；两边都开时靠幂等与归档去重，不会重复发布或覆盖历史。
+# Secrets：MODELADD_API_KEY（必需）；推送可选 WECOM_WEBHOOK / FEISHU_WEBHOOK / DINGTALK_WEBHOOK /
 # DINGTALK_SECRET / SERVERCHAN_KEY / PUSHPLUS_TOKEN / SMTP_HOST / SMTP_PORT / SMTP_USER / SMTP_PASS / SMTP_TO
 on:
   schedule:
@@ -12,8 +12,14 @@ on:
   workflow_dispatch:
     inputs:
       slot:
-        description: "am / noon / pm"
-        default: "am"
+        description: "am / noon / pm（留空按当前北京时间判断）"
+        default: ""
+      date:
+        description: "YYYY-MM-DD（留空为今天）"
+        default: ""
+      dry_run:
+        description: "只验证能否成稿与通过校验，不写归档、不改站点（true/false）"
+        default: "false"
 
 permissions:
   contents: write
@@ -34,12 +40,17 @@ jobs:
           python-version: "3.11"
       - name: 计算班次
         run: |
-          H=$(TZ=Asia/Shanghai date +%H%M)
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then SLOT="${{ inputs.slot }}";
-          elif [ "$H" -lt 1000 ]; then SLOT=am;
-          elif [ "$H" -lt 1600 ]; then SLOT=noon; else SLOT=pm; fi
+          DATE="${{ inputs.date }}"
+          [ -n "$DATE" ] || DATE=$(TZ=Asia/Shanghai date +%F)
+          SLOT="${{ inputs.slot }}"
+          if [ -z "$SLOT" ]; then
+            H=$(TZ=Asia/Shanghai date +%H%M)
+            if [ "$H" -lt 1000 ]; then SLOT=am;
+            elif [ "$H" -lt 1600 ]; then SLOT=noon; else SLOT=pm; fi
+          fi
+          echo "DATE=$DATE" >> "$GITHUB_ENV"
           echo "SLOT=$SLOT" >> "$GITHUB_ENV"
-          echo "DATE=$(TZ=Asia/Shanghai date +%F)" >> "$GITHUB_ENV"
+          echo "班次：$DATE $SLOT"
       - name: 跑一个班次（采集 → 核验 → 成稿 → 校验 → 归档 → 构建 → 验收 → 推送）
         env:
           MODELADD_API_KEY: ${{ secrets.MODELADD_API_KEY }}
@@ -57,21 +68,28 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           SMTP_TO: ${{ secrets.SMTP_TO }}
-        run: python3 engine/scripts/pipeline.py --date "$DATE" --slot "$SLOT" --trigger github-actions --no-publish
+        run: |
+          EXTRA=""
+          if [ "${{ inputs.dry_run }}" = "true" ]; then EXTRA="--dry-run"; fi
+          python3 engine/scripts/pipeline.py --date "$DATE" --slot "$SLOT" --trigger github-actions --no-publish $EXTRA
       - name: 提交结果（归档、首页数据、机会库、摘要、执行记录）
+        if: ${{ inputs.dry_run != 'true' }}
         run: |
           git config user.name "aiying-bot"
           git config user.email "aiying-bot@users.noreply.github.com"
           git add engine/data dist
           git diff --cached --quiet || git commit -m "chore(aiying): $DATE $SLOT auto publish"
+          git pull --rebase --autostash || true
           git push
       - name: 打包静态站
+        if: ${{ inputs.dry_run != 'true' }}
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
 
   deploy:
     needs: publish
+    if: ${{ inputs.dry_run != 'true' }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages

@@ -36,6 +36,35 @@ def now_iso():
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
 
 
+def git_sync_pull():
+    """沙箱与云端共用同一仓库状态：跑之前先同步远端（失败不阻塞）。"""
+    repo = ROOT.parent
+    if os.environ.get("RADAR_GIT_SYNC") != "1" or not (repo / ".git").exists():
+        return None
+    try:
+        r = subprocess.run(["git", "pull", "--rebase", "--autostash", "--quiet"], cwd=str(repo),
+                           capture_output=True, text=True, timeout=120)
+        return {"ok": r.returncode == 0, "tail": ((r.stdout or "") + (r.stderr or "")).strip()[-200:]}
+    except Exception as e:
+        return {"ok": False, "error": f"{type(e).__name__}: {e}"[:160]}
+
+
+def git_sync_push(msg):
+    """发布成功后把归档与站点数据推回远端，供另一端与 GitHub Pages 复用。"""
+    repo = ROOT.parent
+    if os.environ.get("RADAR_GIT_SYNC") != "1" or not (repo / ".git").exists():
+        return None
+    try:
+        subprocess.run(["git", "add", "engine/data", "dist"], cwd=str(repo), capture_output=True, text=True, timeout=120)
+        r = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=str(repo), capture_output=True, text=True, timeout=60)
+        if r.returncode == 0:
+            return {"ok": True, "note": "无变更"}
+        subprocess.run(["git", "commit", "-q", "-m", msg], cwd=str(repo), capture_output=True, text=True, timeout=120)
+        p = subprocess.run(["git", "push", "--quiet", "origin", "HEAD"], cwd=str(repo), capture_output=True, text=True, timeout=180)
+        return {"ok": p.returncode == 0, "tail": ((p.stdout or "") + (p.stderr or "")).strip()[-200:]}
+    except Exception as e:
+        return {"ok": False, "error": f"{type(e).__name__}: {e}"[:160]}
+
 def run_proposals(date_str, day, api_key, url, model, rec):
     """对当期最有潜力的 3 条，生成产品创意与验证方案草案（只写本地草稿，不发布、不产生费用）。"""
     try:
@@ -185,6 +214,7 @@ def main():
     ap.add_argument("--backfill", action="store_true")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--no-push", action="store_true")
+    ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
     t_start = time.time()
@@ -203,12 +233,21 @@ def main():
             rec["error"] = str(error)[:500]
         rec["finishedAt"] = now_iso()
         rec["seconds"] = round(time.time() - t_start, 1)
+        if status == "ok":
+            gp = git_sync_push(f"chore(aiying): {args.date} {args.slot} auto publish ({args.trigger})")
+            if gp is not None:
+                rec["gitPush"] = gp
         out = RUNS / f"{rec['runId']}.json"
         radar.dump_json(out, rec)
         with (RUNS / "history.jsonl").open("a", encoding="utf-8") as f:
             f.write(json.dumps({k: rec.get(k) for k in ("runId", "date", "slot", "trigger", "status", "seconds", "error", "finishedAt")}, ensure_ascii=False) + "\n")
         print(f"[pipeline] {args.date} {batch['name']} → {status}（{rec['seconds']}s）记录 {out.name}", flush=True)
-        return 0 if status in ("ok", "skipped") else 1
+        return 0 if status in ("ok", "skipped", "dry-run-ok") else 1
+
+    # 0) 与远端同步（沙箱 / 云端共用仓库状态，避免两端各发一批）
+    sp = git_sync_pull()
+    if sp is not None:
+        rec["steps"].append({"step": "git-pull", "ok": sp.get("ok", False), **( {"tail": sp.get("tail")} if sp.get("tail") else {})})
 
     # 幂等：已有该批次 → 跳过（除非 --force）
     existing = radar.load_day(args.date) or {}
@@ -243,6 +282,20 @@ def main():
             for it in other.get("items", []):
                 all_used.add(radar.canon_url(it["source"]["url"]))
         items = compose.compose_batch(api_key, url, args.model, args.date, batch, clues, all_used)
+        if args.dry_run:
+            # 只验证「云端口径能独立成稿并通过校验」，不写归档、不改站点、不推送
+            edition = {"id": batch["id"], "name": batch["name"], "time": batch["time"], "theme": batch["theme"],
+                       "desc": batch["desc"], "items": items}
+            errs = radar.validate({"editions": [edition]})
+            rec["steps"].append({"step": "compose", "ok": True, "seconds": round(time.time() - t0, 1),
+                                 "items": len(items), "target": compose.TARGET,
+                                 "shortfall": max(0, compose.TARGET - len(items)), "dryRun": True})
+            rec["steps"].append({"step": "validate", "ok": not errs, "errors": errs[:5], "dryRun": True})
+            rec["items"] = [{"id": x["id"], "title": x["title"], "score": x["score"], "cat": x["cat"],
+                             "source": x["source"]["name"], "url": x["source"]["url"]} for x in items]
+            if errs:
+                return finish("failed", "dry-run 校验失败：" + "；".join(errs[:5]))
+            return finish("dry-run-ok")
         day, edition = compose.write_batch(args.date, batch, items, args.model,
                                            backfilled=args.backfill, trigger=args.trigger)
         rec["steps"].append({"step": "compose", "ok": True, "seconds": round(time.time() - t0, 1),

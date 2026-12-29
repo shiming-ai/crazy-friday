@@ -130,7 +130,8 @@ def run_slot(date_str, slot, reason):
     log(f"开始执行 {date_str} {slot}（第 {a['count']} 次，原因 {reason}）")
     cmd = [PY, str(ROOT / "scripts" / "pipeline.py"), "--date", date_str, "--slot", slot, "--trigger", f"scheduler:{reason}"]
     try:
-        p = subprocess.run(cmd, cwd=str(ROOT), capture_output=True, text=True, timeout=1500)
+        env = dict(os.environ); env["RADAR_GIT_SYNC"] = "1"
+        p = subprocess.run(cmd, cwd=str(ROOT), capture_output=True, text=True, timeout=1500, env=env)
         tail = (p.stdout or "").strip().splitlines()[-6:] + (p.stderr or "").strip().splitlines()[-6:]
         ok = p.returncode == 0
         log(f"结束 {date_str} {slot}：exit={p.returncode} 用时 {time.time()-t0:.0f}s｜" + " / ".join(tail[-4:]))
