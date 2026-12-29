@@ -554,6 +554,7 @@ def build():
     search = []
     db_items = []
     ok_days = []
+    page_rows = []
     for d in dates:
         obj = load_day(d["date"])
         errs = validate(obj)
@@ -562,6 +563,9 @@ def build():
             continue
         ok_days.append(d)
         dump_json(DIST / "archive" / f"{d['date']}.json", obj)
+        for e in reversed(obj["editions"]):
+            for it in e["items"]:
+                page_rows.append((obj, e, it))
         for e in obj["editions"]:
             for it in e["items"]:
                 tools = " ".join(f"{t.get('name', '')} {t.get('use', '')}" for t in it.get("tools") or [])
@@ -609,6 +613,12 @@ def build():
     data["builtAt"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     (ROOT / "editions.js").write_text("window.RADAR = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
     n = sum(len(e["items"]) for e in data["editions"])
+    try:
+        import sitepages
+        stats = sitepages.build(page_rows)
+        print(f"[build] 静态页 {stats['pages']} 个、sitemap {stats['sitemap']} 条、RSS {stats['feed']} 条")
+    except Exception as e:
+        print(f"[warn] 静态页生成失败（不影响首页）：{type(e).__name__}: {e}", file=sys.stderr)
     print(f"[build] 首页数据 {latest_date}：{len(data['editions'])} 批 {n} 条；归档 {archive_meta['days']} 天 {archive_meta['items']} 条；搜索索引 {len(search)} 条")
     return 0
 

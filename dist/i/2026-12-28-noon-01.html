@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>技术顾问可用腾讯云治理指南接企业大模型用量审计订单 · AI营情报</title>
+<meta name="description" content="企业用量增长未必带来业务增长，按任务算账可以单独收费。">
+<link rel="canonical" href="https://shiming-ai.github.io/crazy-friday/i/2026-12-28-noon-01.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crazy Friday · AI营">
+<meta property="og:title" content="技术顾问可用腾讯云治理指南接企业大模型用量审计订单">
+<meta property="og:description" content="企业用量增长未必带来业务增长，按任务算账可以单独收费。">
+<meta property="og:url" content="https://shiming-ai.github.io/crazy-friday/i/2026-12-28-noon-01.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../friday.svg">
+<link rel="alternate" type="application/rss+xml" title="AI营每日情报" href="../feed.xml">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8bf3c1;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
+.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em}
+.top .brand img{width:26px;height:24px}
+.top .back{font-size:13px;color:#a8c4b9;padding:8px 0}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:#84a89b;font-size:12.5px;letter-spacing:.02em}
+.crumb b{color:#8bf3c1;font-weight:600}
+h1{font-size:clamp(25px,4.4vw,36px);line-height:1.24;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:17px;line-height:1.65;color:#cfe0d8;margin:0 0 6px}
+.source{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;font-size:13px;color:#8bf3c1;word-break:break-all}
+.sec{margin-top:22px;padding-top:18px;border-top:1px solid #182520}
+.sec h2{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#79d7ae;margin:0 0 7px}
+.sec p{margin:0;font-size:16px;line-height:1.78;color:#d3e0d9}
+.sec.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sec.two>div+div{padding-left:18px;border-left:1px solid #182520}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.clean li{font-size:15.5px;line-height:1.65;color:#d3e0d9}
+ul.tools li b{color:#fff;font-weight:650}
+ul.tools code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8fd8b8;background:#0b1310;border:1px solid #1d2f28;padding:2px 6px;border-radius:6px;margin:0 4px;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid #22362e;border-radius:999px;background:#0b1310;color:#c1e3d5}
+ol.steps{margin:0;padding-left:21px}
+ol.steps li{font-size:16px;line-height:1.75;color:#d3e0d9;margin:6px 0;padding-left:3px}
+ol.steps li::marker{color:#7fd9b0;font-weight:700}
+.score{margin-top:24px;padding:14px 16px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;color:#93aba1;font-size:12.5px;line-height:1.65}
+.score b{color:#8bf3c1}
+.pager{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;min-width:0;display:block;padding:13px 15px;border:1px solid #1f302a;border-radius:14px;background:#0b1210;color:#d7e7df;font-size:13.5px;line-height:1.5}
+.pager a small{display:block;color:#7f9a8f;font-size:11.5px;margin-bottom:3px;letter-spacing:.04em}
+.pager a:hover{border-color:#356453;text-decoration:none}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;padding:18px;border:1px solid #1f3a30;border-radius:16px;background:linear-gradient(140deg,#0e1a16,#0a100e)}
+.cta b{display:block;font-size:16px;color:#f2faf6}
+.cta span{font-size:13px;color:#9bb5aa}
+.cta a{flex:none;padding:11px 15px;border-radius:11px;background:#8bf0be;color:#06130d;font-weight:700;font-size:14px}
+.cta a:hover{text-decoration:none;background:#a6ffd2}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:640px){
+  main{padding:20px 15px 44px}
+  .lead{font-size:16px}
+  .sec p,ol.steps li{font-size:15.5px}
+  .sec.two{grid-template-columns:1fr;gap:14px}
+  .sec.two>div+div{padding-left:0;border-left:0;border-top:1px solid #182520;padding-top:14px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "技术顾问可用腾讯云治理指南接企业大模型用量审计订单", "description": "企业用量增长未必带来业务增长，按任务算账可以单独收费。", "datePublished": "2026-12-29T03:57:30+08:00", "dateModified": "2026-12-29T03:57:30+08:00", "inLanguage": "zh-CN", "articleSection": "需求信号", "author": {"@type": "Organization", "name": "Crazy Friday · AI营"}, "publisher": {"@type": "Organization", "name": "Crazy Friday"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://shiming-ai.github.io/crazy-friday/i/2026-12-28-noon-01.html"}, "isPartOf": {"@type": "WebSite", "name": "Crazy Friday · AI营", "url": "https://shiming-ai.github.io/crazy-friday/"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><img src="../friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="../index.html?date=2026-12-28&amp;slot=noon#studio26">← 回到 AI 营情报</a>
+</header>
+<main>
+<article>
+  <div class="crumb"><span>12.28 午报 12:30</span><span>·</span><b>需求信号</b><span>·</span><span>AI营评分 9.2</span></div>
+  <h1>技术顾问可用腾讯云治理指南接企业大模型用量审计订单</h1>
+  <p class="lead">企业用量增长未必带来业务增长，按任务算账可以单独收费。</p>
+  <div class="sec"><h2>发生了什么</h2><p>12月28日，量子位报道腾讯云《企业级Token治理实践指南》，拆解企业AI消耗来源，探讨如何按任务核算成本，并兼顾成本与业务效果。</p><a class="source" href="https://www.qbitai.com/2026/12/519889.html" target="_blank" rel="noopener noreferrer">量子位 · Mon, 28 Dec 2026 · 查看原始来源 ↗</a></div>
+  <div class="sec"><h2>信息差与商业价值</h2><p>模型账单能告诉企业花了多少钱，却未必能说明哪项业务值得继续投入。个人技术顾问可以把服务拆成用量归类、任务成本核算和异常消耗排查，不必先开发完整的管理系统。</p></div>
+  <div class="sec"><h2>目标客户与真实需求</h2><p>已经接入大模型的电商客服团队、内容生产工作室和AI应用开发商。优先寻找能够导出调用记录、但无法解释近期账单增长原因的负责人，向其出售可用于预算决策的成本分析。</p></div>
+  <div class="sec"><h2>工具与入口</h2><ul class="clean tools"><li><b>腾讯云</b> <code>站内搜索：企业级Token治理实践指南</code> — 梳理任务分类、成本核算和业务效果评估思路。</li><li><b>电子表格</b> <code>软件内搜索：数据透视表</code> — 汇总客户授权提供的调用记录，计算不同任务的用量占比和单次成本。</li></ul></div>
+  <div class="sec two"><div><h2>启动成本</h2><p>0元起，使用现有电脑和表格软件，首单不额外调用模型。</p></div><div><h2>上手时间</h2><p>约3小时完成审计样表，实际交付视账单规模而定。 · 进阶</p></div></div>
+  <div class="sec"><h2>可测试的收费方式</h2><p>试报价699元/次，含一份任务成本分布表、一份异常消耗清单和一次30分钟解读；深度复盘可测试1999元/月，含每周一次账单分析。</p></div>
+  <div class="sec"><h2>获客渠道</h2><ul class="chips"><li>OSCHINA搜索“大模型应用”“Token成本”，面向公开讨论用量问题的开发者发布脱敏审计样表。</li><li>InfoQ中国搜索“企业AI”“大模型成本治理”，筛选公开分享相关实践的技术团队，通过其公开商务联系方式发送服务说明。</li></ul></div>
+  <div class="sec"><h2>今天就能做</h2><ol class="steps"><li>搜索腾讯云治理指南，花20分钟列出任务名称、调用次数、Token用量、实际费用和业务结果等审计字段。</li><li>制作一张空白成本核算表，区分已知费用、无法归类费用和需要客户补充的信息。</li><li>编写一份脱敏数据提交说明，明确不接收密钥、聊天正文及用户个人信息。</li><li>联系5个有大模型业务的团队，提出先用一小段脱敏账单免费判断能否按任务归类。</li><li>提交首份样本分析，并以699元报价测试完整审计需求。</li></ol></div>
+  <div class="sec"><h2>风险与验证</h2><p>风险是客户缺少任务标签，无法把模型消耗准确归因到业务，也可能不愿提供账单。最小验证方法是先索取一小份脱敏记录，确认能否完成归类，再谈付费；不承诺固定节省比例。</p></div>
+  <div class="sec"><h2>关键数据</h2><p>量子位报道标题指出，20%的任务吃掉80%的Token预算；这一比例不应直接套用到其他企业。</p></div>
+  <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
+  <div class="pager"><a href="2026-12-28-noon-02.html"><small>← 上一条</small>自由策划师可为机器人茶饮门店设计迎宾互动与打卡脚本</a><a href="2026-12-28-pm-10.html"><small>下一条 →</small>小团队用开源主数据平台搭建AI商品资料人工审批工作流</a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../index.html?from=item&amp;ref=noon-01#camp">看 AI 营 Pro →</a></div>
+</article>
+<footer>
+  <span>© Crazy Friday · AI 营每日商业情报</span>
+  <a href="../index.html#studio26">查看全部情报 →</a>
+</footer>
+</main>
+</body>
+</html>

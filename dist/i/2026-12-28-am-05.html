@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>海外开发者搭建微服务交易市场，把人工信息核验做成按次生意 · AI营情报</title>
+<meta name="description" content="卖给AI助手拿不到的信息，不必先开发订阅制软件。">
+<link rel="canonical" href="https://shiming-ai.github.io/crazy-friday/i/2026-12-28-am-05.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crazy Friday · AI营">
+<meta property="og:title" content="海外开发者搭建微服务交易市场，把人工信息核验做成按次生意">
+<meta property="og:description" content="卖给AI助手拿不到的信息，不必先开发订阅制软件。">
+<meta property="og:url" content="https://shiming-ai.github.io/crazy-friday/i/2026-12-28-am-05.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../friday.svg">
+<link rel="alternate" type="application/rss+xml" title="AI营每日情报" href="../feed.xml">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8bf3c1;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
+.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em}
+.top .brand img{width:26px;height:24px}
+.top .back{font-size:13px;color:#a8c4b9;padding:8px 0}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:#84a89b;font-size:12.5px;letter-spacing:.02em}
+.crumb b{color:#8bf3c1;font-weight:600}
+h1{font-size:clamp(25px,4.4vw,36px);line-height:1.24;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:17px;line-height:1.65;color:#cfe0d8;margin:0 0 6px}
+.source{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;font-size:13px;color:#8bf3c1;word-break:break-all}
+.sec{margin-top:22px;padding-top:18px;border-top:1px solid #182520}
+.sec h2{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#79d7ae;margin:0 0 7px}
+.sec p{margin:0;font-size:16px;line-height:1.78;color:#d3e0d9}
+.sec.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sec.two>div+div{padding-left:18px;border-left:1px solid #182520}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.clean li{font-size:15.5px;line-height:1.65;color:#d3e0d9}
+ul.tools li b{color:#fff;font-weight:650}
+ul.tools code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8fd8b8;background:#0b1310;border:1px solid #1d2f28;padding:2px 6px;border-radius:6px;margin:0 4px;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid #22362e;border-radius:999px;background:#0b1310;color:#c1e3d5}
+ol.steps{margin:0;padding-left:21px}
+ol.steps li{font-size:16px;line-height:1.75;color:#d3e0d9;margin:6px 0;padding-left:3px}
+ol.steps li::marker{color:#7fd9b0;font-weight:700}
+.score{margin-top:24px;padding:14px 16px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;color:#93aba1;font-size:12.5px;line-height:1.65}
+.score b{color:#8bf3c1}
+.pager{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;min-width:0;display:block;padding:13px 15px;border:1px solid #1f302a;border-radius:14px;background:#0b1210;color:#d7e7df;font-size:13.5px;line-height:1.5}
+.pager a small{display:block;color:#7f9a8f;font-size:11.5px;margin-bottom:3px;letter-spacing:.04em}
+.pager a:hover{border-color:#356453;text-decoration:none}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;padding:18px;border:1px solid #1f3a30;border-radius:16px;background:linear-gradient(140deg,#0e1a16,#0a100e)}
+.cta b{display:block;font-size:16px;color:#f2faf6}
+.cta span{font-size:13px;color:#9bb5aa}
+.cta a{flex:none;padding:11px 15px;border-radius:11px;background:#8bf0be;color:#06130d;font-weight:700;font-size:14px}
+.cta a:hover{text-decoration:none;background:#a6ffd2}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:640px){
+  main{padding:20px 15px 44px}
+  .lead{font-size:16px}
+  .sec p,ol.steps li{font-size:15.5px}
+  .sec.two{grid-template-columns:1fr;gap:14px}
+  .sec.two>div+div{padding-left:0;border-left:0;border-top:1px solid #182520;padding-top:14px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "海外开发者搭建微服务交易市场，把人工信息核验做成按次生意", "description": "卖给AI助手拿不到的信息，不必先开发订阅制软件。", "datePublished": "2026-12-29T03:52:11+08:00", "dateModified": "2026-12-29T03:52:11+08:00", "inLanguage": "zh-CN", "articleSection": "玩法拆解", "author": {"@type": "Organization", "name": "Crazy Friday · AI营"}, "publisher": {"@type": "Organization", "name": "Crazy Friday"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://shiming-ai.github.io/crazy-friday/i/2026-12-28-am-05.html"}, "isPartOf": {"@type": "WebSite", "name": "Crazy Friday · AI营", "url": "https://shiming-ai.github.io/crazy-friday/"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><img src="../friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="../index.html?date=2026-12-28&amp;slot=am#studio26">← 回到 AI 营情报</a>
+</header>
+<main>
+<article>
+  <div class="crumb"><span>12.28 早报 08:00</span><span>·</span><b>玩法拆解</b><span>·</span><span>AI营评分 8.7</span></div>
+  <h1>海外开发者搭建微服务交易市场，把人工信息核验做成按次生意</h1>
+  <p class="lead">卖给AI助手拿不到的信息，不必先开发订阅制软件。</p>
+  <div class="sec"><h2>发生了什么</h2><p>12月27日，UnitySvc开发者在Hacker News展示了一个面向不值得单独订阅的小型服务的交易市场。拥有超过20年软件开发经验的作者指出，个人和企业掌握着一些AI助手不容易获取的信息。</p><a class="source" href="https://unitysvc.com/" target="_blank" rel="noopener noreferrer">Hacker News · Agent · 2026-12-27T04:12 · 查看原始来源 ↗</a></div>
+  <div class="sec"><h2>信息差与商业价值</h2><p>AI可以整理公开资料，但供应商是否接受小批量订单、能否按指定日期交货，仍可能需要直接询问。可以把一次人工询价、一次商务确认包装成标准化商品，按结果交付，不必先做完整的软件平台。</p></div>
+  <div class="sec"><h2>目标客户与真实需求</h2><p>寻找中国供应商的海外独立电商卖家，尤其是需要确认起订量、样品费用和交货条件，却缺乏中文沟通能力的采购人员。他们可以通过购买单次核验服务减少前期沟通工作。</p></div>
+  <div class="sec"><h2>工具与入口</h2><ul class="clean tools"><li><b>UnitySvc</b> <code>unitysvc.com</code> — 查看微服务交易模式，核对卖家入驻及服务发布条件。</li><li><b>ChatGPT</b> <code>平台内搜索：中英文采购询价</code> — 起草双语询价模板，将人工确认的信息整理成英文交付表。</li><li><b>Hacker News</b> <code>站内搜索：UnitySvc</code> — 查看产品讨论，了解海外用户对单次服务的反馈。</li></ul></div>
+  <div class="sec two"><div><h2>启动成本</h2><p>预计新增现金成本0元起，使用已有设备和通信渠道，跨境通话及平台费用另计。</p></div><div><h2>上手时间</h2><p>预计2小时制作首个服务样板 · 入门</p></div></div>
+  <div class="sec"><h2>可测试的收费方式</h2><p>试报价19美元/次，核验1家供应商的起订量、样品费用及交货条件，交付英文确认表和经授权的沟通记录；未取得回复不按成功核验收费。</p></div>
+  <div class="sec"><h2>获客渠道</h2><ul class="chips"><li>UnitySvc：核实入驻条件后发布中国供应商人工询价服务。</li><li>TikTok：搜索跨境采购、中国供应商相关英文内容，向公开征集采购帮助的海外卖家发送服务样表。</li></ul></div>
+  <div class="sec"><h2>今天就能做</h2><ol class="steps"><li>选定一个熟悉的商品品类，用30分钟列出采购方需要确认的字段。</li><li>制作中英文询价模板和一份明确标注为演示的交付表。</li><li>联系一家愿意配合的供应商，实际完成一次询价并记录耗时。</li><li>发布按次收费的英文服务说明，向有明确采购需求的卖家测试报价。</li></ol></div>
+  <div class="sec"><h2>风险与验证</h2><p>风险是供应商回复不及时，低客单价无法覆盖沟通时间，且平台未必开放此类服务入驻。今天先核对平台规则并完成一次真实询价，再向3名潜在客户询问是否愿意按19美元购买，不预先购买推广。</p></div>
+  <div class="sec"><h2>关键数据</h2><p>作者拥有超过20年软件开发经验；UnitySvc定位于不值得单独购买订阅的小型服务，线索未披露交易额。</p></div>
+  <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
+  <div class="pager"><a href="2026-12-28-am-06.html"><small>← 上一条</small>独立开发者用屏保监控编程助手进度，另售待办统计插件</a><a href="2026-12-28-am-04.html"><small>下一条 →</small>海外开发者推出动态讲解工具，个人可向在线讲师出售课程图解</a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../index.html?from=item&amp;ref=am-05#camp">看 AI 营 Pro →</a></div>
+</article>
+<footer>
+  <span>© Crazy Friday · AI 营每日商业情报</span>
+  <a href="../index.html#studio26">查看全部情报 →</a>
+</footer>
+</main>
+</body>
+</html>

@@ -1,6 +1,6 @@
 window.RADAR = {
  "date": "2026-12-29",
- "builtAt": "2026-12-28T20:16:48+00:00",
+ "builtAt": "2026-12-29T03:27:35+00:00",
  "updatedAt": "2026-12-28T20:16:48+00:00",
  "via": "gpt-6.3-astra",
  "backfilled": false,
@@ -28,7 +28,7 @@ window.RADAR = {
   ]
  },
  "archive": {
-  "updatedAt": "2026-12-28T20:16:48+00:00",
+  "updatedAt": "2026-12-29T03:27:35+00:00",
   "dates": [
    {
     "date": "2026-12-29",

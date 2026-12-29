@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小团队用开源主数据平台搭建AI商品资料人工审批工作流 · AI营情报</title>
+<meta name="description" content="把AI生成的商品资料送审、退回和跟踪做成可收费的交付包。">
+<link rel="canonical" href="https://shiming-ai.github.io/crazy-friday/i/2026-12-28-pm-10.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crazy Friday · AI营">
+<meta property="og:title" content="小团队用开源主数据平台搭建AI商品资料人工审批工作流">
+<meta property="og:description" content="把AI生成的商品资料送审、退回和跟踪做成可收费的交付包。">
+<meta property="og:url" content="https://shiming-ai.github.io/crazy-friday/i/2026-12-28-pm-10.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../friday.svg">
+<link rel="alternate" type="application/rss+xml" title="AI营每日情报" href="../feed.xml">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8bf3c1;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
+.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em}
+.top .brand img{width:26px;height:24px}
+.top .back{font-size:13px;color:#a8c4b9;padding:8px 0}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:#84a89b;font-size:12.5px;letter-spacing:.02em}
+.crumb b{color:#8bf3c1;font-weight:600}
+h1{font-size:clamp(25px,4.4vw,36px);line-height:1.24;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:17px;line-height:1.65;color:#cfe0d8;margin:0 0 6px}
+.source{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;font-size:13px;color:#8bf3c1;word-break:break-all}
+.sec{margin-top:22px;padding-top:18px;border-top:1px solid #182520}
+.sec h2{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#79d7ae;margin:0 0 7px}
+.sec p{margin:0;font-size:16px;line-height:1.78;color:#d3e0d9}
+.sec.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sec.two>div+div{padding-left:18px;border-left:1px solid #182520}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.clean li{font-size:15.5px;line-height:1.65;color:#d3e0d9}
+ul.tools li b{color:#fff;font-weight:650}
+ul.tools code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8fd8b8;background:#0b1310;border:1px solid #1d2f28;padding:2px 6px;border-radius:6px;margin:0 4px;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid #22362e;border-radius:999px;background:#0b1310;color:#c1e3d5}
+ol.steps{margin:0;padding-left:21px}
+ol.steps li{font-size:16px;line-height:1.75;color:#d3e0d9;margin:6px 0;padding-left:3px}
+ol.steps li::marker{color:#7fd9b0;font-weight:700}
+.score{margin-top:24px;padding:14px 16px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;color:#93aba1;font-size:12.5px;line-height:1.65}
+.score b{color:#8bf3c1}
+.pager{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;min-width:0;display:block;padding:13px 15px;border:1px solid #1f302a;border-radius:14px;background:#0b1210;color:#d7e7df;font-size:13.5px;line-height:1.5}
+.pager a small{display:block;color:#7f9a8f;font-size:11.5px;margin-bottom:3px;letter-spacing:.04em}
+.pager a:hover{border-color:#356453;text-decoration:none}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;padding:18px;border:1px solid #1f3a30;border-radius:16px;background:linear-gradient(140deg,#0e1a16,#0a100e)}
+.cta b{display:block;font-size:16px;color:#f2faf6}
+.cta span{font-size:13px;color:#9bb5aa}
+.cta a{flex:none;padding:11px 15px;border-radius:11px;background:#8bf0be;color:#06130d;font-weight:700;font-size:14px}
+.cta a:hover{text-decoration:none;background:#a6ffd2}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:640px){
+  main{padding:20px 15px 44px}
+  .lead{font-size:16px}
+  .sec p,ol.steps li{font-size:15.5px}
+  .sec.two{grid-template-columns:1fr;gap:14px}
+  .sec.two>div+div{padding-left:0;border-left:0;border-top:1px solid #182520;padding-top:14px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "小团队用开源主数据平台搭建AI商品资料人工审批工作流", "description": "把AI生成的商品资料送审、退回和跟踪做成可收费的交付包。", "datePublished": "2026-12-29T04:03:10+08:00", "dateModified": "2026-12-29T04:03:10+08:00", "inLanguage": "zh-CN", "articleSection": "工具新品", "author": {"@type": "Organization", "name": "Crazy Friday · AI营"}, "publisher": {"@type": "Organization", "name": "Crazy Friday"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://shiming-ai.github.io/crazy-friday/i/2026-12-28-pm-10.html"}, "isPartOf": {"@type": "WebSite", "name": "Crazy Friday · AI营", "url": "https://shiming-ai.github.io/crazy-friday/"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><img src="../friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="../index.html?date=2026-12-28&amp;slot=pm#studio26">← 回到 AI 营情报</a>
+</header>
+<main>
+<article>
+  <div class="crumb"><span>12.28 晚报 19:30</span><span>·</span><b>工具新品</b><span>·</span><span>AI营评分 8.5</span></div>
+  <h1>小团队用开源主数据平台搭建AI商品资料人工审批工作流</h1>
+  <p class="lead">把AI生成的商品资料送审、退回和跟踪做成可收费的交付包。</p>
+  <div class="sec"><h2>发生了什么</h2><p>12月25日，qData主数据平台开源版v1.1.0发布，新增内嵌工作流引擎、可视化流程设计、审批配置及任务管理，并打通站内实时消息通知机制，支持业务申请、审批处理与进度跟踪。</p><a class="source" href="https://www.oschina.net/news/504549" target="_blank" rel="noopener noreferrer">OSCHINA · Fri, 25 Dec 2026 · 查看原始来源 ↗</a></div>
+  <div class="sec"><h2>信息差与商业价值</h2><p>这次更新提供了审批和任务管理能力，可以尝试将其用于AI生成资料的人工审核环节。先让客户使用现有AI工具生成商品资料，再通过人工录入或经验证的导入方式提交审批。首单只出售流程配置、审核规则和操作培训，不必先开发完整的AI系统。线索未说明平台原生支持AI生成或自动接入模型。</p></div>
+  <div class="sec"><h2>目标客户与真实需求</h2><p>使用AI批量撰写商品标题、卖点和规格说明的电商运营团队，以及需要多人确认商品资料的品牌商。优先寻找目前依靠聊天记录或表格传递修改意见、难以确认哪份资料已经审核的团队，向其出售可演示的审批流程。</p></div>
+  <div class="sec"><h2>工具与入口</h2><ul class="clean tools"><li><b>qData-mdm开源版</b> <a href="https://gitee.com/qiantongtech/qData-mdm" target="_blank" rel="noopener noreferrer"><code>https://gitee.com/qiantongtech/qData-mdm</code></a> — 核对开源许可及部署要求，配置商品资料申请、审核、退回修改和任务跟踪流程。</li><li><b>ChatGPT</b> <code>平台内搜索：ChatGPT</code> — 使用模拟商品资料生成标题和卖点草稿，作为审批演示的输入材料，不假设与qData存在原生集成。</li></ul></div>
+  <div class="sec two"><div><h2>启动成本</h2><p>预计本地验证新增现金成本0元起，前提是已有满足部署要求的电脑和可用AI工具；正式服务器、模型调用及维护费用另计。</p></div><div><h2>上手时间</h2><p>预计半天至1天完成部署可行性验证和首版流程演示。 · 进阶</p></div></div>
+  <div class="sec"><h2>可测试的收费方式</h2><p>建议试报价1499元/套，交付一个商品资料审批流程、申请人与审核人角色配置、商品审核清单、10条模拟资料测试及一次远程培训；后续维护可试报399元/月，不含服务器和定制接口开发。</p></div>
+  <div class="sec"><h2>获客渠道</h2><ul class="chips"><li>OSCHINA：搜索“主数据管理”“工作流”“审批系统”，发布商品资料审核流程演示，联系有业务系统实施需求的团队。</li><li>Gitee：搜索“qData-mdm”“商品管理”“工作流”，通过相关项目公开的合作联系方式寻找需要审批模块的实施商。</li><li>Product Hunt：搜索“AI ecommerce”“product description”，联系商品内容生成工具的开发者，提出人工审核流程配套实施方案。</li></ul></div>
+  <div class="sec"><h2>今天就能做</h2><ol class="steps"><li>打开qData-mdm开源仓库，用30分钟核对许可证、部署文档、运行依赖及审批功能说明。</li><li>准备10条模拟商品资料，用AI生成标题和卖点草稿，设置规格不一致、信息缺失等人工审核样例。</li><li>按照仓库文档尝试本地部署，配置资料提交、人工审核、退回修改和审批完成流程，逐项验证实际支持范围。</li><li>录制一次从草稿提交到审核完成的操作演示，同时展示退回修改和任务跟踪过程。</li><li>向5家电商运营团队或软件实施商展示演示，询问其当前审核流程，并以1499元限定范围报价测试购买意愿。</li></ol></div>
+  <div class="sec"><h2>风险与验证</h2><p>风险：开源不等于可以无条件商业交付，现有审批功能也未必支持客户需要的商品字段、权限和数据导入方式。最小验证方法：先核对许可证，再用模拟资料跑通申请、退回和审批闭环；让一名潜在客户现场操作并确认字段需求，在获得付费试点前不投入定制接口开发。</p></div>
+  <div class="sec"><h2>关键数据</h2><p>qData-mdm开源版v1.1.0新增内嵌工作流引擎、可视化流程设计、审批配置、任务管理及站内实时消息通知。</p></div>
+  <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
+  <div class="pager"><a href="2026-12-28-noon-01.html"><small>← 上一条</small>技术顾问可用腾讯云治理指南接企业大模型用量审计订单</a><a href="2026-12-28-pm-09.html"><small>下一条 →</small>独立开发者为AI编程团队提供代码审查与回归测试服务</a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../index.html?from=item&amp;ref=pm-10#camp">看 AI 营 Pro →</a></div>
+</article>
+<footer>
+  <span>© Crazy Friday · AI 营每日商业情报</span>
+  <a href="../index.html#studio26">查看全部情报 →</a>
+</footer>
+</main>
+</body>
+</html>

@@ -26,6 +26,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  issues: write
 
 concurrency:
   group: aiying-pipeline
@@ -73,6 +74,14 @@ jobs:
           EXTRA=""
           if [ "${{ inputs.dry_run }}" = "true" ]; then EXTRA="--dry-run"; fi
           python3 engine/scripts/pipeline.py --date "$DATE" --slot "$SLOT" --trigger github-actions --no-publish $EXTRA
+      - name: 失败告警（自动建 Issue，便于复查）
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TITLE="[自动告警] ${DATE} ${SLOT} 发布失败 $(TZ=Asia/Shanghai date '+%m-%d %H:%M')"
+          BODY="云端流水线运行失败，需查看日志：${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}。上一期数据与站点未被覆盖；下次触发会自动重试。"
+          gh issue create --repo "${{ github.repository }}" --title "$TITLE" --body "$BODY"
       - name: 提交结果（归档、首页数据、机会库、摘要、执行记录）
         if: ${{ inputs.dry_run != 'true' }}
         run: |

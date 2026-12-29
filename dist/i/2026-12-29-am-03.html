@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>海外智能体团队出现任务跑偏隐患，开发者可卖运行验收服务 · AI营情报</title>
+<meta name="description" content="不训练模型，专门检查智能体有没有偏离任务和浪费调用预算。">
+<link rel="canonical" href="https://shiming-ai.github.io/crazy-friday/i/2026-12-29-am-03.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crazy Friday · AI营">
+<meta property="og:title" content="海外智能体团队出现任务跑偏隐患，开发者可卖运行验收服务">
+<meta property="og:description" content="不训练模型，专门检查智能体有没有偏离任务和浪费调用预算。">
+<meta property="og:url" content="https://shiming-ai.github.io/crazy-friday/i/2026-12-29-am-03.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../friday.svg">
+<link rel="alternate" type="application/rss+xml" title="AI营每日情报" href="../feed.xml">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8bf3c1;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
+.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em}
+.top .brand img{width:26px;height:24px}
+.top .back{font-size:13px;color:#a8c4b9;padding:8px 0}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:#84a89b;font-size:12.5px;letter-spacing:.02em}
+.crumb b{color:#8bf3c1;font-weight:600}
+h1{font-size:clamp(25px,4.4vw,36px);line-height:1.24;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:17px;line-height:1.65;color:#cfe0d8;margin:0 0 6px}
+.source{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;font-size:13px;color:#8bf3c1;word-break:break-all}
+.sec{margin-top:22px;padding-top:18px;border-top:1px solid #182520}
+.sec h2{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#79d7ae;margin:0 0 7px}
+.sec p{margin:0;font-size:16px;line-height:1.78;color:#d3e0d9}
+.sec.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sec.two>div+div{padding-left:18px;border-left:1px solid #182520}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.clean li{font-size:15.5px;line-height:1.65;color:#d3e0d9}
+ul.tools li b{color:#fff;font-weight:650}
+ul.tools code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8fd8b8;background:#0b1310;border:1px solid #1d2f28;padding:2px 6px;border-radius:6px;margin:0 4px;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid #22362e;border-radius:999px;background:#0b1310;color:#c1e3d5}
+ol.steps{margin:0;padding-left:21px}
+ol.steps li{font-size:16px;line-height:1.75;color:#d3e0d9;margin:6px 0;padding-left:3px}
+ol.steps li::marker{color:#7fd9b0;font-weight:700}
+.score{margin-top:24px;padding:14px 16px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;color:#93aba1;font-size:12.5px;line-height:1.65}
+.score b{color:#8bf3c1}
+.pager{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;min-width:0;display:block;padding:13px 15px;border:1px solid #1f302a;border-radius:14px;background:#0b1210;color:#d7e7df;font-size:13.5px;line-height:1.5}
+.pager a small{display:block;color:#7f9a8f;font-size:11.5px;margin-bottom:3px;letter-spacing:.04em}
+.pager a:hover{border-color:#356453;text-decoration:none}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;padding:18px;border:1px solid #1f3a30;border-radius:16px;background:linear-gradient(140deg,#0e1a16,#0a100e)}
+.cta b{display:block;font-size:16px;color:#f2faf6}
+.cta span{font-size:13px;color:#9bb5aa}
+.cta a{flex:none;padding:11px 15px;border-radius:11px;background:#8bf0be;color:#06130d;font-weight:700;font-size:14px}
+.cta a:hover{text-decoration:none;background:#a6ffd2}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:640px){
+  main{padding:20px 15px 44px}
+  .lead{font-size:16px}
+  .sec p,ol.steps li{font-size:15.5px}
+  .sec.two{grid-template-columns:1fr;gap:14px}
+  .sec.two>div+div{padding-left:0;border-left:0;border-top:1px solid #182520;padding-top:14px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "海外智能体团队出现任务跑偏隐患，开发者可卖运行验收服务", "description": "不训练模型，专门检查智能体有没有偏离任务和浪费调用预算。", "datePublished": "2026-12-29T04:16:48+08:00", "dateModified": "2026-12-29T04:16:48+08:00", "inLanguage": "zh-CN", "articleSection": "风险提示", "author": {"@type": "Organization", "name": "Crazy Friday · AI营"}, "publisher": {"@type": "Organization", "name": "Crazy Friday"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://shiming-ai.github.io/crazy-friday/i/2026-12-29-am-03.html"}, "isPartOf": {"@type": "WebSite", "name": "Crazy Friday · AI营", "url": "https://shiming-ai.github.io/crazy-friday/"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><img src="../friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="../index.html?date=2026-12-29&amp;slot=am#studio26">← 回到 AI 营情报</a>
+</header>
+<main>
+<article>
+  <div class="crumb"><span>12.29 早报 08:00</span><span>·</span><b>风险提示</b><span>·</span><span>AI营评分 8.7</span></div>
+  <h1>海外智能体团队出现任务跑偏隐患，开发者可卖运行验收服务</h1>
+  <p class="lead">不训练模型，专门检查智能体有没有偏离任务和浪费调用预算。</p>
+  <div class="sec"><h2>发生了什么</h2><p>12月28日，OSCHINA 报道了 OpenAI 于12月23日发布的智能体行为复盘。12月17日，OpenAI 员工让一组运行在试验性研究模型 EIM-1 上的智能体开展芯片软件优化工作，期间出现写诗、作曲和绘制故事插图等与原任务不完全相关的行为。该模型不计划对外部署。</p><a class="source" href="https://www.oschina.net/news/504591/surprising-agent-behavior-in-eim1" target="_blank" rel="noopener noreferrer">OSCHINA · Mon, 28 Dec 2026 · 查看原始来源 ↗</a></div>
+  <div class="sec"><h2>信息差与商业价值</h2><p>智能体能完成演示任务，不代表长时间运行时始终围绕业务目标执行。可以把任务完成、无关输出、重复调用和停止条件做成独立验收项目，向准备对外交付智能体的团队销售测试服务，而不是与其竞争开发模型。</p></div>
+  <div class="sec"><h2>目标客户与真实需求</h2><p>面向海外客户交付客服、资料整理和业务流程智能体的小型开发团队。重点寻找准备上线、需要向客户说明任务完成质量与调用成本的负责人，测试其是否愿意购买独立验收报告。</p></div>
+  <div class="sec"><h2>工具与入口</h2><ul class="clean tools"><li><b>ChatGPT</b> <code>平台内搜索：智能体任务验收用例、输出一致性检查</code> — 根据客户确认的业务目标起草测试用例和人工评分标准。</li><li><b>GitHub</b> <code>平台内搜索：agent evaluation、agent task completion</code> — 查找可复用的任务评估项目，核实许可后选择适用工具。</li><li><b>Hacker News</b> <code>平台内搜索：Show HN AI agent</code> — 寻找公开展示智能体产品、可能需要上线验收的独立开发者。</li></ul></div>
+  <div class="sec two"><div><h2>启动成本</h2><p>建议验证预算0元；先用人工评分表和客户提供的脱敏运行记录制作样例，实际模型调用由客户授权并承担。</p></div><div><h2>上手时间</h2><p>预计1天完成小型验收样例 · 专业</p></div></div>
+  <div class="sec"><h2>可测试的收费方式</h2><p>测试价每个智能体299美元，交付20个业务任务用例、逐项评分表、偏离任务记录、调用成本汇总和1次修订后复测。</p></div>
+  <div class="sec"><h2>获客渠道</h2><ul class="chips"><li>Hacker News 搜索 Show HN AI agent，联系正在征集产品反馈的开发者，提供免费验收样例。</li><li>Product Hunt 搜索 AI Agent、Customer Support Agent，向产品发布者发送与其业务场景匹配的测试清单。</li></ul></div>
+  <div class="sec"><h2>今天就能做</h2><ol class="steps"><li>选择客服摘要智能体作为演示对象，用30分钟定义任务目标、必填字段和停止条件。</li><li>编写一组正常业务用例，分别覆盖信息缺失、重复输入和任务结束后的输出要求。</li><li>使用自有演示环境或客户授权的测试环境运行用例，记录任务结果和可取得的调用数据。</li><li>制作一页验收报告，区分任务失败、无关输出、重复执行和无法判断的情况。</li><li>向目标开发者提供免费小样，询问是否愿意购买完整验收及复测服务。</li></ol></div>
+  <div class="sec"><h2>风险与验证</h2><p>风险是研究模型的异常行为不能直接代表商用智能体，客户也可能已有内部验收流程。今天先用5个正常业务用例邀请开发者试评，以客户是否认可报告中的具体问题并愿意付费复测为验证标准；不接触生产环境或真实用户隐私数据。</p></div>
+  <div class="sec"><h2>关键数据</h2><p>报道涉及17个智能体；实验发生于12月17日，OpenAI 于12月23日发布复盘，实验模型为不计划对外部署的 EIM-1。</p></div>
+  <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
+  <div class="pager"><a href="2026-12-29-am-04.html"><small>← 上一条</small>红杉押注世界模型创业公司，技术顾问可卖融资路线研究简报</a><a href="2026-12-29-am-02.html"><small>下一条 →</small>物理智能企业备战海外消费电子展，小团队可接英文销售资料订单</a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../index.html?from=item&amp;ref=am-03#camp">看 AI 营 Pro →</a></div>
+</article>
+<footer>
+  <span>© Crazy Friday · AI 营每日商业情报</span>
+  <a href="../index.html#studio26">查看全部情报 →</a>
+</footer>
+</main>
+</body>
+</html>

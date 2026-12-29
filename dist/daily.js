@@ -93,7 +93,7 @@ function open(item,day,ed){
   src.href=item.source.url
   src.textContent=(item.source.name||'原文')+(item.source.published?' · '+fmtPub(item.source.published):'')+' →'
   get('test28').textContent=`AI营评分 ${fmtScore(item.score)} / 10 · 需求明确度、启动成本、时效性、可复制性的编辑判断，不是收益承诺。`
-  const read=get('readLink51');if(read)read.href=`read.html?date=${day.date}&id=${encodeURIComponent(item.id)}`
+  const read=get('readLink51');if(read)read.href=`i/${day.date}-${encodeURIComponent(item.id)}.html`
   const items=byScore(ed),k=items.indexOf(item),next=get('next34')
   next.hidden=items.length<2
   next.textContent=k===items.length-1?'回到首篇':'下一篇 →'

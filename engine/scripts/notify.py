@@ -85,9 +85,10 @@ def site_parts(cfg):
 
 
 def read_url(cfg, date_str, item_id):
+    """独立阅读链接：优先静态页 i/<date>-<id>.html（可分享、可被搜索收录），旧链接 read.html 仍可用。"""
     base, share = site_parts(cfg)
-    u = f"{base}/read.html?date={date_str}&id={item_id}"
-    return u + (f"&sharecode={share}" if share else "")
+    u = f"{base}/i/{date_str}-{item_id}.html"
+    return u + (f"?sharecode={share}" if share else "")
 
 
 def home_url(cfg, date_str, slot):

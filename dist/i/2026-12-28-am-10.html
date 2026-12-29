@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>独立开发者用开源手机终端切入海外智能编程远程办公配置服务 · AI营情报</title>
+<meta name="description" content="把手机接管编程任务的个人用法，做成可交付的远程办公配置包。">
+<link rel="canonical" href="https://shiming-ai.github.io/crazy-friday/i/2026-12-28-am-10.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crazy Friday · AI营">
+<meta property="og:title" content="独立开发者用开源手机终端切入海外智能编程远程办公配置服务">
+<meta property="og:description" content="把手机接管编程任务的个人用法，做成可交付的远程办公配置包。">
+<meta property="og:url" content="https://shiming-ai.github.io/crazy-friday/i/2026-12-28-am-10.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../friday.svg">
+<link rel="alternate" type="application/rss+xml" title="AI营每日情报" href="../feed.xml">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8bf3c1;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
+.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em}
+.top .brand img{width:26px;height:24px}
+.top .back{font-size:13px;color:#a8c4b9;padding:8px 0}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:#84a89b;font-size:12.5px;letter-spacing:.02em}
+.crumb b{color:#8bf3c1;font-weight:600}
+h1{font-size:clamp(25px,4.4vw,36px);line-height:1.24;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:17px;line-height:1.65;color:#cfe0d8;margin:0 0 6px}
+.source{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;font-size:13px;color:#8bf3c1;word-break:break-all}
+.sec{margin-top:22px;padding-top:18px;border-top:1px solid #182520}
+.sec h2{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#79d7ae;margin:0 0 7px}
+.sec p{margin:0;font-size:16px;line-height:1.78;color:#d3e0d9}
+.sec.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sec.two>div+div{padding-left:18px;border-left:1px solid #182520}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.clean li{font-size:15.5px;line-height:1.65;color:#d3e0d9}
+ul.tools li b{color:#fff;font-weight:650}
+ul.tools code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8fd8b8;background:#0b1310;border:1px solid #1d2f28;padding:2px 6px;border-radius:6px;margin:0 4px;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid #22362e;border-radius:999px;background:#0b1310;color:#c1e3d5}
+ol.steps{margin:0;padding-left:21px}
+ol.steps li{font-size:16px;line-height:1.75;color:#d3e0d9;margin:6px 0;padding-left:3px}
+ol.steps li::marker{color:#7fd9b0;font-weight:700}
+.score{margin-top:24px;padding:14px 16px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;color:#93aba1;font-size:12.5px;line-height:1.65}
+.score b{color:#8bf3c1}
+.pager{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;min-width:0;display:block;padding:13px 15px;border:1px solid #1f302a;border-radius:14px;background:#0b1210;color:#d7e7df;font-size:13.5px;line-height:1.5}
+.pager a small{display:block;color:#7f9a8f;font-size:11.5px;margin-bottom:3px;letter-spacing:.04em}
+.pager a:hover{border-color:#356453;text-decoration:none}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;padding:18px;border:1px solid #1f3a30;border-radius:16px;background:linear-gradient(140deg,#0e1a16,#0a100e)}
+.cta b{display:block;font-size:16px;color:#f2faf6}
+.cta span{font-size:13px;color:#9bb5aa}
+.cta a{flex:none;padding:11px 15px;border-radius:11px;background:#8bf0be;color:#06130d;font-weight:700;font-size:14px}
+.cta a:hover{text-decoration:none;background:#a6ffd2}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:640px){
+  main{padding:20px 15px 44px}
+  .lead{font-size:16px}
+  .sec p,ol.steps li{font-size:15.5px}
+  .sec.two{grid-template-columns:1fr;gap:14px}
+  .sec.two>div+div{padding-left:0;border-left:0;border-top:1px solid #182520;padding-top:14px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "独立开发者用开源手机终端切入海外智能编程远程办公配置服务", "description": "把手机接管编程任务的个人用法，做成可交付的远程办公配置包。", "datePublished": "2026-12-29T03:52:11+08:00", "dateModified": "2026-12-29T03:52:11+08:00", "inLanguage": "zh-CN", "articleSection": "玩法拆解", "author": {"@type": "Organization", "name": "Crazy Friday · AI营"}, "publisher": {"@type": "Organization", "name": "Crazy Friday"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://shiming-ai.github.io/crazy-friday/i/2026-12-28-am-10.html"}, "isPartOf": {"@type": "WebSite", "name": "Crazy Friday · AI营", "url": "https://shiming-ai.github.io/crazy-friday/"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><img src="../friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="../index.html?date=2026-12-28&amp;slot=am#studio26">← 回到 AI 营情报</a>
+</header>
+<main>
+<article>
+  <div class="crumb"><span>12.28 早报 08:00</span><span>·</span><b>玩法拆解</b><span>·</span><span>AI营评分 7.5</span></div>
+  <h1>独立开发者用开源手机终端切入海外智能编程远程办公配置服务</h1>
+  <p class="lead">把手机接管编程任务的个人用法，做成可交付的远程办公配置包。</p>
+  <div class="sec"><h2>发生了什么</h2><p>12月26日，开发者在 Hacker News 展示 Moshammer，一款基于 libghostty 的开源 iOS SSH 和 Mosh 客户端。作者介绍，自己的使用场景是躺在沙发上，通过手机操作笔记本电脑中多个运行 Claude 的 Zellij 标签页。</p><a class="source" href="https://github.com/grlbrwrg/moshammer" target="_blank" rel="noopener noreferrer">Hacker News · Claude · 2026-12-26T15:10 · 查看原始来源 ↗</a></div>
+  <div class="sec"><h2>信息差与商业价值</h2><p>作者展示的不是手机写代码，而是离开电脑后仍能处理编程智能体等待人工操作的环节。可测试的付费机会是帮助已有开发环境的用户配置移动工作流，交付连接说明、会话切换教程和故障排查清单，而不是重新开发终端应用。</p></div>
+  <div class="sec"><h2>目标客户与真实需求</h2><p>使用 iPhone、经常并行运行多个 Claude 编程任务的海外独立开发者和小型软件团队。重点寻找已经拥有合规远程办公环境、但离开电脑后不方便查看任务进度或处理人工确认的用户。</p></div>
+  <div class="sec"><h2>工具与入口</h2><ul class="clean tools"><li><b>Moshammer</b> <code>github.com/grlbrwrg/moshammer</code> — 核对安装条件和使用许可，在自有设备上验证移动终端操作体验。</li><li><b>Zellij</b> <code>GitHub 站内搜索：Zellij</code> — 整理已有开发环境中的任务标签页，制作会话切换演示。</li><li><b>Claude</b> <code>平台内搜索：Claude</code> — 使用自有或客户已有的合法授权环境演示编程任务的人工确认流程。</li></ul></div>
+  <div class="sec two"><div><h2>启动成本</h2><p>已有 iPhone、开发电脑及合法可用的测试环境时，前期演示预算0元；应用安装、设备和订阅的实际费用须另行核对。</p></div><div><h2>上手时间</h2><p>预计1天制作演示及交付清单，前提是已有可用测试环境。 · 进阶</p></div></div>
+  <div class="sec"><h2>可测试的收费方式</h2><p>建议试报价：49美元/人，提供一次45分钟远程指导、移动任务操作清单和一次使用答疑；团队版199美元，含3人培训及一份内部操作手册，不含设备和软件费用。</p></div>
+  <div class="sec"><h2>获客渠道</h2><ul class="chips"><li>Hacker News 搜索 Moshammer、Claude Zellij，在相关公开讨论中分享移动办公演示并征集试用者，遵守社区推广规则。</li><li>GitHub 搜索 Moshammer、Zellij，在允许分享使用案例的公开讨论区发布操作手册样稿，邀请有移动办公需求的开发者反馈。</li></ul></div>
+  <div class="sec"><h2>今天就能做</h2><ol class="steps"><li>用20分钟阅读 Moshammer 项目说明，核对安装方式、设备要求和许可范围。</li><li>列出查看任务、切换标签页、人工确认和返回电脑继续工作等演示场景。</li><li>使用自有设备和已有授权环境录制一段英文演示，隐藏账户、代码和连接信息。</li><li>制作一页英文服务说明，明确只指导客户操作已有合规环境，不代管账户或凭据。</li><li>发布演示并招募3名试用者，记录他们最希望解决的操作问题，再测试49美元报价。</li></ol></div>
+  <div class="sec"><h2>风险与验证</h2><p>风险是目标用户能够自行配置，不愿为指导付费；同时远程办公涉及账户和代码保密。今天先邀请3名开发者体验演示，询问是否愿意按报价预约；全程由客户本人操作，不索取密钥、密码或未授权的设备访问权限。</p></div>
+  <div class="sec"><h2>关键数据</h2><p>Moshammer 为开源 iOS SSH 和 Mosh 客户端；作者披露了通过手机操作多个 Claude 工作标签页的实际使用场景。</p></div>
+  <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
+  <div class="pager"><a hidden></a><a href="2026-12-28-am-09.html"><small>下一条 →</small>独立开发者可用蚂蚁开源模型接海外人工智能应用迁移单</a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../index.html?from=item&amp;ref=am-10#camp">看 AI 营 Pro →</a></div>
+</article>
+<footer>
+  <span>© Crazy Friday · AI 营每日商业情报</span>
+  <a href="../index.html#studio26">查看全部情报 →</a>
+</footer>
+</main>
+</body>
+</html>

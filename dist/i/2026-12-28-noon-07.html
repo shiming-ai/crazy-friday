@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>软件测试人员可从开源平台更新切入智能客服多轮对话验收 · AI营情报</title>
+<meta name="description" content="把上下文丢失等具体问题做成企业上线前可购买的测试服务。">
+<link rel="canonical" href="https://shiming-ai.github.io/crazy-friday/i/2026-12-28-noon-07.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crazy Friday · AI营">
+<meta property="og:title" content="软件测试人员可从开源平台更新切入智能客服多轮对话验收">
+<meta property="og:description" content="把上下文丢失等具体问题做成企业上线前可购买的测试服务。">
+<meta property="og:url" content="https://shiming-ai.github.io/crazy-friday/i/2026-12-28-noon-07.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../friday.svg">
+<link rel="alternate" type="application/rss+xml" title="AI营每日情报" href="../feed.xml">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8bf3c1;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
+.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em}
+.top .brand img{width:26px;height:24px}
+.top .back{font-size:13px;color:#a8c4b9;padding:8px 0}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:#84a89b;font-size:12.5px;letter-spacing:.02em}
+.crumb b{color:#8bf3c1;font-weight:600}
+h1{font-size:clamp(25px,4.4vw,36px);line-height:1.24;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:17px;line-height:1.65;color:#cfe0d8;margin:0 0 6px}
+.source{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;font-size:13px;color:#8bf3c1;word-break:break-all}
+.sec{margin-top:22px;padding-top:18px;border-top:1px solid #182520}
+.sec h2{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#79d7ae;margin:0 0 7px}
+.sec p{margin:0;font-size:16px;line-height:1.78;color:#d3e0d9}
+.sec.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sec.two>div+div{padding-left:18px;border-left:1px solid #182520}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.clean li{font-size:15.5px;line-height:1.65;color:#d3e0d9}
+ul.tools li b{color:#fff;font-weight:650}
+ul.tools code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8fd8b8;background:#0b1310;border:1px solid #1d2f28;padding:2px 6px;border-radius:6px;margin:0 4px;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid #22362e;border-radius:999px;background:#0b1310;color:#c1e3d5}
+ol.steps{margin:0;padding-left:21px}
+ol.steps li{font-size:16px;line-height:1.75;color:#d3e0d9;margin:6px 0;padding-left:3px}
+ol.steps li::marker{color:#7fd9b0;font-weight:700}
+.score{margin-top:24px;padding:14px 16px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;color:#93aba1;font-size:12.5px;line-height:1.65}
+.score b{color:#8bf3c1}
+.pager{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;min-width:0;display:block;padding:13px 15px;border:1px solid #1f302a;border-radius:14px;background:#0b1210;color:#d7e7df;font-size:13.5px;line-height:1.5}
+.pager a small{display:block;color:#7f9a8f;font-size:11.5px;margin-bottom:3px;letter-spacing:.04em}
+.pager a:hover{border-color:#356453;text-decoration:none}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;padding:18px;border:1px solid #1f3a30;border-radius:16px;background:linear-gradient(140deg,#0e1a16,#0a100e)}
+.cta b{display:block;font-size:16px;color:#f2faf6}
+.cta span{font-size:13px;color:#9bb5aa}
+.cta a{flex:none;padding:11px 15px;border-radius:11px;background:#8bf0be;color:#06130d;font-weight:700;font-size:14px}
+.cta a:hover{text-decoration:none;background:#a6ffd2}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:640px){
+  main{padding:20px 15px 44px}
+  .lead{font-size:16px}
+  .sec p,ol.steps li{font-size:15.5px}
+  .sec.two{grid-template-columns:1fr;gap:14px}
+  .sec.two>div+div{padding-left:0;border-left:0;border-top:1px solid #182520;padding-top:14px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "软件测试人员可从开源平台更新切入智能客服多轮对话验收", "description": "把上下文丢失等具体问题做成企业上线前可购买的测试服务。", "datePublished": "2026-12-29T03:57:30+08:00", "dateModified": "2026-12-29T03:57:30+08:00", "inLanguage": "zh-CN", "articleSection": "需求信号", "author": {"@type": "Organization", "name": "Crazy Friday · AI营"}, "publisher": {"@type": "Organization", "name": "Crazy Friday"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://shiming-ai.github.io/crazy-friday/i/2026-12-28-noon-07.html"}, "isPartOf": {"@type": "WebSite", "name": "Crazy Friday · AI营", "url": "https://shiming-ai.github.io/crazy-friday/"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><img src="../friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="../index.html?date=2026-12-28&amp;slot=noon#studio26">← 回到 AI 营情报</a>
+</header>
+<main>
+<article>
+  <div class="crumb"><span>12.28 午报 12:30</span><span>·</span><b>需求信号</b><span>·</span><span>AI营评分 8.5</span></div>
+  <h1>软件测试人员可从开源平台更新切入智能客服多轮对话验收</h1>
+  <p class="lead">把上下文丢失等具体问题做成企业上线前可购买的测试服务。</p>
+  <div class="sec"><h2>发生了什么</h2><p>12月28日，OSCHINA发布AI应用开发平台XXL-AI v2.1.1更新信息。本地桌面端修复了多轮对话历史上下文丢失、错误提示重复包装和中止轮次状态误置等问题，同时调整了客户端更新检测方式。</p><a class="source" href="https://www.oschina.net/news/504566" target="_blank" rel="noopener noreferrer">OSCHINA · Mon, 28 Dec 2026 · 查看原始来源 ↗</a></div>
+  <div class="sec"><h2>信息差与商业价值</h2><p>这份更新记录给出了可以直接转化为验收项目的具体问题。面向企业交付AI客服或知识问答应用时，除了检查单次回答，还可以单独验证连续追问、修改条件、中止回答和重新提问等操作。测试人员可以出售有复现步骤、有预期结果的验收报告。</p></div>
+  <div class="sec"><h2>目标客户与真实需求</h2><p>正在交付AI客服、内部知识问答或桌面AI助手的软件外包团队，以及准备验收这些项目的企业产品负责人。其需要在上线前确认用户连续操作时的实际表现，并获得可供开发人员复查的问题记录。</p></div>
+  <div class="sec"><h2>工具与入口</h2><ul class="clean tools"><li><b>XXL-AI</b> <code>OSCHINA站内搜索：XXL-AI v2.1.1</code> — 阅读更新记录，提取多轮对话、错误提示和中止状态等功能验收场景。</li><li><b>GitHub</b> <code>GitHub站内搜索：xxl-ai-desk ISSUE-21</code> — 查找公开问题记录，核对可公开参考的复现信息，不使用客户生产数据。</li></ul></div>
+  <div class="sec two"><div><h2>启动成本</h2><p>使用客户授权的测试环境时可按0元新增工具预算启动；如需自行调用模型，建议首轮预算不超过50元。</p></div><div><h2>上手时间</h2><p>预计2小时制作首版测试用例，半天完成小规模验收。 · 入门</p></div></div>
+  <div class="sec"><h2>可测试的收费方式</h2><p>测试报价：299元交付15条多轮对话功能测试用例及执行记录；799元交付40条用例、问题复现报告和一次修复后复测。</p></div>
+  <div class="sec"><h2>获客渠道</h2><ul class="chips"><li>OSCHINA站内搜索“AI客服”“知识库”“XXL-AI”，向公开招募测试或反馈的项目团队提供脱敏验收样表。</li><li>GitHub站内搜索“xxl-ai”“AI客服”，筛选公开征集产品反馈的项目，在符合社区规则的讨论区提供功能测试样例。</li></ul></div>
+  <div class="sec"><h2>今天就能做</h2><ol class="steps"><li>摘录更新记录中的会话问题，30分钟内改写为包含操作步骤、预期结果和实际结果的测试表。</li><li>编写连续追问、修改前提、中止回答后重新提问等正常使用场景。</li><li>选择自有或客户授权的测试环境执行用例，保存脱敏截图和复现步骤。</li><li>制作一页样例报告，区分已复现问题、未复现问题和需求尚未明确的行为。</li><li>向潜在客户发送样例，询问是否愿意购买上线前功能验收及修复后复测。</li></ol></div>
+  <div class="sec"><h2>风险与验证</h2><p>风险：单个项目的更新记录不能证明其他AI应用存在相同问题，模型回答的自然差异也可能被误判为缺陷。最小验证方法：先与客户约定3条明确的功能验收标准，在授权环境重复执行，只报告可复现且违反约定的行为。</p></div>
+  <div class="sec"><h2>关键数据</h2><p>XXL-AI v2.1.1修复多轮对话历史上下文丢失等问题，相关会话问题标注为ISSUE-21。</p></div>
+  <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
+  <div class="pager"><a href="2026-12-28-noon-08.html"><small>← 上一条</small>内容工作室可借声音生成能力升级接商家短视频旁白制作单</a><a href="2026-12-28-noon-06.html"><small>下一条 →</small>技术顾问可用开源编程工作台接多项目协作流程搭建单</a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../index.html?from=item&amp;ref=noon-07#camp">看 AI 营 Pro →</a></div>
+</article>
+<footer>
+  <span>© Crazy Friday · AI 营每日商业情报</span>
+  <a href="../index.html#studio26">查看全部情报 →</a>
+</footer>
+</main>
+</body>
+</html>
