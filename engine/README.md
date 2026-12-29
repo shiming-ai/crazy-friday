@@ -53,9 +53,15 @@ python3 scripts/scheduler.py --selftest --at "2026-12-29T08:00:05+08:00"
 - 状态：`data/scheduler_state.json`（各批次尝试次数/结果）；日志：`data/logs/scheduler.log`。
 - 执行记录：`data/runs/<UTC时间>-<日期>-<批次>.json` + `data/runs/history.jsonl`。
 
-## 4. 备用云端方案（GitHub Actions）
+## 4. 云端方案（GitHub Actions + Pages，与沙箱双保险）
 
-`.github/workflows/radar.yml` 与调度器共用同一套 `pipeline.py`，cron 为 UTC `00:00 / 04:30 / 11:30`。把仓库推到 GitHub 并配置 `MODELADD_API_KEY` secret 即可启用；与服务器调度器二选一即可（同时开启时依靠幂等与归档跳过，不会重复发布）。
+仓库：`shiming-ai/crazy-friday`（公开），站点：https://shiming-ai.github.io/crazy-friday/ 。工作流 `.github/workflows/radar.yml`：
+
+- 定时：UTC `00:20 / 04:50 / 11:50`（北京时间 `08:20 / 12:50 / 19:50`），比沙箱调度器晚 20 分钟做兜底；沙箱已发则该次运行幂等跳过，仅重新部署 Pages。
+- 手动：`gh workflow run radar.yml -f slot=noon -f date=2026-12-29 -f dry_run=false`；`dry_run=true` 只验证能否成稿并通过校验，不写归档、不部署。
+- 流程：`pipeline.py --trigger github-actions --no-publish` → 提交 `engine/data` 与 `dist` → 上传并部署 Pages。
+- Secrets：`MODELADD_API_KEY`（必需）；推送通道变量见第 5 节。
+- 与沙箱同步：沙箱端 `pipeline.py` 在 `RADAR_GIT_SYNC=1` 时跑前 `git pull --rebase --autostash`、成功后 `git add engine/data dist && commit && push`，两端以仓库为单一事实来源。
 
 ## 5. 情报推送（每批 Top3）
 
