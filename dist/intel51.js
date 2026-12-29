@@ -114,13 +114,14 @@ async function pull(first){
     else if(k!==curKey){
       cur=d;curKey=k
       const v=view(readSnap(),cur)
-      if(v.mode==='diff'||v.mode==='first'){setState('unread');setLamp(v)}
+      if(v.mode==='diff'){setState('unread');setLamp(v)}
       if(isOpen)render(view(readSnap(),cur))
       return
     }
     if(first||!wrap.dataset.ready){
       const v=view(readSnap(),cur)
-      if(v.mode==='first'||v.mode==='diff'){setState('unread');setLamp(v)}else{setState('read');setLamp(v)}
+      if(v.mode==='diff'){setState('unread');setLamp(v)}
+      else{setState(v.mode==='first'?'hidden':'read');setLamp(v)}
       render(v)
     }
   }catch(e){}
