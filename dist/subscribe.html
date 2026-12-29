@@ -108,7 +108,7 @@ footer{margin-top:36px;padding-top:16px;border-top:1px solid #16221d;color:#6f86
       <span class="wxrow">微信 <span id="wx" class="wxval masked">••••••••</span><button type="button" id="showwx" class="mini">显示微信号</button></span>
       <span class="wxrow">邮箱 <a href="mailto:shim16506@gmail.com?subject=AI营Pro订阅">shim16506@gmail.com</a></span>
     </li>
-    <li><b>支付 ¥299</b>：确认后微信转账（需要发票 / 对公请邮件说明）。</li>
+    <li><b>支付 ¥299</b>：确认后一对一发送付款方式，微信转账 / 支付宝均可（需要发票、对公付款请邮件说明）。本站不公开挂收款码，避免误付和被冒名。</li>
     <li><b>开通</b>：把接收推送的邮箱发给我们，<b>当天开通</b>：玩法库 / 案例库权限 + 每日三批手机推送一起给。</li>
   </ol>
   <div class="order">
@@ -136,6 +136,7 @@ footer{margin-top:36px;padding-top:16px;border-top:1px solid #16221d;color:#6f86
   <h2>常见问题</h2>
   <details><summary>开通后怎么用？</summary><p>每天 08:00 / 12:30 / 19:30 三批更新，推送会把每批 Top3 直接发到你手机；网页上的玩法库、工具清单、案例库用开通时给你的账号查看。</p></details>
   <details><summary>能不能先看看？</summary><p>可以。首页情报、今日简报、历史情报库全部免费公开，先看一周再决定是否订阅。</p></details>
+  <details><summary>为什么页面不放收款码？</summary><p>公开页面张贴个人收款码容易被冒名、被举报或被风控限制。我们改为「先加微信确认 → 一对一发送收款方式 → 付款后当天开通」，付款前请核对对方微信号与本站显示的一致。</p></details>
   <details><summary>退款与发票？</summary><p>虚拟内容产品，开通后不支持退款；可开票，请在申请时说明抬头。</p></details>
   <details><summary>团队或企业使用？</summary><p>多席位、独立部署与渠道合作请邮件联系，单独报价。</p></details>
 </main>
@@ -164,11 +165,14 @@ footer{margin-top:36px;padding-top:16px;border-top:1px solid #16221d;color:#6f86
   function flash(el,label){var old=el.textContent;el.textContent='已复制';setTimeout(function(){el.textContent=label||old},1500)}
   var mail=document.getElementById('mail'),note=document.getElementById('note'),
       out=document.getElementById('out'),mk=document.getElementById('mkcopy'),mt=document.getElementById('mailto');
+  /* 订单号：本页生成一次，用于付款备注与开通核对 */
+  var order='SH'+new Date().toISOString().slice(0,10).replace(/-/g,'')+'-'+Math.random().toString(36).slice(2,6).toUpperCase();
   function build(){
     var m=(mail.value||'').trim(),n=(note.value||'').trim();
-    var s='你好，我要订阅 AI 营 Pro（¥299/年）';
+    var s='你好，我要订阅 AI 营 Pro（¥299/年）｜订单号：'+order;
     if(m)s+='｜接收邮箱：'+m;
     if(n)s+='｜备注：'+n;
+    s+='（付款时请备注这个订单号）';
     return s;
   }
   mk.addEventListener('click',function(){
