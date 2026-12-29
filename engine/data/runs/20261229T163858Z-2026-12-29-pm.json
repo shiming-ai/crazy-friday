@@ -1,0 +1,18 @@
+{
+ "runId": "20261229T163858Z-2026-12-29-pm",
+ "date": "2026-12-29",
+ "slot": "pm",
+ "trigger": "github-actions",
+ "startedAt": "2026-12-29T16:38:58+00:00",
+ "model": "gpt-6.3-astra",
+ "steps": [
+  {
+   "step": "idempotent",
+   "ok": true,
+   "note": "该批次已发布，跳过"
+  }
+ ],
+ "status": "skipped",
+ "finishedAt": "2026-12-29T16:38:58+00:00",
+ "seconds": 0.0
+}
