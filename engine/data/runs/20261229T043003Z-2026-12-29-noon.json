@@ -1,0 +1,187 @@
+{
+ "runId": "20261229T043003Z-2026-12-29-noon",
+ "date": "2026-12-29",
+ "slot": "noon",
+ "trigger": "scheduler:scheduled",
+ "startedAt": "2026-12-29T04:30:03+00:00",
+ "model": "gpt-6.3-astra",
+ "steps": [
+  {
+   "step": "git-pull",
+   "ok": true
+  },
+  {
+   "step": "collect",
+   "ok": true,
+   "seconds": 32.9,
+   "pool": 191,
+   "failedSources": 0
+  },
+  {
+   "step": "verify",
+   "ok": true,
+   "seconds": 10.1,
+   "reachable": 182
+  },
+  {
+   "step": "compose",
+   "ok": true,
+   "seconds": 263.0,
+   "items": 10,
+   "target": 10,
+   "shortfall": 0
+  },
+  {
+   "step": "build",
+   "ok": true,
+   "seconds": 0.1
+  },
+  {
+   "step": "publish",
+   "ok": false,
+   "seconds": 0.0
+  },
+  {
+   "step": "acceptance",
+   "ok": true,
+   "seconds": 0.6
+  },
+  {
+   "step": "notify",
+   "ok": true,
+   "seconds": 0.0
+  }
+ ],
+ "status": "ok",
+ "clues": 173,
+ "items": [
+  {
+   "id": "noon-01",
+   "title": "南京启动首批词元券兑付，个人可接企业算力补贴申报辅导单",
+   "score": 9.4,
+   "cat": "平台规则",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/048/720.htm"
+  },
+  {
+   "id": "noon-02",
+   "title": "海外用户提出多语言需求，技术译者可接开源软件语言包定制单",
+   "score": 8.8,
+   "cat": "需求信号",
+   "source": "OSCHINA",
+   "url": "https://www.oschina.net/news/504556"
+  },
+  {
+   "id": "noon-03",
+   "title": "图灵量子开放模型压缩测试，技术团队可接企业推理降本评估单",
+   "score": 8.5,
+   "cat": "工具新品",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/048/766.htm"
+  },
+  {
+   "id": "noon-04",
+   "title": "库卡推出移动智能工作站，工业顾问可接铸件自动化改造预评估单",
+   "score": 8.0,
+   "cat": "需求信号",
+   "source": "36氪",
+   "url": "https://36kr.com/p/4131904196486665?f=rss"
+  },
+  {
+   "id": "noon-05",
+   "title": "独立开发者可用智能编程工具承接旧版应用交互原型制作",
+   "score": 8.8,
+   "cat": "需求信号",
+   "source": "OSCHINA",
+   "url": "https://www.oschina.net/news/504584"
+  },
+  {
+   "id": "noon-06",
+   "title": "人工智能硬件卖家可委托运营人员核查订阅费用与销售话术",
+   "score": 8.5,
+   "cat": "风险提示",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/048/713.htm"
+  },
+  {
+   "id": "noon-07",
+   "title": "技术服务团队可为国产算力客户承接大模型推理适配验收",
+   "score": 8.3,
+   "cat": "玩法拆解",
+   "source": "36氪",
+   "url": "https://36kr.com/newsflashes/4131830754764544?f=rss"
+  },
+  {
+   "id": "noon-08",
+   "title": "技术编辑可借摩尔线程新品大会承接算力采购选型资料整理",
+   "score": 8.1,
+   "cat": "产业观察",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/048/773.htm"
+  },
+  {
+   "id": "noon-09",
+   "title": "个人接单者用生成式人工智能为直播商家定制带货话术包",
+   "score": 7.6,
+   "cat": "玩法拆解",
+   "source": "InfoQ 中国",
+   "url": "https://www.infoq.cn/article/c8Fiq0xJpmtZWs2UCkb1?utm_source=rss&utm_medium=article"
+  },
+  {
+   "id": "noon-10",
+   "title": "机器人开发者用宇树开源灵巧手技能承接遥操演示部署单",
+   "score": 8.3,
+   "cat": "工具新品",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/048/648.htm"
+  }
+ ],
+ "publish": {
+  "ok": false,
+  "seconds": 0.0,
+  "tail": "{\"error\":\"缺少环境变量 AGENTOS_RUNTIME_ID，无法发布。请确认当前处于 WorkBuddy 沙箱环境中。\"}"
+ },
+ "acceptance": {
+  "local": [
+   {
+    "check": "archive_batch",
+    "ok": true,
+    "items": 10
+   },
+   {
+    "check": "archive_index",
+    "ok": true,
+    "count": 20
+   },
+   {
+    "check": "search_index",
+    "ok": true,
+    "indexed": 10
+   },
+   {
+    "check": "no_future_batch",
+    "ok": true,
+    "future": []
+   }
+  ],
+  "live": {
+   "ok": true,
+   "detail": "live date=2026-12-29 batches=['am', 'noon']"
+  },
+  "ok": true
+ },
+ "notify": {
+  "ok": true,
+  "key": "2026-12-29-noon",
+  "digest": "data/db/digest/2026-12-29-noon.md",
+  "sent": [],
+  "failed": {},
+  "skipped": "no channels configured"
+ },
+ "finishedAt": "2026-12-29T04:35:11+00:00",
+ "seconds": 307.9,
+ "gitPush": {
+  "ok": true,
+  "tail": ""
+ }
+}

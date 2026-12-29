@@ -8,3 +8,4 @@ __pycache__/
 *.pyc
 shots/
 .DS_Store
+engine/config/runtime.env

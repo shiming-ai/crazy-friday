@@ -30,6 +30,7 @@ from datetime import datetime, timezone
 from email.header import Header
 from email.message import EmailMessage
 from email.utils import formataddr
+from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -107,46 +108,95 @@ def pick_top(items, n=3):
     return sorted(items or [], key=lambda x: float(x.get("score") or 0), reverse=True)[:n]
 
 
-def build_message(cfg, date_str, slot, items, top_n=3):
-    """返回 (标题, markdown 文本, 纯文本, html)。"""
+def brief_url(cfg, date_str):
+    base, share = site_parts(cfg)
+    u = f"{base}/brief/{date_str}.html"
+    return u + (f"?sharecode={share}" if share else "")
+
+
+def _esc(v):
+    return escape(str(v if v is not None else ""), quote=True)
+
+
+def build_message(cfg, date_str, slot, items, top_n=3, social=False):
+    """返回 (标题, markdown 文本, 纯文本, html)。每条精选带：为什么值钱 / 信息差 / 今天就能做 / 可测试收费。"""
     batch = next((b for b in radar.BATCHES if b["id"] == slot), {"name": slot})
     day = date_str[5:].replace("-", ".")
     top = pick_top(items, top_n)
-    lines_md = [f"### AI营 · {day} {batch['name']} · Top{len(top)}", ""]
-    lines_txt = [f"AI营 · {day} {batch['name']} · Top{len(top)}", ""]
+    total = len(items or [])
+    home = home_url(cfg, date_str, slot)
+    brief = brief_url(cfg, date_str)
+    title = f"AI营 · {day} {batch['name']} · 今日精选 Top{len(top)}"
+    lines_md = [f"**AI营 · {day} {batch['name']} · 今日精选**", ""]
+    lines_txt = [title, ""]
     rows_html = []
     for i, it in enumerate(top, 1):
         url = read_url(cfg, date_str, it["id"])
-        head = f"**{i}｜{it.get('cat', '')} · {float(it.get('score') or 0):.1f}**  \n{it.get('title', '')}"
-        lines_md.append(head)
-        lines_md.append(f"为什么值得看：{short(it.get('why'), 96)}  ")
-        lines_md.append(f"[读全文]({url})")
+        score = float(it.get("score") or 0)
+        cat = it.get("cat", "")
+        why = short(it.get("why"), 92)
+        insight = short(it.get("insight"), 86)
+        step0 = short((it.get("steps") or [""])[0], 88)
+        price = short(it.get("pricing"), 88)
+        # markdown（企微 / 钉钉 / Server酱 / PushPlus）
+        lines_md.append(f"**{i}｜{cat} · {score:.1f}**  \n{it.get('title', '')}  ")
+        lines_md.append(f"为什么值钱：{why}  ")
+        if insight:
+            lines_md.append(f"信息差：{insight}  ")
+        if step0:
+            lines_md.append(f"今天就能做：{step0}  ")
+        if price:
+            lines_md.append(f"可测试收费：{price}  ")
+        lines_md.append(f"[读完整拆解 →]({url})")
         lines_md.append("")
-        lines_txt.append(f"{i}. [{it.get('cat', '')} · {float(it.get('score') or 0):.1f}] {it.get('title', '')}")
-        lines_txt.append(f"   为什么值得看：{short(it.get('why'), 96)}")
-        lines_txt.append(f"   读全文：{url}")
+        # 纯文本（飞书 text / 邮件兜底）
+        lines_txt.append(f"{i}. [{cat} · {score:.1f}] {it.get('title', '')}")
+        lines_txt.append(f"   为什么值钱：{why}")
+        if insight:
+            lines_txt.append(f"   信息差：{insight}")
+        if step0:
+            lines_txt.append(f"   今天就能做：{step0}")
+        if price:
+            lines_txt.append(f"   可测试收费：{price}")
+        lines_txt.append(f"   读完整拆解：{url}")
         lines_txt.append("")
+        # HTML（邮件）
+        extra = ""
+        if insight:
+            extra += f'<div style="font-size:13px;line-height:1.65;color:#54655d;margin-top:6px"><b style="color:#0a8f6a">信息差：</b>{_esc(insight)}</div>'
+        if step0:
+            extra += f'<div style="font-size:13px;line-height:1.65;color:#54655d"><b style="color:#0a8f6a">今天就能做：</b>{_esc(step0)}</div>'
+        if price:
+            extra += f'<div style="font-size:13px;line-height:1.65;color:#54655d"><b style="color:#0a8f6a">可测试收费：</b>{_esc(price)}</div>'
         rows_html.append(
-            f'<li style="margin:0 0 18px"><div style="font-size:12px;color:#0a8f6a;font-weight:600">'
-            f"{i}｜{it.get('cat', '')} · {float(it.get('score') or 0):.1f}</div>"
-            f'<div style="font-size:16px;font-weight:700;line-height:1.45;margin:4px 0">{it.get("title", "")}</div>'
-            f'<div style="font-size:13px;color:#555;line-height:1.6">为什么值得看：{short(it.get("why"), 96)}</div>'
-            f'<div style="margin-top:6px"><a href="{url}" style="color:#0a8f6a">读全文 →</a></div></li>'
+            f'<div style="padding:18px 24px;border-top:1px solid #eef2ef">'
+            f'<div style="font-size:12px;font-weight:700;color:#0a8f6a;letter-spacing:.04em">{i}｜{_esc(cat)} · {score:.1f}</div>'
+            f'<div style="font-size:18px;font-weight:800;line-height:1.45;color:#101a15;margin:6px 0 8px">{_esc(it.get("title"))}</div>'
+            f'<div style="font-size:14px;line-height:1.7;color:#3c4b44">{_esc(why)}</div>'
+            + extra +
+            f'<div style="margin-top:10px"><a href="{url}" style="color:#0a8f6a;font-weight:700;text-decoration:none">读完整拆解 →</a></div>'
+            f'</div>'
         )
-    total = len(items or [])
-    more = f"本期共 {total} 条" if total > len(top) else ""
-    home = home_url(cfg, date_str, slot)
-    lines_md.append(f"[{more} · 看全部 →]({home})" if more else f"[看全部 →]({home})")
-    lines_txt.append(f"{more} 看全部：{home}" if more else f"看全部：{home}")
+
+    lines_md.append(f"[今日简报（三批汇总）→]({brief})  ｜  [本批全部 {total} 条 →]({home})")
+    lines_txt.append(f"今日简报：{brief}")
+    lines_txt.append(f"本批全部 {total} 条：{home}")
     html = (
-        '<div style="font-family:-apple-system,BlinkMacSystemFont,\'Segoe UI\',Roboto,\'PingFang SC\',\'Microsoft YaHei\',sans-serif;max-width:560px">'
-        f'<div style="font-size:15px;font-weight:700;margin-bottom:14px">AI营 · {day} {batch["name"]} · Top{len(top)}</div>'
-        f'<ol style="list-style:none;padding:0;margin:0">{"".join(rows_html)}</ol>'
-        f'<div style="font-size:13px;color:#666;border-top:1px solid #eee;padding-top:12px">'
-        f'{more + " · " if more else ""}<a href="{home}" style="color:#0a8f6a">看全部 →</a></div></div>'
+        '<div style="background:#f4f7f5;padding:22px 12px;font-family:-apple-system,BlinkMacSystemFont,\'Segoe UI\',Roboto,\'PingFang SC\',\'Microsoft YaHei\',sans-serif">'
+        '<div style="max-width:600px;margin:0 auto;background:#ffffff;border:1px solid #e2eae6;border-radius:16px;overflow:hidden">'
+        '<div style="padding:22px 24px 16px;border-bottom:1px solid #eef2ef">'
+        '<div style="font-size:11.5px;letter-spacing:.14em;color:#0a8f6a;font-weight:700">CRAZY FRIDAY · AI 营每日商业情报</div>'
+        f'<div style="font-size:21px;font-weight:800;color:#101a15;margin-top:6px;letter-spacing:-.02em">{day} {_esc(batch["name"])} · 今日精选</div>'
+        f'<div style="font-size:12.5px;color:#7a8a82;margin-top:4px">每天 08:00 / 12:30 / 19:30 · 每批 10 条 · 本期共 {total} 条</div>'
+        '</div>'
+        + "".join(rows_html) +
+        '<div style="padding:18px 24px;border-top:1px solid #eef2ef;background:#fafcfb">'
+        f'<a href="{brief}" style="display:inline-block;padding:11px 16px;border-radius:10px;background:#0a8f6a;color:#ffffff;font-weight:700;font-size:13.5px;text-decoration:none">看今日简报（三批汇总）→</a>'
+        f'<div style="font-size:12px;color:#8a9a92;margin-top:10px">每天三批自动更新 · <a href="{home}" style="color:#0a8f6a;text-decoration:none">在网站上查看本批全部</a></div>'
+        '</div></div></div>'
     )
-    # 可直接复制到小红书 / 朋友圈 / 微信群的分发文案（确定性生成，不额外调模型）
-    if top:
+    # 可直接复制到小红书 / 朋友圈 / 微信群的分发文案（只写入落盘摘要，不随推送发给读者）
+    if top and social:
         it = top[0]
         u1 = read_url(cfg, date_str, it["id"])
         step1 = ((it.get("steps") or [""])[0] or "").strip()
@@ -166,7 +216,6 @@ def build_message(cfg, date_str, slot, items, top_n=3):
             "",
             f"（微信群一句话版）{it.get('title', '')} —— {short(it.get('why'), 60)} {u1}",
         ]
-    title = f"AI营 · {day} {batch['name']} Top{len(top)}"
     return title, "\n".join(lines_md).strip(), "\n".join(lines_txt).strip(), html
 
 
@@ -187,7 +236,15 @@ def send_wecom(c, title, md, txt, html):
 
 
 def send_feishu(c, title, md, txt, html):
-    body = json.loads(post_json(c["webhook"], {"msg_type": "text", "content": {"text": f"{title}\n\n{txt}"}}))
+    card = {
+        "msg_type": "interactive",
+        "card": {
+            "config": {"wide_screen_mode": True, "enable_forward": True},
+            "header": {"title": {"tag": "plain_text", "content": title}, "template": "green"},
+            "elements": [{"tag": "markdown", "content": md}],
+        },
+    }
+    body = json.loads(post_json(c["webhook"], card))
     code = body.get("code", body.get("StatusCode", 0))
     if code not in (0, None):
         raise RuntimeError(f"feishu code={code} {str(body.get('msg'))[:80]}")
@@ -284,7 +341,7 @@ def write_digest(cfg, date_str, slot, title, md):
         ed = next((e for e in day.get("editions", []) if e["id"] == b["id"]), None)
         if not ed:
             continue
-        t, m, _, _ = build_message(cfg, date_str, b["id"], ed.get("items", []))
+        t, m, _, _ = build_message(cfg, date_str, b["id"], ed.get("items", []), social=True)
         parts.append(m)
         parts.append("")
     (DIGEST_DIR / f"{date_str}.md").write_text("\n".join(parts).strip() + "\n", encoding="utf-8")
@@ -299,10 +356,11 @@ def notify_batch(date_str, slot, items, cfg=None, force=False, dry_run=False):
     """发布后推送该批 Top3。返回结果 dict；任何失败都不抛异常给调用方。"""
     cfg = cfg or load_config()
     title, md, txt, html = build_message(cfg, date_str, slot, items, int(cfg.get("top") or 3))
+    _, md_digest, _, _ = build_message(cfg, date_str, slot, items, int(cfg.get("top") or 3), social=True)
     key = f"{date_str}-{slot}"
     out = {"ok": True, "key": key, "title": title, "dryRun": bool(dry_run), "channels": {}, "sent": [], "failed": {}}
     try:
-        out["digest"] = write_digest(cfg, date_str, slot, title, md)
+        out["digest"] = write_digest(cfg, date_str, slot, title, md_digest)
     except Exception as e:
         out["digestError"] = f"{type(e).__name__}: {e}"[:160]
     if dry_run:

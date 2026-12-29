@@ -182,6 +182,164 @@ def page_html(day, ed, it, prev_row, next_row):
 """
 
 
+BRIEF_CSS = """
+.kicker{font-size:12px;letter-spacing:.14em;color:#79d7ae;font-weight:700}
+h1.bh{font-size:clamp(30px,6vw,46px);line-height:1.06;letter-spacing:-.045em;margin:10px 0 8px}
+.bmeta{display:flex;flex-wrap:wrap;gap:6px 16px;color:#84a89b;font-size:13px}
+.secttl{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#79d7ae;margin:26px 0 10px}
+.picks{display:grid;gap:14px}
+.pick{display:block;padding:18px 18px 16px;border:1px solid #1f3a30;border-radius:18px;background:linear-gradient(150deg,#0f1d18,#0a110f);color:inherit}
+.pick:hover{text-decoration:none;border-color:#3b7a63}
+.pick .pk{display:flex;align-items:center;gap:9px;font-size:12px;color:#84a89b}
+.pick .num{font-weight:800;color:#8bf3c1;font-size:13px}
+.pick .cat{padding:3px 10px;border:1px solid #24443a;border-radius:999px}
+.pick .sc{margin-left:auto;color:#8bf3c1;font-weight:700}
+.pick h3{font-size:clamp(20px,3.4vw,26px);line-height:1.3;letter-spacing:-.03em;margin:10px 0 6px;color:#f3faf6}
+.pick .pw{color:#cfe0d8;font-size:15.5px;line-height:1.65;margin:0 0 12px}
+.pick dl{display:grid;gap:10px;margin:0 0 12px}
+.pick dt{font-size:11px;letter-spacing:.1em;color:#79d7ae;font-weight:700;margin-bottom:2px}
+.pick dd{margin:0;font-size:14.5px;line-height:1.68;color:#c6d8ce;overflow-wrap:anywhere}
+.pick .go{font-size:13px;color:#8bf3c1}
+.bgrp{margin-top:24px}
+.bgrp h2{display:flex;align-items:baseline;gap:10px;font-size:19px;letter-spacing:-.02em;margin:0 0 10px;color:#f3faf6}
+.bgrp h2 small{font-size:12.5px;color:#84a89b;font-weight:500}
+.blist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.blist li{min-width:0}
+.blist a{display:flex;gap:12px;align-items:center;padding:12px 14px;border:1px solid #1a2a24;border-radius:13px;background:#0a110f;color:inherit}
+.blist a:hover{border-color:#356453;text-decoration:none}
+.blist .bi{flex:1;min-width:0}
+.blist b{display:block;font-size:15px;line-height:1.45;color:#eaf4ef;font-weight:650}
+.blist small{display:block;font-size:12.5px;color:#7f9a8f;margin-top:3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.blist .arr{color:#8bf3c1;flex:none}
+@media(max-width:640px){
+  .pick{padding:16px 15px 14px;border-radius:16px}
+  .pick .pw{font-size:15px}
+  .pick dd{font-size:14px}
+  .blist b{font-size:14.5px}
+}
+"""
+
+_WD = ["周一", "周二", "周三", "周四", "周五", "周六", "周日"]
+
+
+def short(s, n=60):
+    t = " ".join(str(s if s is not None else "").split())
+    return t if len(t) <= n else t[: n - 1] + "…"
+
+
+def date_cn(date):
+    y, m, d = date.split("-")
+    try:
+        wd = _WD[datetime.strptime(date, "%Y-%m-%d").weekday()]
+    except Exception:
+        wd = ""
+    return f"{int(m)} 月 {int(d)} 日" + (f" · {wd}" if wd else "")
+
+
+def brief_html(day):
+    """一天的每日简报：今日看点（按评分 Top3）+ 按批次列出全部；返回 HTML 字符串或 None。"""
+    date = day["date"]
+    url = f"{BASE}brief/{date}.html"
+    eds = [e for e in (day.get("editions") or []) if (e.get("items") or [])]
+    rows = [(ed, it) for ed in eds for it in ed["items"]]
+    if not rows:
+        return None
+    total = len(rows)
+    top = sorted(rows, key=lambda x: float(x[1].get("score") or 0), reverse=True)[:3]
+
+    picks = ""
+    for i, (ed, it) in enumerate(top, 1):
+        u = f"../i/{esc(slot_file(day, it))}"
+        step0 = (it.get("steps") or [""])[0]
+        dl = []
+        if it.get("insight"):
+            dl.append(f'<div><dt>信息差与商业价值</dt><dd>{esc(it["insight"])}</dd></div>')
+        if step0:
+            dl.append(f'<div><dt>今天就能做</dt><dd>{esc(step0)}</dd></div>')
+        if it.get("pricing"):
+            dl.append(f'<div><dt>可测试的收费方式</dt><dd>{esc(it["pricing"])}</dd></div>')
+        picks += (
+            f'<a class="pick" href="{u}">'
+            f'<div class="pk"><span class="num">{i:02d}</span><span class="cat">{esc(it.get("cat"))}</span>'
+            f'<span class="sc">{esc(round(float(it.get("score") or 0), 1))}</span></div>'
+            f'<h3>{esc(it.get("title"))}</h3>'
+            f'<p class="pw">{esc(it.get("why"))}</p>'
+            f'<dl>{"".join(dl)}</dl>'
+            f'<span class="go">读完整拆解 →</span></a>'
+        )
+
+    groups = ""
+    for ed in sorted(eds, key=lambda e: str(e.get("time") or "")):
+        its = sorted(ed.get("items") or [], key=lambda x: float(x.get("score") or 0), reverse=True)
+        lis = ""
+        for it in its:
+            lis += (
+                f'<li><a href="../i/{esc(slot_file(day, it))}">'
+                f'<span class="bi"><b>{esc(it.get("title"))}</b>'
+                f'<small>{esc(it.get("cat"))} · {esc(round(float(it.get("score") or 0), 1))} · {esc(short(it.get("why"), 48))}</small></span>'
+                f'<span class="arr">→</span></a></li>'
+            )
+        groups += (
+            f'<section class="bgrp"><h2>{esc(ed.get("name"))}'
+            f'<small>{esc(ed.get("time"))} · {len(its)} 条</small></h2>'
+            f'<ol class="blist">{lis}</ol></section>'
+        )
+
+    desc = f"{date_cn(date)} 每日商业情报简报：已更新 {len(eds)} 批共 {total} 条，含今日看点、信息差、可测试收费与今天就能做的动作。"
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": f"AI营每日简报 · {date}",
+        "url": url,
+        "numberOfItems": total,
+        "itemListElement": [
+            {"@type": "ListItem", "position": i, "url": f"{BASE}i/{slot_file(day, it)}", "name": it.get("title")}
+            for i, (ed, it) in enumerate(top, 1)
+        ],
+    }
+    ld_json = json.dumps(ld, ensure_ascii=False)
+    return f"""<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(date_cn(date))} 每日简报 · AI营商业情报</title>
+<meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{esc(url)}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{esc(SITE_NAME)}">
+<meta property="og:title" content="{esc(date_cn(date))} 每日简报 · AI营商业情报">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:url" content="{esc(url)}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../friday.svg">
+<link rel="alternate" type="application/rss+xml" title="AI营每日情报" href="../feed.xml">
+<style>{CSS}{BRIEF_CSS}</style>
+<script type="application/ld+json">{ld_json}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><img src="../friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="../index.html#studio26">← 打开 AI 营情报</a>
+</header>
+<main>
+  <div class="kicker">DAILY BRIEF · AI 营每日商业情报</div>
+  <h1 class="bh">{esc(date_cn(date))}</h1>
+  <div class="bmeta"><span>已更新 {len(eds)} 批 · {total} 条</span><span>每天 08:00 / 12:30 / 19:30 自动更新</span></div>
+  <h2 class="secttl">今日看点</h2>
+  <div class="picks">{picks}</div>
+  {groups}
+  <div class="cta"><div><b>每天三批 · 每批 10 条商业机会</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../index.html?from=brief&amp;ref={esc(date)}#camp">咨询年度订阅 ¥299/年 →</a></div>
+</main>
+<footer style="max-width:760px;margin:0 auto;padding:0 18px 40px">
+  <span>© Crazy Friday · 每日商业情报</span>
+  <span><a href="../index.html#studio26">今日全部情报</a> · <a href="../index.html?from=brief&amp;ref={esc(date)}#contact43">联系时铭 →</a></span>
+</footer>
+</body>
+</html>
+"""
+
+
 def build(all_rows):
     """all_rows: [(day, edition, item)]，按发布时间倒序传入。返回统计。"""
     out_dir = DIST / "i"
@@ -193,9 +351,25 @@ def build(all_rows):
         next_row = rows[idx - 1] if idx > 0 else None
         (out_dir / slot_file(day, it)).write_text(page_html(day, ed, it, prev_row, next_row), encoding="utf-8")
 
+    # 每日简报页（每个日期一份，含当日已发布全部批次）
+    brief_dir = DIST / "brief"
+    brief_dir.mkdir(parents=True, exist_ok=True)
+    by_date = {}
+    for day, ed, it in rows:
+        if day["date"] not in by_date:
+            by_date[day["date"]] = day
+    brief_days = []
+    for d, day in by_date.items():
+        page = brief_html(day)
+        if page:
+            (brief_dir / f"{d}.html").write_text(page, encoding="utf-8")
+            brief_days.append(d)
+
     # sitemap / robots
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     urls = [f"<url><loc>{BASE}</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>"]
+    for d in sorted(brief_days, reverse=True):
+        urls.append(f"<url><loc>{BASE}brief/{d}.html</loc><lastmod>{d}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>")
     for day, ed, it in rows:
         lm = (ed.get("publishedAt") or day["date"])[:10]
         urls.append(f"<url><loc>{BASE}i/{slot_file(day, it)}</loc><lastmod>{lm}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>")
@@ -250,4 +424,4 @@ def build(all_rows):
         "</rss>\n"
     )
     (DIST / "feed.xml").write_text(feed, encoding="utf-8")
-    return {"pages": n, "sitemap": len(urls), "feed": len(feed_items)}
+    return {"pages": n, "sitemap": len(urls), "feed": len(feed_items), "briefs": len(brief_days)}

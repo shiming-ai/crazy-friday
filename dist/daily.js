@@ -186,6 +186,7 @@ async function selectDate(date,preferSlot){
     const day=await fetchDay(date)
     currentDay=day;currentDate=date
     if(dateSel)dateSel.value=date
+    const bl=get('brief51');if(bl)bl.href=`brief/${date}.html`
     const slotId=(preferSlot&&day.editions.some(e=>e.id===preferSlot))?preferSlot:defaultSlotId(date,day)
     selectSlot(slotId,day)
   }catch(e){

@@ -135,8 +135,17 @@ def publish_site(rec):
         return False
     t0 = time.time()
     try:
+        env = dict(os.environ)
+        # 沙箱自启（init）启动的调度器环境里没有 AGENTOS_RUNTIME_ID，从本地 600 权限文件补齐
+        renv = ROOT / "config" / "runtime.env"
+        if renv.exists():
+            for line in renv.read_text(encoding="utf-8").splitlines():
+                line = line.strip()
+                if line and not line.startswith("#") and "=" in line:
+                    k, v = line.split("=", 1)
+                    env.setdefault(k.strip(), v.strip())
         p = subprocess.run(["node", str(PUBLISH_JS), "--dir", str(DIST), "--language", "static"],
-                           capture_output=True, text=True, timeout=240)
+                           capture_output=True, text=True, timeout=240, env=env)
         ok = p.returncode == 0
         rec["publish"] = {"ok": ok, "seconds": round(time.time() - t0, 1),
                           "tail": (p.stdout or p.stderr or "").strip()[-300:]}
