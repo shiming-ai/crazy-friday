@@ -23,174 +23,272 @@
 <style>
 :root{color-scheme:dark}
 *{box-sizing:border-box}
+html{scroll-behavior:smooth}
 html,body{margin:0}
 body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
 a{color:#8bf3c1;text-decoration:none}
 a:hover{text-decoration:underline}
-.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
-.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em;white-space:nowrap}
-.top .brand img{width:26px;height:24px}
-.top .tnav{display:flex;gap:2px;flex-wrap:wrap;justify-content:flex-end}
-.top .tnav a{font-size:13px;color:#a8c4b9;padding:8px 10px;border-radius:8px;white-space:nowrap}
-.top .tnav a:hover{color:#8bf3c1;background:#101b17;text-decoration:none}
-main{max-width:920px;margin:0 auto;padding:28px 18px 60px}
-.kicker{font:600 11.5px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.16em;color:#79d7ae}
-h1{font-size:clamp(27px,4.6vw,40px);line-height:1.2;letter-spacing:-.035em;margin:10px 0 10px;text-wrap:balance}
-.lead{font-size:16.5px;line-height:1.7;color:#cfe0d8;margin:0 0 6px;max-width:46em}
-.live{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;margin:16px 0 0;padding:12px 14px;border:1px solid #1f3a30;border-radius:12px;background:#0b1210;font-size:13.5px;color:#9fb6ac}
-.live b{font:700 15px/1 Arial,sans-serif;color:#e9f6f0;font-variant-numeric:tabular-nums;margin-right:3px}
-.live .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#82edb8;margin-right:7px;vertical-align:1px;box-shadow:0 0 0 4px #82edb815}
-h2{font-size:13px;font-weight:700;letter-spacing:.1em;color:#79d7ae;margin:34px 0 12px;padding-top:22px;border-top:1px solid #182520}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.card{border:1px solid #1c2c26;border-radius:16px;background:#0b1210;padding:16px 16px 14px;display:flex;flex-direction:column;gap:7px;min-width:0}
-.card .st{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;color:#8fa89e}
-.card .tag{font:700 10.5px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.04em;padding:4px 7px;border-radius:6px;background:#11241c;color:#8bf3c1;border:1px solid #2b5343;white-space:nowrap}
-.card .tag.dev{background:#1c1a10;color:#e8d68a;border-color:#4a4020}
-.card .tag.demo{background:#111a24;color:#9cc9f5;border-color:#26405a}
-.card .tag.plan{background:#161320;color:#c3b3f2;border-color:#3a3058}
-.card h3{margin:0;font-size:18px;font-weight:650;letter-spacing:-.015em;color:#f3f9f6;line-height:1.35}
-.card p{margin:0;font-size:13.5px;line-height:1.65;color:#a9bcb4}
-.card p b{color:#d7e7df;font-weight:600}
-.card .go{margin-top:auto;padding-top:10px;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px}
-.card .go a{white-space:nowrap}
-.card .price{font:600 13px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8bf3c1}
-.feed{border:1px solid #1c2c26;border-radius:16px;background:#0b1210;padding:4px 16px 12px}
-.feed .ed{padding:12px 0;border-top:1px solid #16231e}
+
+/* 顶部栏 + 汉堡按钮 */
+.top{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:10px;padding:10px 16px;background:#070b0aee;border-bottom:1px solid #16241f;backdrop-filter:blur(8px)}
+.hamb{width:40px;height:40px;flex:0 0 auto;display:grid;place-items:center;border:1px solid #1f3a30;border-radius:10px;background:#0c1512;color:#cfe0d8;cursor:pointer;padding:0}
+.hamb:hover{color:#8bf3c1;border-color:#356453}
+.brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em;white-space:nowrap;font-size:15px}
+.brand img{width:26px;height:24px}
+.brand small{font-weight:500;color:#7f968c;font-size:12px;letter-spacing:0}
+.topact{margin-left:auto;display:flex;align-items:center;gap:8px}
+.topact a{display:inline-flex;align-items:center;min-height:36px;padding:0 13px;border-radius:10px;border:1px solid #2b5343;background:#0e2019;color:#8bf3c1;font-size:13px;font-weight:600;white-space:nowrap}
+.topact a:hover{background:#12291f;text-decoration:none}
+
+/* 侧边抽屉导航 */
+.drawer{position:fixed;top:0;left:0;bottom:0;width:272px;max-width:84vw;z-index:30;background:#0a1411;border-right:1px solid #1a2b24;padding:14px 12px;display:flex;flex-direction:column;overflow-y:auto;transform:translateX(-102%);transition:transform .25s ease;visibility:hidden}
+body.nav-open .drawer{transform:none;visibility:visible;box-shadow:24px 0 60px #000c}
+.scrim{position:fixed;inset:0;z-index:20;background:#000b;opacity:0;pointer-events:none;transition:opacity .2s}
+body.nav-open .scrim{opacity:1;pointer-events:auto}
+.dhd{display:flex;align-items:center;justify-content:space-between;padding:2px 6px 12px}
+.dhd span{font:700 11px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.16em;color:#79d7ae}
+.dclose{width:34px;height:34px;display:grid;place-items:center;border:1px solid #1f3a30;border-radius:9px;background:#0c1512;color:#cfe0d8;font-size:19px;line-height:1;cursor:pointer;padding:0}
+.dclose:hover{color:#8bf3c1;border-color:#356453}
+.dnav{display:flex;flex-direction:column;gap:2px}
+.dnav a{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 12px;border-radius:10px;color:#cfe0d8;font-size:14.5px;font-weight:500}
+.dnav a:hover{background:#11201a;color:#8bf3c1;text-decoration:none}
+.dnav a small{font-size:11px;color:#6f867c;font-weight:400}
+.dsep{margin:14px 12px 6px;font:700 10.5px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.14em;color:#5f776d}
+.dfoot{margin-top:auto;padding:14px 12px 4px;font-size:12px;color:#6f867c;line-height:1.6}
+
+main{max-width:880px;margin:0 auto;padding:26px 20px 56px}
+
+/* 首屏 */
+.kicker{font:600 11.5px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.16em;color:#79d7ae;margin:0}
+h1{font-size:clamp(28px,4.8vw,42px);line-height:1.18;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:16.5px;line-height:1.7;color:#cfe0d8;margin:0;max-width:44em}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0 0}
+.stat{border:1px solid #1c2c26;border-radius:14px;background:#0b1210;padding:14px 14px 12px;display:flex;flex-direction:column;gap:5px;min-width:0}
+.stat b{font:700 26px/1 Arial,sans-serif;color:#e9f6f0;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.stat span{font-size:12px;color:#8fa89e;line-height:1.4}
+.live{display:flex;align-items:center;gap:7px;margin:12px 0 0;font-size:12.5px;color:#7f968c}
+.live .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#82edb8;box-shadow:0 0 0 4px #82edb815;flex:0 0 auto}
+
+/* 分区标题 */
+.sec{margin-top:40px;padding-top:22px;border-top:1px solid #16241f}
+.sechd{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 0 14px}
+.sechd h2{margin:0;font-size:18px;font-weight:650;letter-spacing:-.015em;color:#f3f9f6}
+.sechd span{font-size:12.5px;color:#7f968c;text-align:right}
+
+/* 产品卡片 */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{border:1px solid #1c2c26;border-radius:18px;background:#0b1210;padding:18px 18px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.ctop{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px}
+.tag{font:700 10.5px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.04em;padding:5px 8px;border-radius:6px;background:#11241c;color:#8bf3c1;border:1px solid #2b5343;white-space:nowrap}
+.tag.dev{background:#1c1a10;color:#e8d68a;border-color:#4a4020}
+.tag.demo{background:#111a24;color:#9cc9f5;border-color:#26405a}
+.tag.plan{background:#161320;color:#c3b3f2;border-color:#3a3058}
+.price{font:600 12.5px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8bf3c1;white-space:nowrap}
+.price.mut{color:#8fa89e}
+.card h3{margin:0;font-size:19px;font-weight:650;letter-spacing:-.02em;color:#f3f9f6;line-height:1.3}
+.card .sub{margin:0;font-size:14.5px;font-weight:600;color:#d7e7df;line-height:1.5}
+.card .desc{margin:0;font-size:13.5px;line-height:1.65;color:#93a8a0}
+.card .go{margin-top:auto;padding-top:14px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;font-size:13.5px}
+.card .go a.primary{display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border-radius:10px;border:1px solid #2b5343;background:#0e2019;color:#8bf3c1;font-weight:600}
+.card .go a.primary:hover{background:#12291f;text-decoration:none}
+.card .go a.solid{border-color:#8bf3c1;background:#8bf3c1;color:#06231a;font-weight:700}
+.card .go a.solid:hover{background:#a3f8d0;border-color:#a3f8d0}
+
+/* 100 款计划（整行） */
+.wide{margin-top:14px;border:1px dashed #24382f;border-radius:18px;background:#0a100e;padding:16px 18px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.wide .wtxt{flex:1;min-width:230px}
+.wide .ctop{margin:0 0 6px}
+.wide h3{margin:0;font-size:15.5px;color:#e9f6f0;font-weight:650}
+.wide p{margin:3px 0 0;font-size:13px;color:#8fa89e;line-height:1.6}
+.wide .wgo{display:flex;gap:14px;font-size:13.5px;white-space:nowrap}
+
+/* 今日情报 */
+.feed{border:1px solid #1c2c26;border-radius:18px;background:#0b1210;padding:6px 18px 14px}
+.feed .ed{padding:14px 0;border-top:1px solid #16231e}
 .feed .ed:first-child{border-top:0}
 .feed .edhd{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;font-size:13px;color:#8fa89e}
 .feed .edhd b{color:#e9f6f0;font-size:14.5px}
 .feed .edhd .cnt{font:600 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:#79d7ae}
-.feed ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:4px}
-.feed li a{display:block;padding:6px 0;font-size:14px;line-height:1.5;color:#d7e7df}
+.feed ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:2px}
+.feed li a{display:block;padding:7px 0;font-size:14px;line-height:1.5;color:#d7e7df}
 .feed li a:hover{color:#8bf3c1;text-decoration:none}
 .feed li small{font:11px/1.3 ui-monospace,SFMono-Regular,Menlo,monospace;color:#7fd9b0;margin-right:7px}
-.feed .more{margin:10px 0 0;font-size:13px}
+.feed .more{margin:12px 0 0;font-size:13px}
 .muted{color:#7f968c;font-size:13px}
-.links{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
-.links a{display:flex;flex-direction:column;gap:3px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;padding:13px 14px;min-height:44px;color:#d7e7df;font-size:14.5px;font-weight:600}
-.links a:hover{border-color:#356453;text-decoration:none}
-.links a span{font-size:12px;font-weight:400;color:#8fa89e;line-height:1.5}
-.contact{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0 0}
-.contact button,.contact a.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 15px;border-radius:11px;border:1px solid #2b5343;background:#0e2019;color:#8bf3c1;font:600 14px/1 system-ui,sans-serif;cursor:pointer}
-.contact button:hover,.contact a.btn:hover{background:#12291f;text-decoration:none}
-.wxrow{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:10px 0 0;font-size:14px;color:#a9bcb4}
+
+/* 合作与投资 */
+.links{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.link{display:flex;flex-direction:column;gap:4px;border:1px solid #1c2c26;border-radius:16px;background:#0b1210;padding:16px;color:#e9f6f0;font-size:15px;font-weight:650;min-height:44px}
+.link:hover{border-color:#356453;text-decoration:none}
+.link span{font-size:12.5px;font-weight:400;color:#8fa89e;line-height:1.5}
+
+/* 联系 */
+.contactbox{border:1px solid #1c2c26;border-radius:18px;background:#0b1210;padding:18px}
+.contactbox p{margin:0;font-size:14px;color:#a9bcb4;line-height:1.65}
+.wxrow{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:12px 0 0;font-size:14px;color:#a9bcb4}
 .wxval{display:inline-flex;align-items:center;min-height:32px;font:600 15px/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:#f2faf6;letter-spacing:.02em}
 .wxval.masked{color:#5d6f68;letter-spacing:.2em}
-.mini{min-height:32px;padding:0 10px;border-radius:8px;border:1px solid #2b5343;background:#0e2019;color:#8bf3c1;font:600 12.5px/1 system-ui,sans-serif;cursor:pointer}
-.note{margin:22px 0 0;font-size:12.5px;line-height:1.7;color:#6f867c}
-footer{margin-top:36px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.mini{min-height:32px;padding:0 11px;border-radius:8px;border:1px solid #2b5343;background:#0e2019;color:#8bf3c1;font:600 12.5px/1 system-ui,sans-serif;cursor:pointer}
+.contact{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 0}
+.contact a.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 15px;border-radius:11px;border:1px solid #2b5343;background:#0e2019;color:#8bf3c1;font:600 14px/1 system-ui,sans-serif}
+.contact a.btn:hover{background:#12291f;text-decoration:none}
+.note{margin:24px 0 0;font-size:12.5px;line-height:1.7;color:#6f867c}
+footer{margin-top:32px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
 @media(max-width:760px){
   .grid{grid-template-columns:1fr}
   .links{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
 }
 @media(max-width:520px){
   main{padding:20px 15px 46px}
   .lead{font-size:15.5px}
-  .top{padding:10px 14px}
-  .top .tnav a{padding:7px 7px;font-size:12.5px}
-  .card{padding:14px 14px 12px}
-}
-@media(max-width:520px){
-  .top .tnav a.hs{display:none}
-}
-@media(max-width:360px){
-  .top .tnav a{padding:6px 5px;font-size:12px}
+  .top{padding:10px 12px;gap:8px}
+  .brand small{display:none}
+  .card{padding:16px 16px 14px}
+  .feed{padding:4px 15px 12px}
 }
 </style>
 </head>
 <body>
+
 <header class="top">
-  <a class="brand" href="index.html"><img src="friday.svg" alt="">Crazy Friday</a>
-  <nav class="tnav" aria-label="工作台导航">
-    <a class="hs" href="index.html">总站</a>
-    <a href="subscribe.html">订阅</a>
-    <a href="partner.html">合作</a>
-    <a href="projects.html">投资</a>
+  <button type="button" class="hamb" id="menuBtn" aria-controls="drawer" aria-expanded="false" aria-label="打开导航菜单">
+    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+  </button>
+  <a class="brand" href="index.html"><img src="friday.svg" alt="">Crazy Friday <small>工作台</small></a>
+  <div class="topact"><a href="subscribe.html?from=workbench">订阅 AI 营</a></div>
+</header>
+
+<aside class="drawer" id="drawer" aria-label="工作台导航">
+  <div class="dhd"><span>导航</span><button type="button" class="dclose" id="closeBtn" aria-label="关闭菜单">×</button></div>
+  <nav class="dnav">
+    <a href="#overview">总览</a>
+    <a href="#products">产品矩阵 <small>5</small></a>
+    <a href="#feedSec">今日情报 <small>实时</small></a>
+    <a href="#biz">合作与投资</a>
+    <a href="#contact">联系时铭</a>
+    <div class="dsep">站内入口</div>
+    <a href="index.html">总站首页</a>
+    <a href="subscribe.html?from=workbench">订阅 AI 营 Pro</a>
+    <a href="partner.html">合作空间</a>
+    <a href="projects.html">项目介绍</a>
     <a href="https://shiming-ai.github.io/shiming/" target="_blank" rel="noopener">个人站 ↗</a>
   </nav>
-</header>
+  <div class="dfoot">每日 08:00 / 12:30 / 19:30 自动更新</div>
+</aside>
+<div class="scrim" id="scrim"></div>
+
 <main>
-  <div class="kicker">WORKBENCH · 时铭的工作台 · 一页看全</div>
-  <h1>在做什么、做到哪、怎么合作。</h1>
-  <p class="lead">这里把 Crazy Friday 在做的产品、每天真实产出的内容和合作入口放在同一页：给客户看产品与价格，给投资人看矩阵与进展。</p>
-  <div class="live" id="live" aria-live="polite">
-    <span><i class="dot" aria-hidden="true"></i>情报实况</span>
-    <span>今日已发布 <b id="todayCount">—</b> 条</span>
-    <span>累计 <b id="totalCount">—</b> 条</span>
-    <span>最近更新 <span id="updatedAt">—</span></span>
-  </div>
+  <section id="overview">
+    <p class="kicker">WORKBENCH · 时铭的工作台</p>
+    <h1>在做什么、做到哪、怎么合作。</h1>
+    <p class="lead">一页看全：给客户看产品与价格，给投资人看矩阵与进展。</p>
+    <div class="stats">
+      <div class="stat"><b id="todayCount">—</b><span>今日情报（条）</span></div>
+      <div class="stat"><b id="totalCount">—</b><span>累计情报（条）</span></div>
+      <div class="stat"><b>2</b><span>在售产品</span></div>
+      <div class="stat"><b>3</b><span>在研 / 规划</span></div>
+    </div>
+    <p class="live"><i class="dot" aria-hidden="true"></i>最近更新 <span id="updatedAt">—</span></p>
+  </section>
 
-  <h2>产品矩阵</h2>
-  <div class="grid">
-    <article class="card">
-      <div class="st"><span class="tag">在售</span><span>AI 营 Pro · 年度订阅</span><span class="price">¥299 / 年</span></div>
-      <h3>每天三批、每批 10 条全球 AI 变现情报</h3>
-      <p>谁在赚钱、赚谁的钱、今天怎么试。每条 9 项拆解：<b>事件 · 信息差 · 目标客户 · 工具入口 · 成本 · 收费方式 · 获客渠道 · 今天就能做 · 风险与验证</b>，附原文出处。随订阅解锁 232 章实战、300 个工具、10,000+ 案例范式。</p>
-      <p>适合：想用 AI 多一条收入的人、一人公司、小团队。</p>
-      <div class="go"><a href="subscribe.html?from=workbench">查看订阅与开通 →</a><a id="briefTop" href="brief/2026-12-30.html">看今日简报</a></div>
-    </article>
+  <section class="sec" id="products">
+    <div class="sechd"><h2>产品矩阵</h2><span>4 个在推进 · 1 个在规划</span></div>
+    <div class="grid">
+      <article class="card">
+        <div class="ctop"><span class="tag">在售</span><span class="price">¥299 / 年</span></div>
+        <h3>AI 营 Pro</h3>
+        <p class="sub">每天 3 批、每批 10 条全球 AI 变现情报</p>
+        <p class="desc">谁在赚钱、赚谁的钱、今天怎么试。每条 9 项拆解，附原文出处。</p>
+        <div class="go"><a class="primary solid" href="subscribe.html?from=workbench">查看订阅 →</a><a id="briefTop" href="brief/2026-12-30.html">今日简报</a></div>
+      </article>
 
-    <article class="card">
-      <div class="st"><span class="tag">在售</span><span>小红书 AI 运营工作台</span><span class="price">¥299–499 参考价</span></div>
-      <h3>选题、写笔记、排发布日历、数据复盘</h3>
-      <p>把每次从空白开始的运营动作收进一个入口：先看选题和写法，发布前跑一遍检查，发完用数据决定下一篇写什么。</p>
-      <p>适合：内容创作者、商家、代运营团队。</p>
-      <div class="go"><a href="index.html#red">看产品演示 →</a><a href="partner.html?from=workbench&amp;role=buy&amp;product=2#select">咨询购买 / 授权</a></div>
-    </article>
+      <article class="card">
+        <div class="ctop"><span class="tag">在售</span><span class="price">¥299–499 参考价</span></div>
+        <h3>小红书 AI 运营工作台</h3>
+        <p class="sub">选题、写笔记、排发布日历、数据复盘</p>
+        <p class="desc">从空白选题到发布复盘，收进一个入口，不用每次从头想。</p>
+        <div class="go"><a class="primary" href="index.html#red">看产品演示 →</a><a href="partner.html?from=workbench&amp;role=buy&amp;product=2#select">咨询购买 / 授权</a></div>
+      </article>
 
-    <article class="card">
-      <div class="st"><span class="tag dev">研发中</span><span>猎虫 HUNT BUG</span><span>行业试点招募</span></div>
-      <h3>你负责做生意，猎虫负责找客户</h3>
-      <p>从公开或授权信息里筛出真实购买需求，保留原文和出处，交给销售核验。试点目标：拿同一批询盘，对比纯靠销售筛和猎虫辅助筛的耗时与误判率。</p>
-      <p>适合：有销售团队、需要持续线索的企业。</p>
-      <div class="go"><a href="partner.html?from=workbench&amp;role=trial&amp;product=0#select">讨论行业试点 →</a><a href="https://shiming-ai.github.io/shiming/bugs.html" target="_blank" rel="noopener">猎虫图鉴 ↗</a></div>
-    </article>
+      <article class="card">
+        <div class="ctop"><span class="tag dev">研发中</span><span class="price mut">行业试点招募</span></div>
+        <h3>猎虫 HUNT BUG</h3>
+        <p class="sub">你负责做生意，猎虫负责找客户</p>
+        <p class="desc">从公开信息里筛出真实购买需求，保留原文和出处，交给销售核验。</p>
+        <div class="go"><a class="primary" href="partner.html?from=workbench&amp;role=trial&amp;product=0#select">讨论行业试点 →</a><a href="https://shiming-ai.github.io/shiming/bugs.html" target="_blank" rel="noopener">猎虫图鉴 ↗</a></div>
+      </article>
 
-    <article class="card">
-      <div class="st"><span class="tag demo">演示版</span><span>纸间工位 PAPER DESK</span><span>V7.1</span></div>
-      <h3>一间办公室，一支 AI 团队</h3>
-      <p>丢一项任务进去，看它怎么拆分需求、分配给文案 / 设计 / 运营，再把成果交给你验收。</p>
-      <p>适合：想了解「AI 团队协作」形态的团队。</p>
-      <div class="go"><a href="index.html#paper">看任务演示 →</a><a href="partner.html?from=workbench&amp;role=co&amp;product=0#select">洽谈共创</a></div>
-    </article>
+      <article class="card">
+        <div class="ctop"><span class="tag demo">演示版</span><span class="price mut">V7.1</span></div>
+        <h3>纸间工位 PAPER DESK</h3>
+        <p class="sub">一间办公室，一支 AI 团队</p>
+        <p class="desc">丢一个任务进去，看它拆分需求、分配给文案 / 设计 / 运营，你只负责验收。</p>
+        <div class="go"><a class="primary" href="index.html#paper">看任务演示 →</a><a href="partner.html?from=workbench&amp;role=co&amp;product=0#select">洽谈共创</a></div>
+      </article>
+    </div>
 
-    <article class="card" style="grid-column:1/-1">
-      <div class="st"><span class="tag plan">规划中</span><span>100 款产品计划</span><span>6 个方向在排队</span></div>
-      <h3>AI 软件创造 · 企业 AI 平台 · 人生模拟 · AI 音乐 · 宠物影像 · 创意实验</h3>
-      <p>另有 FRIDAY X 开放平台（插件市场概念设计、SHIPCHECK 发布验收插件内测），控制台与接入文档仅对授权账号定向开放。</p>
-      <div class="go"><a href="index.html#plan">看规划 →</a><a href="index.html#open">看开放平台</a></div>
-    </article>
-  </div>
+    <div class="wide">
+      <div class="wtxt">
+        <div class="ctop"><span class="tag plan">规划中</span><span class="price mut">6 个方向在排队</span></div>
+        <h3>100 款产品计划</h3>
+        <p>AI 软件创造 · 企业 AI 平台 · 人生模拟 · AI 音乐 · 宠物影像 · 创意实验</p>
+      </div>
+      <div class="wgo"><a href="index.html#plan">看规划 →</a><a href="index.html#open">看开放平台</a></div>
+    </div>
+  </section>
 
-  <h2>今日情报实况</h2>
-  <div class="feed" id="feed">
-    <p class="muted" style="padding:12px 0 4px">正在读取今日情报…</p>
-  </div>
+  <section class="sec" id="feedSec">
+    <div class="sechd"><h2>今日情报</h2><span>每批先看 3 条</span></div>
+    <div class="feed" id="feed">
+      <p class="muted" style="padding:12px 0 4px">正在读取今日情报…</p>
+    </div>
+  </section>
 
-  <h2>合作与投资</h2>
-  <div class="links">
-    <a href="subscribe.html?from=workbench">订阅 AI 营 Pro<span>¥299/年 · 3 步开通 · 当天生效</span></a>
-    <a href="partner.html">合作空间<span>采购授权 · 渠道代理 · 项目共创 · 权益转让测算</span></a>
-    <a href="projects.html">项目介绍<span>定向投资洽谈 · 融资方向与资金用途</span></a>
-  </div>
+  <section class="sec" id="biz">
+    <div class="sechd"><h2>合作与投资</h2><span>选一个入口开始</span></div>
+    <div class="links">
+      <a class="link" href="subscribe.html?from=workbench">订阅 AI 营 Pro<span>¥299/年 · 3 步开通 · 当天生效</span></a>
+      <a class="link" href="partner.html">合作空间<span>采购授权 · 渠道代理 · 项目共创</span></a>
+      <a class="link" href="projects.html">项目介绍<span>定向投资洽谈 · 融资方向与资金用途</span></a>
+    </div>
+  </section>
 
-  <h2>联系时铭</h2>
-  <p class="lead" style="font-size:15px">产品采购、渠道授权、项目共创与投资交流，欢迎微信交流；海外业务与全球发行合作，请发邮件。</p>
-  <div class="wxrow">微信 <span id="wx" class="wxval masked">••••••••</span><button type="button" id="showwx" class="mini">显示微信号</button></div>
-  <div class="contact">
-    <a class="btn" href="mailto:shim16506@gmail.com?subject=%E5%90%88%E4%BD%9C%E4%BA%A4%E6%B5%81">邮件 shim16506@gmail.com</a>
-    <a class="btn" href="index.html#contact43">完整联系页 →</a>
-  </div>
+  <section class="sec" id="contact">
+    <div class="sechd"><h2>联系时铭</h2><span>采购 · 授权 · 共创 · 投资</span></div>
+    <div class="contactbox">
+      <p>产品采购、渠道授权、项目共创与投资交流，欢迎微信交流；海外业务与全球发行合作，请发邮件。</p>
+      <div class="wxrow">微信 <span id="wx" class="wxval masked">••••••••</span><button type="button" id="showwx" class="mini">显示微信号</button></div>
+      <div class="contact">
+        <a class="btn" href="mailto:shim16506@gmail.com?subject=%E5%90%88%E4%BD%9C%E4%BA%A4%E6%B5%81">邮件 shim16506@gmail.com</a>
+        <a class="btn" href="index.html#contact43">完整联系页 →</a>
+      </div>
+    </div>
+  </section>
 
-  <p class="note">说明：本页数据取自站内公开情报归档（archive/index.json），每日 08:00 / 12:30 / 19:30 自动更新；产品状态以页面标注为准，研发中与演示版不承诺交付时间。本站内容为公开商业信息整理，仅供学习参考，不构成投资建议。</p>
+  <p class="note">说明：本页数据取自站内公开情报归档，每日 08:00 / 12:30 / 19:30 自动更新；产品状态以页面标注为准，研发中与演示版不承诺交付时间。本站内容为公开商业信息整理，仅供学习参考，不构成投资建议。</p>
 </main>
 <footer>
   <span>© Crazy Friday · 工作台</span>
   <span><a href="index.html">总站</a> · <a href="https://shiming-ai.github.io/shiming/" target="_blank" rel="noopener">个人站 ↗</a></span>
 </footer>
 <script>
+/* 侧边导航：左上角汉堡按钮展开 / 收起 */
 (function(){
-  /* 微信号：与首页/订阅页一致，源码不出现明文 */
+  var body=document.body,drawer=document.getElementById('drawer'),scrim=document.getElementById('scrim'),
+      menuBtn=document.getElementById('menuBtn'),closeBtn=document.getElementById('closeBtn');
+  function openNav(){body.classList.add('nav-open');menuBtn.setAttribute('aria-expanded','true')}
+  function closeNav(){body.classList.remove('nav-open');menuBtn.setAttribute('aria-expanded','false')}
+  menuBtn.addEventListener('click',openNav);
+  closeBtn.addEventListener('click',closeNav);
+  scrim.addEventListener('click',closeNav);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeNav()});
+  drawer.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeNav)});
+})();
+
+/* 微信号：与首页/订阅页一致，源码不出现明文 */
+(function(){
   var ENC=["WTI1MzQ4MTYyUg==","NjA1NjFtaWhzWQ=="];
   var wx=ENC.map(function(s){return atob(s).split('').reverse().join('')});
   var val=document.getElementById('wx'),btn=document.getElementById('showwx'),shown=false;
