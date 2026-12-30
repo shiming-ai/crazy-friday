@@ -369,6 +369,7 @@ def build(all_rows):
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     urls = [f"<url><loc>{BASE}</loc><lastmod>{today}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>"]
     urls.append(f"<url><loc>{BASE}subscribe.html</loc><lastmod>{today}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>")
+    urls.append(f"<url><loc>{BASE}workbench.html</loc><lastmod>{today}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>")
     for d in sorted(brief_days, reverse=True):
         urls.append(f"<url><loc>{BASE}brief/{d}.html</loc><lastmod>{d}</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>")
     for day, ed, it in rows:
