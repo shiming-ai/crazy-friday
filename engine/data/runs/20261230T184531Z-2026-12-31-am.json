@@ -1,0 +1,171 @@
+{
+ "runId": "20261230T184531Z-2026-12-31-am",
+ "date": "2026-12-31",
+ "slot": "am",
+ "trigger": "github-actions",
+ "startedAt": "2026-12-30T18:45:31+00:00",
+ "model": "gpt-6.3-astra",
+ "steps": [
+  {
+   "step": "collect",
+   "ok": true,
+   "seconds": 9.9,
+   "pool": 470,
+   "failedSources": 1
+  },
+  {
+   "step": "verify",
+   "ok": true,
+   "seconds": 3.0,
+   "reachable": 466
+  },
+  {
+   "step": "compose",
+   "ok": true,
+   "seconds": 192.8,
+   "items": 10,
+   "target": 10,
+   "shortfall": 0
+  },
+  {
+   "step": "build",
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "step": "acceptance",
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "step": "notify",
+   "ok": true,
+   "seconds": 0.2
+  }
+ ],
+ "status": "ok",
+ "clues": 377,
+ "items": [
+  {
+   "id": "am-01",
+   "title": "出海营销顾问用十个买家问题切入海外品牌人工智能推荐监测生意",
+   "score": 9.2,
+   "cat": "玩法拆解",
+   "source": "DEV Community",
+   "url": "https://dev.to/mateus_florncio/how-to-check-if-chatgpt-recommends-your-brand-34h8"
+  },
+  {
+   "id": "am-02",
+   "title": "自动化顾问可为同时管理多个智能体的海外创业者搭建交接工作台",
+   "score": 8.5,
+   "cat": "需求信号",
+   "source": "Hacker News · Startup",
+   "url": "https://www.businessinsider.com/i-manage-8-ai-agents-cant-switch-off-2026-12"
+  },
+  {
+   "id": "am-03",
+   "title": "半导体研究员可围绕英伟达测试部门重组向海外机构出售产业简报",
+   "score": 7.8,
+   "cat": "产业观察",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/048/709.htm"
+  },
+  {
+   "id": "am-04",
+   "title": "双语研究员可借虚拟细胞制药进展向海外资本出售临床里程碑核对服务",
+   "score": 7.6,
+   "cat": "需求信号",
+   "source": "雷锋网",
+   "url": "https://www.leiphone.com/category/industrynews/lfK9rqQd3VgzH0hF.html"
+  },
+  {
+   "id": "am-05",
+   "title": "摩洛哥独立开发者修复智能体接口缺陷，获谷歌开发框架采纳",
+   "score": 9.1,
+   "cat": "玩法拆解",
+   "source": "DEV Community",
+   "url": "https://dev.to/houssain_elmarouni_09942/an-empty-api-response-told-the-agent-nothing-my-fix-is-now-in-googles-adk-10cg"
+  },
+  {
+   "id": "am-06",
+   "title": "海外创业存活率报告出炉，独立顾问可售人工智能品牌选址分析",
+   "score": 8.5,
+   "cat": "产业观察",
+   "source": "Hacker News · Startup",
+   "url": "https://killrate.wiki/reports/tld-choice-startup-survival-2026"
+  },
+  {
+   "id": "am-07",
+   "title": "海外开发团队用拒答复核改善小模型表现，可打包出售本地部署方案",
+   "score": 8.7,
+   "cat": "玩法拆解",
+   "source": "DEV Community",
+   "url": "https://dev.to/veknyreai/run-13-passed-refusal-post-check-took-our-3b-brain-to-911-3m49"
+  },
+  {
+   "id": "am-08",
+   "title": "具身智能研究团队提出虚实融合路线，技术顾问可售训练成本评估",
+   "score": 7.8,
+   "cat": "需求信号",
+   "source": "雷锋网",
+   "url": "https://www.leiphone.com/category/ai/TykGzWkzqMdjxGSl.html"
+  },
+  {
+   "id": "am-09",
+   "title": "独立开发者可用人工智能云端预览接海外应用原型订单",
+   "score": 9.0,
+   "cat": "工具新品",
+   "source": "DEV Community",
+   "url": "https://dev.to/modelito/codex-cloud-now-previews-iphone-apps-without-xcode-you-still-need-a-mac-to-install-them-5c67"
+  },
+  {
+   "id": "am-10",
+   "title": "出海技术团队可为跨境卖家排查商品价格与库存同步冲突",
+   "score": 8.3,
+   "cat": "需求信号",
+   "source": "DEV Community",
+   "url": "https://dev.to/botslavehq/two-way-sync-conflicts-decide-which-system-owns-each-field-154k"
+  }
+ ],
+ "publish": {
+  "ok": true,
+  "skipped": true
+ },
+ "acceptance": {
+  "local": [
+   {
+    "check": "archive_batch",
+    "ok": true,
+    "items": 10
+   },
+   {
+    "check": "archive_index",
+    "ok": true,
+    "count": 10
+   },
+   {
+    "check": "search_index",
+    "ok": true,
+    "indexed": 10
+   },
+   {
+    "check": "no_future_batch",
+    "ok": true,
+    "future": []
+   }
+  ],
+  "live": null,
+  "ok": true
+ },
+ "notify": {
+  "ok": true,
+  "key": "2026-12-31-am",
+  "digest": "data/db/digest/2026-12-31-am.md",
+  "sent": [
+   "ntfy"
+  ],
+  "failed": {}
+ },
+ "finishedAt": "2026-12-30T18:48:57+00:00",
+ "seconds": 205.9
+}

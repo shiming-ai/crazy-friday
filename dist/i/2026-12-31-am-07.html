@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>海外开发团队用拒答复核改善小模型表现，可打包出售本地部署方案 · AI营情报</title>
+<meta name="description" content="用本地小模型与确定性规则，测试低预算智能客服交付。">
+<link rel="canonical" href="https://shiming-ai.github.io/crazy-friday/i/2026-12-31-am-07.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crazy Friday · AI营">
+<meta property="og:title" content="海外开发团队用拒答复核改善小模型表现，可打包出售本地部署方案">
+<meta property="og:description" content="用本地小模型与确定性规则，测试低预算智能客服交付。">
+<meta property="og:url" content="https://shiming-ai.github.io/crazy-friday/i/2026-12-31-am-07.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../friday.svg">
+<link rel="alternate" type="application/rss+xml" title="AI营每日情报" href="../feed.xml">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8bf3c1;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
+.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em}
+.top .brand img{width:26px;height:24px}
+.top .back{font-size:13px;color:#a8c4b9;padding:8px 0}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:#84a89b;font-size:12.5px;letter-spacing:.02em}
+.crumb b{color:#8bf3c1;font-weight:600}
+h1{font-size:clamp(25px,4.4vw,36px);line-height:1.24;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:17px;line-height:1.65;color:#cfe0d8;margin:0 0 6px}
+.source{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;font-size:13px;color:#8bf3c1;word-break:break-all}
+.sec{margin-top:22px;padding-top:18px;border-top:1px solid #182520}
+.sec h2{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#79d7ae;margin:0 0 7px}
+.sec p{margin:0;font-size:16px;line-height:1.78;color:#d3e0d9}
+.sec.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sec.two>div+div{padding-left:18px;border-left:1px solid #182520}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.clean li{font-size:15.5px;line-height:1.65;color:#d3e0d9}
+ul.tools li b{color:#fff;font-weight:650}
+ul.tools code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8fd8b8;background:#0b1310;border:1px solid #1d2f28;padding:2px 6px;border-radius:6px;margin:0 4px;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid #22362e;border-radius:999px;background:#0b1310;color:#c1e3d5}
+ol.steps{margin:0;padding-left:21px}
+ol.steps li{font-size:16px;line-height:1.75;color:#d3e0d9;margin:6px 0;padding-left:3px}
+ol.steps li::marker{color:#7fd9b0;font-weight:700}
+.score{margin-top:24px;padding:14px 16px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;color:#93aba1;font-size:12.5px;line-height:1.65}
+.score b{color:#8bf3c1}
+.pager{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;min-width:0;display:block;padding:13px 15px;border:1px solid #1f302a;border-radius:14px;background:#0b1210;color:#d7e7df;font-size:13.5px;line-height:1.5}
+.pager a small{display:block;color:#7f9a8f;font-size:11.5px;margin-bottom:3px;letter-spacing:.04em}
+.pager a:hover{border-color:#356453;text-decoration:none}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;padding:18px;border:1px solid #1f3a30;border-radius:16px;background:linear-gradient(140deg,#0e1a16,#0a100e)}
+.cta b{display:block;font-size:16px;color:#f2faf6}
+.cta span{font-size:13px;color:#9bb5aa}
+.cta a{flex:none;padding:11px 15px;border-radius:11px;background:#8bf0be;color:#06130d;font-weight:700;font-size:14px}
+.cta a:hover{text-decoration:none;background:#a6ffd2}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:640px){
+  main{padding:20px 15px 44px}
+  .lead{font-size:16px}
+  .sec p,ol.steps li{font-size:15.5px}
+  .sec.two{grid-template-columns:1fr;gap:14px}
+  .sec.two>div+div{padding-left:0;border-left:0;border-top:1px solid #182520;padding-top:14px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "海外开发团队用拒答复核改善小模型表现，可打包出售本地部署方案", "description": "用本地小模型与确定性规则，测试低预算智能客服交付。", "datePublished": "2026-12-31T02:48:57+08:00", "dateModified": "2026-12-31T02:48:57+08:00", "inLanguage": "zh-CN", "articleSection": "玩法拆解", "author": {"@type": "Organization", "name": "Crazy Friday · AI营"}, "publisher": {"@type": "Organization", "name": "Crazy Friday"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://shiming-ai.github.io/crazy-friday/i/2026-12-31-am-07.html"}, "isPartOf": {"@type": "WebSite", "name": "Crazy Friday · AI营", "url": "https://shiming-ai.github.io/crazy-friday/"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><img src="../friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="../index.html?date=2026-12-31&amp;slot=am#studio26">← 回到 AI 营情报</a>
+</header>
+<main>
+<article>
+  <div class="crumb"><span>12.31 早报 08:00</span><span>·</span><b>玩法拆解</b><span>·</span><span>AI营评分 8.7</span></div>
+  <h1>海外开发团队用拒答复核改善小模型表现，可打包出售本地部署方案</h1>
+  <p class="lead">用本地小模型与确定性规则，测试低预算智能客服交付。</p>
+  <div class="sec"><h2>发生了什么</h2><p>12月28日，开发团队在 DEV Community 发布第13轮实验记录，称通过拒答后置检查，使其3B模型取得9/11的测试结果。团队表示采用免费路线，使用本地小模型、确定性护栏，并公开记录实验结果。</p><a class="source" href="https://dev.to/veknyreai/run-13-passed-refusal-post-check-took-our-3b-brain-to-911-3m49" target="_blank" rel="noopener noreferrer">DEV Community · Mon, 28 Dec 2026 · 查看原始来源 ↗</a></div>
+  <div class="sec"><h2>信息差与商业价值</h2><p>小模型项目不一定需要先更换更大的模型。可以先将业务边界写成明确规则，对模型输出进行复核，再用客户提供的问题集验收。小团队可出售特定业务场景的规则配置和本地部署，而不是承诺通用模型能力。</p></div>
+  <div class="sec"><h2>目标客户与真实需求</h2><p>希望将内部常见问题查询或售前咨询部署在本地的海外小企业。它们需要控制模型超出业务范围作答的情况，并希望在采购前看到针对自身问题的测试结果。</p></div>
+  <div class="sec"><h2>工具与入口</h2><ul class="clean tools"><li><b>本地3B模型</b> <code>GitHub 搜索 3B local model</code> — 选择许可与设备条件适合的模型，搭建本地问答演示。</li><li><b>确定性护栏</b> <code>DEV Community 搜索 refusal post-check</code> — 参考实验思路，编写业务范围判断和拒答复核规则。</li><li><b>GitHub</b> <code>github.com</code> — 管理演示代码、业务规则和验收问题集。</li></ul></div>
+  <div class="sec two"><div><h2>启动成本</h2><p>已有可运行小模型的电脑时预计0元起，不含新增硬件和商业授权费用。</p></div><div><h2>上手时间</h2><p>预计1天完成基础演示 · 进阶</p></div></div>
+  <div class="sec"><h2>可测试的收费方式</h2><p>建议试报价：299美元/套，交付一个本地问答演示、30条业务验收问题、拒答规则配置及一次部署指导。</p></div>
+  <div class="sec"><h2>获客渠道</h2><ul class="chips"><li>DEV Community：搜索 local LLM、self-hosting，发布本地客服问答演示和逐题验收记录。</li><li>Hacker News：搜索 Show HN local AI，接触正在开发本地助手的创业者，提供业务规则配置试单。</li></ul></div>
+  <div class="sec"><h2>今天就能做</h2><ol class="steps"><li>整理原文实验信息，用30分钟区分模型能力、后置规则和测试结果。</li><li>选择许可适用的本地小模型，搭建一个单一业务范围的问答原型。</li><li>编写正常咨询、信息不足和超出业务范围的问题，记录原始回答。</li><li>加入拒答复核规则，逐题比较处理前后的结果并标明失败项。</li><li>录制英文演示，邀请意向客户提供脱敏问题做付费前验证。</li></ol></div>
+  <div class="sec"><h2>风险与验证</h2><p>风险是9/11仅代表作者报告的有限实验结果，不能推断实际客户场景的准确率。先让客户提供10条真实脱敏问题，检查错误回答和错误拒答是否同时得到控制，再约定正式验收标准。</p></div>
+  <div class="sec"><h2>关键数据</h2><p>第13轮实验；3B模型；作者报告的测试结果为9/11。</p></div>
+  <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
+  <div class="pager"><a href="2026-12-31-am-08.html"><small>← 上一条</small>具身智能研究团队提出虚实融合路线，技术顾问可售训练成本评估</a><a href="2026-12-31-am-06.html"><small>下一条 →</small>海外创业存活率报告出炉，独立顾问可售人工智能品牌选址分析</a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../subscribe.html?from=item&amp;ref=2026-12-31-am-07">开通年度订阅 ¥299/年 →</a></div>
+</article>
+<footer>
+  <span>© Crazy Friday · AI 营每日商业情报</span>
+  <a href="../index.html?from=item&amp;ref=2026-12-31-am-07#contact43">联系时铭 →</a>
+</footer>
+</main>
+</body>
+</html>

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:21:27+00:00",
+ "updated": "2026-12-30T18:45:31+00:00",
  "items": [
   {
    "source": "Product Hunt",
@@ -7393,28 +7393,617 @@
     "titleMatch": 0.0,
     "checkedAt": "2026-12-30T12:21:37+00:00"
    }
+  },
+  {
+   "source": "The Verge · AI",
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "published": "2026-12-30T08:00:00-05:00",
+   "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
+   "collected": "2026-12-31",
+   "tkey": "e0381e2ecb5a",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "pageTitle": "Nvidia funded an explosion of AI companies — now it might leave them hanging | The Verge",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:42+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Tinydroid ran an Android app in 6 MB of RAM, with no emulator",
+   "link": "https://dev.to/the2amcommit/tinydroid-ran-an-android-app-in-6-mb-of-ram-with-no-emulator-26oa",
+   "published": "Wed, 30 Dec 2026 18:45:08 +0000",
+   "summary": "The same app, on the same Android 11. In Android Studio's emulator, Markor (a free open source markdown editor) takes 2,962 MB of RAM. In Tinydroid it took 6 MB. I downloaded Tinydroid 0.11.5 this week, handed it the Markor APK, and measured. This post has the exact commands and the real numbers. What it is Tinydroid is not an emulator. There is no kernel to",
+   "collected": "2026-12-31",
+   "tkey": "1b8cb1f9ebfb",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/the2amcommit/tinydroid-ran-an-android-app-in-6-mb-of-ram-with-no-emulator-26oa",
+    "pageTitle": "Tinydroid ran an Android app in 6 MB of RAM, with no emulator - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:41+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Can we please slow down with judging other people's ideas of what is \"art\"?",
+   "link": "https://dev.to/marc_albrecht_8e1e0a8583a/can-we-please-slow-down-with-judging-other-peoples-ideas-of-what-is-art-3gai",
+   "published": "Wed, 30 Dec 2026 18:44:06 +0000",
+   "summary": "Yes, I have written about this before. Yes, this is not the world's newest angle on the discussion. Yet, it rubs me hard the wrong way to see so much excitement from artists, famous ones included, about software developers losing their income. So many artists use AI to create software, but damn developers that use AI to create art. So many developers conside",
+   "collected": "2026-12-31",
+   "tkey": "77dfeb1e6cc9",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/marc_albrecht_8e1e0a8583a/can-we-please-slow-down-with-judging-other-peoples-ideas-of-what-is-art-3gai",
+    "pageTitle": "Can we please slow down with judging other people's ideas of what is \"art\"? - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:41+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "How we structured 20+ conflict-free good first issues in an open-source Web Audio app",
+   "link": "https://dev.to/leofdezzz/how-we-structured-20-conflict-free-good-first-issues-in-an-open-source-web-audio-app-5c6i",
+   "published": "Wed, 30 Dec 2026 18:42:11 +0000",
+   "summary": "Disclosure: this post was drafted with AI assistance. The project it describes is my own. When you open an open-source project to first-time contributors, the fastest way to discourage people is to hand them vague issues that all touch the same file and collide in merge conflicts. While opening Calco — an MIT-licensed TypeScript + Preact web app that separat",
+   "collected": "2026-12-31",
+   "tkey": "7176ae4ef4ec",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/leofdezzz/how-we-structured-20-conflict-free-good-first-issues-in-an-open-source-web-audio-app-5c6i",
+    "pageTitle": "How we structured 20+ conflict-free good first issues in an open-source Web Audio app - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:41+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "How I Built a Personalized Birthday Song Pipeline (Opening Soon)",
+   "link": "https://dev.to/jay_songletter/how-i-built-a-personalized-birthday-song-pipeline-opening-soon-22m",
+   "published": "Wed, 30 Dec 2026 18:40:58 +0000",
+   "summary": "I'm the developer of SongLetter, a service that turns a short questionnaire into a custom song gift. The feature I want to walk through is the pipeline behind a personalized birthday song: what data we collect, how we turn it into lyrics and audio, the stack, and the trade-offs I hit along the way. Song making is not open yet — it opens soon — but the sample",
+   "collected": "2026-12-31",
+   "tkey": "f9e6d934a36c",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/jay_songletter/how-i-built-a-personalized-birthday-song-pipeline-opening-soon-22m",
+    "pageTitle": "How I Built a Personalized Birthday Song Pipeline (Opening Soon) - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:41+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Gemini Tool Retrieval: Test Selection Before Token Savings",
+   "link": "https://dev.to/mudassirworks/gemini-tool-retrieval-test-selection-before-token-savings-2620",
+   "published": "Wed, 30 Dec 2026 18:40:54 +0000",
+   "summary": "Google's new tool retrieval for the Gemini Interactions API keeps every deferred tool's name and description visible and only loads a parameter schema once the model selects that tool. The pitch writes itself: a smaller prompt for agents with big tool catalogs. Here's the catch nobody puts on the slide. A smaller tool prompt is only useful if the correct too",
+   "collected": "2026-12-31",
+   "tkey": "df54aea2ed22",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/mudassirworks/gemini-tool-retrieval-test-selection-before-token-savings-2620",
+    "pageTitle": "Gemini Tool Retrieval: Test Selection Before Token Savings - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:41+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Turning Video Subtitles Into Scene-Anchored Flashcards Without Manual Clipping",
+   "link": "https://dev.to/lalea/turning-video-subtitles-into-scene-anchored-flashcards-without-manual-clipping-4apb",
+   "published": "Wed, 30 Dec 2026 18:40:52 +0000",
+   "summary": "Many intermediate learners hit the same wall with sentence mining: the method works, yet maintaining the deck turns into a second job. Pausing a show, copying the sentence, clipping two seconds of audio, grabbing a screenshot, looking up the base form, and formatting an Anki note easily takes several minutes per word. After a week, the backlog stops feeling ",
+   "collected": "2026-12-31",
+   "tkey": "3cac6ccf92fd",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/lalea/turning-video-subtitles-into-scene-anchored-flashcards-without-manual-clipping-4apb",
+    "pageTitle": "Turning Video Subtitles Into Scene-Anchored Flashcards Without Manual Clipping - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:41+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "How I built life simulator stats for RerollMyLife without a backend database",
+   "link": "https://dev.to/jay_rerollmylife/how-i-built-life-simulator-stats-for-rerollmylife-without-a-backend-database-59p7",
+   "published": "Wed, 30 Dec 2026 18:40:50 +0000",
+   "summary": "I'm the developer of RerollMyLife, a free browser text life simulator: one life, one choice a year, and a story at the end, in English and Chinese. A lot of players ask for a view of what actually happened across the run — attributes over time, how choices shifted them, and where the life ended up. That is the feature I call life simulator stats , and this p",
+   "collected": "2026-12-31",
+   "tkey": "ba2812740780",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/jay_rerollmylife/how-i-built-life-simulator-stats-for-rerollmylife-without-a-backend-database-59p7",
+    "pageTitle": "How I built life simulator stats for RerollMyLife without a backend database - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:41+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "2026 Developer Field Archive: Verifiable Shipping Ledger with Solana On Chain Proof",
+   "link": "https://dev.to/smartkamel/2026-developer-field-archive-verifiable-shipping-ledger-with-solana-on-chain-proof-46fb",
+   "published": "Wed, 30 Dec 2026 18:40:46 +0000",
+   "summary": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I Built I built 2026 Developer Field Archive , a portable, client side engineering ledger that pulls together what I shipped across 2026 into one verifiable specimen page: public repositories, merged upstream pull requests, npm and PyPI package downloads, published DEV posts, a",
+   "collected": "2026-12-31",
+   "tkey": "fdc906fcf787",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/smartkamel/2026-developer-field-archive-verifiable-shipping-ledger-with-solana-on-chain-proof-46fb",
+    "pageTitle": "2026 Developer Field Archive: Verifiable Shipping Ledger with Solana On Chain Proof - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:41+00:00"
+   }
+  },
+  {
+   "source": "Techmeme",
+   "title": "Mozilla's CEO says Firefox gained 8M+ users from EU DMA choice screens and lost 1M to a Windows 11 prompt pushing Edge; Mozilla aims for $800M+ in 2027 revenue (Jim Edwards/Fortune",
+   "link": "https://www.techmeme.com/261230/p27#a261230p27",
+   "published": "Wed, 30 Dec 2026 11:40:04 -0500",
+   "summary": "Jim Edwards / Fortune : Mozilla's CEO says Firefox gained 8M+ users from EU DMA choice screens and lost 1M to a Windows 11 prompt pushing Edge; Mozilla aims for $800M+ in 2027 revenue — The browser wars stopped being dramatic years ago as Google and Apple solidified their dominance by nudging users into accepting the default browser on their devices.",
+   "collected": "2026-12-31",
+   "tkey": "23284d5f50e4",
+   "verify": {
+    "ok": true,
+    "status": 403,
+    "finalUrl": "https://www.techmeme.com/261230/p27#a261230p27",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-30T18:45:42+00:00"
+   }
+  },
+  {
+   "source": "Techmeme",
+   "title": "How a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks (Jonathan Weil/Wall Str",
+   "link": "https://www.techmeme.com/261230/p22#a261230p22",
+   "published": "Wed, 30 Dec 2026 09:10:14 -0500",
+   "summary": "Jonathan Weil / Wall Street Journal : How a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks — Circular deals and chip-smuggling probes have made customer names vital, yet company disclosures now force investors to guess",
+   "collected": "2026-12-31",
+   "tkey": "d6ae8727dffb",
+   "verify": {
+    "ok": true,
+    "status": 403,
+    "finalUrl": "https://www.techmeme.com/261230/p22#a261230p22",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-30T18:45:42+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "RoboSense发布全球最小空间相机SC1，已进入硅谷多家AI企业供应链｜最前线",
+   "link": "https://36kr.com/p/4134662244574726?f=rss",
+   "published": "2026-12-30 20:22:41  +0800",
+   "summary": "作者｜黄楠 编辑｜袁斯来 12月30日，RoboSense速腾聚创正式发布原生RGB-D空间相机SC1，产品具备5mm典型测深精度、30Hz原生RGB‑D输出能力，可以同步输出场景色彩、深度与运动真值数据，面向人形机器人、具身智能训练、物理空间数字化等场景。 原生RGB-D空间相机SC1（图源/企业） 物理AI落地长期面临一层深层约束。随着模型的空间理解与任务规划能力持续推进，但机器人在开放环境里的动态感知稳定性不足，高质量三维真值数据采集成本高、供给有限，一定程度上限制了仿真结论向真机作业迁移的节奏。SC1的定位，正是瞄准这一底层约束，提供一套统一的感知入口。 SC1以速腾聚创自研的大面阵SPAD‑SoC芯片为核心，采用激光飞行时间法直接解算深度，搭配全局快门CMOS与内置IMU，在成像源头完成色彩、深度、惯",
+   "collected": "2026-12-31",
+   "tkey": "0c78159e8aaf",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/p/4134662244574726?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-30T18:45:43+00:00"
+   }
+  },
+  {
+   "source": "InfoQ 中国",
+   "title": "国芯训国模！摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训",
+   "link": "https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC?utm_source=rss&utm_medium=article",
+   "published": "Wed, 30 Dec 2026 20:30:14 GMT",
+   "summary": "点击查看原文>",
+   "collected": "2026-12-31",
+   "tkey": "98eba8c3c606",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC?utm_source=rss&utm_medium=article",
+    "pageTitle": "国芯训国模！摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训 - InfoQ",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:44+00:00"
+   }
+  },
+  {
+   "source": "Hacker News · Startup",
+   "title": "I beat a $10M startup at their own game – Optimizing my own LLM",
+   "link": "https://internetguy.dev/smoltrino.html",
+   "published": "2026-12-30T17:53:30Z",
+   "summary": "4 points · 0 comments ·",
+   "collected": "2026-12-31",
+   "tkey": "32ffc5bb6e42",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://internetguy.dev/smoltrino.html",
+    "pageTitle": "How I beat a $10M startup at their own game in 3 days",
+    "titleMatch": 0.75,
+    "checkedAt": "2026-12-30T18:45:42+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "AI 用 4 分钟破解马航 MH370 坠毁之谜？真相令人失望，模拟扫描被包装成真实发现",
+   "link": "https://www.ithome.com/1/050/058.htm",
+   "published": "Wed, 30 Dec 2026 15:39:26 GMT",
+   "summary": "IT之家 12 月 30 日消息，X 用户 @ayro0x 昨日发帖称，OpenAI 最新 GPT-6.3 Astra 模型仅用 3 分钟 51 秒就找到了 MH370。相比之下，人类耗时 12 年，花费约 2 亿美元 （IT之家注：现汇率约合 13.36 亿元人民币） ，扫描超过 12 万平方公里海域，仍未找到飞机主体残骸。 这一消息很快在各大平台传播开来，仅 X 平台原文目前浏览量就已经超过 56 万次。但实际上，目前没有任何证据证明 AI 找到了飞机残骸。或者说，目前能找到的 GPT-6.3 Astra 关于 MH370 的唯一公开成果，是六天前发布的一次明确标注为“模拟”的声呐扫描。 此次传播的内容属于是混合了真实的 AI 模型、真实的深海搜寻行动和模拟声呐演示结果的一条假新闻，但模拟结果与实际发现飞机",
+   "collected": "2026-12-31",
+   "tkey": "1e0099d79e24",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/058.htm",
+    "pageTitle": "AI 用 4 分钟破解马航 MH370 坠毁之谜？真相令人失望，模拟扫描被包装成真实发现 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:41+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "华为 Mate XT 非凡大师三折叠手机获 HarmonyOS 7.0.0.130 升级，新增三分屏窗口等功能",
+   "link": "https://www.ithome.com/1/050/057.htm",
+   "published": "Wed, 30 Dec 2026 15:36:55 GMT",
+   "summary": "IT之家 12 月 30 日消息，华为官方今日宣布，Mate XT 非凡大师初代三折叠手机开启鸿蒙 HarmonyOS 7.0.0.130 SP6 版本升级。据介绍，新版本桌面新增 AI 快捷栏，同时带来了智感畅行模式、待机屏保、三分屏窗口等功能。 ▲ IT之家开箱：华为 Mate XT 非凡大师图赏 IT之家附华为 Mate XT 非凡大师本次更新内容如下： 亮点功能 桌面 1. 桌面新增 AI 快捷栏 ，按住 AI 圆环可直接说话，点击可探索更多 AI 服务 (设置> 桌面和个性化 > 桌面设置 > AI 快捷栏) 2. 新增待机屏保功能 ，可自定义切换数字时钟、萌宠时钟、沉浸卡片、氛围播控；数字时钟支持自定义字体颜色和样式，萌宠时钟支持点击或隔空手势互动；氛围播控支持舞台灯光效果，营造沉浸式光影氛围 3.",
+   "collected": "2026-12-31",
+   "tkey": "9f011998872c",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/057.htm",
+    "pageTitle": "华为 Mate XT 非凡大师三折叠手机获 HarmonyOS 7.0.0.130 升级，新增三分屏窗口等功能 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:41+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "三星电子 2026 年第四季度股价累计下跌 34%，创 26 年来最大单季跌幅",
+   "link": "https://www.ithome.com/1/050/054.htm",
+   "published": "Wed, 30 Dec 2026 15:05:47 GMT",
+   "summary": "IT之家 12 月 30 日消息，据彭博社当地时间 12 月 30 日报道，由于市场对人工智能（AI）前景的担忧加剧，给存储芯片利润前景蒙上阴影，三星电子股价创下自 2000 年以来的最差单季表现。 周三（12 月 30 日）是韩国股市 2026 年的最后一个交易日。三星电子股价当日下跌 2.8%， 使其第四季度累计跌幅达到 34%，创下 26 年来最差季度表现 。 竞争对手 SK 海力士当日下跌 2.9%，同样创下自 2008 年以来的最大单季跌幅。 这轮下跌凸显出， 今年早些时候 AI 热潮的最大受益者，如今在市场质疑其增长可持续性的抛售潮中受创最深 。 交易员目前的关注焦点已转向芯片价格走弱，以及可能放缓 AI 基础设施建设的安全性担忧。 eToro 亚太及中东首席分析师乔希・吉尔伯特（Josh Gilb",
+   "collected": "2026-12-31",
+   "tkey": "c78765dfd3bd",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/054.htm",
+    "pageTitle": "三星电子 2026 年第四季度股价累计下跌 34%，创 26 年来最大单季跌幅 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:41+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "玉渊潭天：智谱等国产大模型企业正推进国产芯片适配工作，近期会有好消息发布",
+   "link": "https://www.ithome.com/1/050/053.htm",
+   "published": "Wed, 30 Dec 2026 15:05:16 GMT",
+   "summary": "IT之家 12 月 30 日消息，据中央广播电视总台新媒体新闻专栏“玉渊潭天”报道，智谱等国产大模型企业正在推进国产芯片适配工作，并在实际模型开发中取得成效。 近期，就会有好消息发布 。 中国国产 AI 芯片的市场格局正在发生显著变化。上海财经大学特聘教授胡延平分享了一组行业内部的数据： 去年国产 AI 芯片整体市场份额约六成，今年预计将升至 80% 以上 。 目前，中国首个全国产十万卡 AI 超集群已经正式落成，并接入国家超算互联网。上面提到的智谱，今年建设的 1GW 级算力数据中心， 同样全部采用国产 AI 芯片 。 据IT之家此前报道，在 2026 昇腾开源软件大会上，DeepSeek、Kimi、MiniMax 等多家大模型厂商与华为昇腾达成合作。围绕本次大会提出的“国芯训国模”倡议，昇腾方面表示， 这是",
+   "collected": "2026-12-31",
+   "tkey": "20730689f1d6",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/053.htm",
+    "pageTitle": "玉渊潭天：智谱等国产大模型企业正推进国产芯片适配工作，近期会有好消息发布 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:41+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "字节 TRAE Agent Team 官宣支持本地运行：直接访问本地文件、工具，可连接多台电脑",
+   "link": "https://www.ithome.com/1/050/050.htm",
+   "published": "Wed, 30 Dec 2026 14:41:59 GMT",
+   "summary": "IT之家 12 月 30 日消息，字节 TRAE 昨日（29 日）宣布， TRAE Agent Team 现已支持本地运行。 可直接访问本地文件与工具，支持连接多台设备，云端与本地按需协同。 TRAE 此前上线了 Agent Team，支持用户根据具体工作场景创建多角色 AI 团队。在该协作模式下，用户保留目标设定与决策判断的职责，而团队助理则承担拆解任务并协调多个 Agent 共同执行的工作。 无需将项目上传至 GitHub， Agent Team 就能直接读写本地代码、文档，使用本机已有的开发环境和工具 。 IT之家注：将 TRAE 更新至最新版本，切换到 Agent Team，点击右侧「电脑」Tab，即可查看已连接的本地设备。新创建的团队和已有团队均已支持本地运行。 如果用户平时使用不止一台电脑，现在可以",
+   "collected": "2026-12-31",
+   "tkey": "013eb1160426",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/050.htm",
+    "pageTitle": "字节 TRAE Agent Team 官宣支持本地运行：直接访问本地文件、工具，可连接多台电脑 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:42+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "壹号掌机 OneXPlayer 3 EVA 初号机联名版预售：英特尔 G3 Extreme 处理器、32GB+2TB 存储，首发 12999 元",
+   "link": "https://www.ithome.com/1/050/049.htm",
+   "published": "Wed, 30 Dec 2026 14:33:15 GMT",
+   "summary": "IT之家 12 月 30 日消息，OneXPlayer 3 EVA 初号机联名限量版已于昨晚上架京东开启预售，仅有 32GB 内存 + 2TB 硬盘版本，定价为 12999 元。 京东 OneXPlayer 3 EVA 初号机联名限量版 8.8 英寸 OLED 原生横屏 win 游戏掌机 三合一笔记本游戏机掌机 OneXPlayer 3 G3e EVA 限量版 32GB+2TB 12999 元 直达链接 该机采用 EVA 初号机经典紫绿橙配色，机身表面印有初号机线稿图案，可拆卸手柄、背部支架、磁吸键盘均完成主题定制，整体视觉辨识度拉满。 该机采用模块化磁吸配件系统，支持掌机、平板、笔记本三种形态无缝切换：装上分体手柄即可畅玩 3A 大作；卸下手柄变身 779g 随身平板；吸附专属磁吸键盘后成为便携轻薄笔记本。 ",
+   "collected": "2026-12-31",
+   "tkey": "5cf38223607e",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/049.htm",
+    "pageTitle": "壹号掌机 OneXPlayer 3 EVA 初号机联名版预售：英特尔 G3 Extreme 处理器、32GB+2TB 存储，首发 12999 元 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:41+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "欧洲市场复苏抵消中美下滑，特斯拉有望三年来首次实现年度交付量增长",
+   "link": "https://www.ithome.com/1/050/046.htm",
+   "published": "Wed, 30 Dec 2026 14:14:00 GMT",
+   "summary": "IT之家 12 月 30 日消息，据路透社 12 月 30 日报道，尽管埃隆・马斯克（Elon Musk）在 2026 年淡化了汽车业务、将重心转向自动驾驶汽车和人形机器人，但在欧洲市场复苏的推动下，特斯拉仍有望实现三年来首次年度交付量增长。 Visible Alpha 汇集的华尔街分析师一致预期显示，这家电动汽车制造商预计将在本周六（2027 年 1 月 2 日）公布第四季度交付量增长数据。 汽车业务仍贡献了特斯拉近四分之三的营收和约 70% 的毛利，为其 Robotaxi（无人驾驶出租车）、人形机器人以及储能业务的支出提供资金支撑。 不过，投资者当前更关注的仍是特斯拉能否完善支撑其 Robotaxi 服务和完全自动驾驶（FSD）软件的自动驾驶技术，并随后扩大 Cybercab 的生产规模。特斯拉也正寄望于监",
+   "collected": "2026-12-31",
+   "tkey": "218ec16b7d08",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/046.htm",
+    "pageTitle": "欧洲市场复苏抵消中美下滑，特斯拉有望三年来首次实现年度交付量增长 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:41+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "玛莎拉蒂两款新车被曝在中国、欧洲市场与尊界 S800 共享电池、电机及电子架构",
+   "link": "https://www.ithome.com/1/050/045.htm",
+   "published": "Wed, 30 Dec 2026 14:11:54 GMT",
+   "summary": "IT之家 12 月 30 日消息，当地时间 12 月 30 日，美国汽车媒体《Car and Driver》报道，根据规划，玛莎拉蒂下一代全尺寸 SUV Levante 将于 2028 年回归，全新一代总裁（Quattroporte）则将在两年后（2030 年）推出。 两款车型均基于改进后的 Alfieri 平台打造，但将在全球市场采取“双版本”策略： 与尊界 S800 共享电池、电机及电子架构的版本，将主要在中国、欧洲及部分出口市场销售； 北美市场则仅提供搭载 Nettuno 3.0 升 V6 发动机的混合动力版本，预计最大功率可达 550 马力。 ▲ 玛莎拉蒂 Levante 玛莎拉蒂首席产品官 Daniele Chiari 表示：“虽然外观造型完全一致，但内部构造却截然不同。例如，车辆将配备两套独立的软件",
+   "collected": "2026-12-31",
+   "tkey": "609f9f59db0e",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/045.htm",
+    "pageTitle": "玛莎拉蒂两款新车被曝在中国、欧洲市场与尊界 S800 共享电池、电机及电子架构 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:42+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "不用折腾 Home Assistant：飞牛 NAS 新支持小米米家设备接入苹果家庭，实现 iPhone 原生控制",
+   "link": "https://www.ithome.com/1/050/033.htm",
+   "published": "Wed, 30 Dec 2026 13:45:44 GMT",
+   "summary": "IT之家 12 月 30 日消息，飞牛 fnOS 官方宣布，飞牛应用生态开发者最新为飞牛 NAS 开发了“家联 HomeLink ”应用，不用折腾 Home Assistant， 可以将受支持的米家智能设备接入苹果家庭 。在完成设置后，用户就能在 iPhone 的家庭 App 中查看控制设备，使用 Siri 唤醒。 IT之家附操作流程如下： 在飞牛 NAS 的应用中心找到并安装「家联 HomeLink」。 安装完成后打开应用， 点击「添加设备」，选择「小米米家」 。 使用米家 App 扫码登录。登录成功后，账号下的设备会同步到家联。 首次配对时，需确保 iPhone、飞牛 NAS 和相关设备处于同一局域网 。 IT之家从飞牛官方了解到，该功能不仅限于米家生态， 还支持接入美的、海尔、海信、易微联、老板电器等品牌",
+   "collected": "2026-12-31",
+   "tkey": "39aa02596cb9",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/033.htm",
+    "pageTitle": "不用折腾 Home Assistant：飞牛 NAS 新支持小米米家设备接入苹果家庭，实现 iPhone 原生控制 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:41+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "手机国补退出后地方接力：武汉“光谷钜惠”仍覆盖手机 3C 与智能家居，每件 15% 最高 500 元",
+   "link": "https://www.ithome.com/1/050/032.htm",
+   "published": "Wed, 30 Dec 2026 13:42:47 GMT",
+   "summary": "IT之家 12 月 30 日消息，根据国家发改委、财政部 12 月 28 日联合印发的通知，手机、冰箱、电视等品类退出全国统一补贴范围，中央资金转向新能源车、燃气安全改造、适老化改造等更具针对性的方向。在此背景下，地方消费券开始承接部分品类的补贴功能。 有网友发现，武汉东湖高新区商务外事局早在 12 月 18 日就印发通知，公布了 2027 年“光谷钜惠”线上零售消费券方案。 2027 年“光谷钜惠”仍会对 3C 数码品类按产品实际销售价格不超过 15% 给予补贴，每件补贴上限 500 元，每位消费者每类产品可补贴 1 件，活动时间为 2027 年 1 月至 6 月，总预算不超过 1 亿元。 政府补贴大类 政府补贴类目 补贴标准 3C 数码 手机、平板电脑（含学习机）、智能手表手环 每位消费者每类产品可补贴 1",
+   "collected": "2026-12-31",
+   "tkey": "e5da4e8c4d53",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/032.htm",
+    "pageTitle": "手机国补退出后地方接力：武汉“光谷钜惠”仍覆盖手机 3C 与智能家居，每件 15% 最高 500 元 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:41+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "苹果转向自研基带 + 安卓市场疲软，分析师预测高通 2026 年手机芯片业务双重承压",
+   "link": "https://www.ithome.com/1/050/030.htm",
+   "published": "Wed, 30 Dec 2026 13:33:38 GMT",
+   "summary": "IT之家 12 月 30 日消息，高通的手机芯片业务正面临来自苹果和安卓市场的双重压力。 SemiAnalysis 分析师斯拉万 · 昆多贾拉（Sravan Kundojjala）昨日在 X 平台发文称，预计高通 2026 年面向安卓智能手机的处理器收入将下降 24%，来自苹果业务（主要是基带）的收入也将下降 21%，他形容这一局面为“双重打击”。 苹果此前已推出自研 C2 芯片，而 2026 年秋季发布的 iPhone 产品中，仅美国市场销售的 iPhone 18 Pro Max 仍采用高通基带。昆多贾拉预计，随着苹果进一步完成基带芯片自主替代，高通 2027 年来自苹果的业务收入还将继续大幅下降。 据《Digital Trends》数据，高通 2025 年来自苹果的收入约为 60 亿美元 （IT之家注：现汇",
+   "collected": "2026-12-31",
+   "tkey": "ff99b6065c22",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/030.htm",
+    "pageTitle": "苹果转向自研基带 + 安卓市场疲软，分析师预测高通 2026 年手机芯片业务双重承压 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:41+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "微软 AI 掌舵者苏莱曼预测超级智能有望在 2027 年底前出现、明年有超 10 万台人形机器人出货，大多数在中国制造",
+   "link": "https://www.ithome.com/1/050/027.htm",
+   "published": "Wed, 30 Dec 2026 13:14:12 GMT",
+   "summary": "IT之家 12 月 30 日消息，微软 AI 负责人穆斯塔法 · 苏莱曼（Mustafa Suleyman）今日发文，阐述了他对于 2027 年人工智能发展的 15 项预测。 他认为未来一年 AI 领域可能迎来重大变化。苏莱曼预计，递归自我改进（RSI）有望推动 AI 智能水平快速跃升，超级智能很有可能在 2027 年底前达到远超人类的水平。 苏莱曼表示，AI 研究人员正面临越来越大的压力，需要将人类从 AI 自我改进的研发循环中移除。 他认为，率先实现这一目标的企业将迅速拉开与竞争对手的差距 ，但这一趋势也存在很大风险，需要对自主递归自我改进进行监管，并推动业界实现协调一致的研发减速。 在模型发展方面， 苏莱曼预计，开放权重模型与闭源前沿模型之间的差距可能进一步扩大 。他认为，头部 AI 实验室将加强对模型蒸",
+   "collected": "2026-12-31",
+   "tkey": "1e7b427b420e",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/027.htm",
+    "pageTitle": "微软 AI 掌舵者苏莱曼预测超级智能有望在 2027 年底前出现、明年有超 10 万台人形机器人出货，大多数在中国制造 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:41+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "消息称三星向苹果提出移动 DRAM 涨价约 30%，对方已接受",
+   "link": "https://www.ithome.com/1/050/025.htm",
+   "published": "Wed, 30 Dec 2026 13:10:28 GMT",
+   "summary": "IT之家 12 月 30 日消息，据《首尔经济日报》（서울경제）韩国时间 12 月 30 日报道，智能手机所搭载的存储芯片价格走势正出现明显分化。 预测显示，明年（2027 年）第一季度移动 DRAM 固定交易价将环比大涨最高 21%，而同期用于智能手机的 NAND 闪存产品 UFS 固定交易价却将下跌 8%。 分析指出，存储厂商将产能集中投向人工智能（AI）服务器用的高附加值 DRAM，导致移动 DRAM 供应趋紧；相比之下，NAND 闪存则面临终端需求低迷与库存压力的双重夹击，价格下行压力持续加大。 根据 IT 市场调研机构群智咨询（Sigmaintell）30 日发布的数据，预计明年第一季度移动低功耗内存 LPDDR4X 4GB 与 LPDDR5X 12GB 的固定交易价，将分别较上一季度上涨 21% 和",
+   "collected": "2026-12-31",
+   "tkey": "e038af3322ef",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/025.htm",
+    "pageTitle": "消息称三星向苹果提出移动 DRAM 涨价约 30%，对方已接受 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:41+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "京东外卖坚决拥护《外卖平台补贴行为规范十条》：抵制“内卷式”竞争，保障商户与骑手权益",
+   "link": "https://www.ithome.com/1/050/023.htm",
+   "published": "Wed, 30 Dec 2026 12:58:50 GMT",
+   "summary": "IT之家 12 月 30 日消息，京东外卖今晚发布声明称，全面拥护市场监管总局制定出台的《外卖平台补贴行为规范十条》，表示将认真贯彻落实，并按照规定内容对照自查。 京东外卖表示，深刻认同以遏制行业非理性竞争维护市场公平秩序的举措，切实保障消费者、平台内经营者及骑手合法权益。京东外卖称，将自觉抵制“内卷式”竞争，把重心聚焦于产品品质、服务质量、履约效率与技术创新。 公司提出，希望实现消费者体验升级、商户经营增效和骑手职业保障与尊严提升的多方共赢，并携手各界推动外卖行业形成高质量、可持续发展生态。 IT之家附外卖平台补贴行为规范十条如下： 一、外卖平台开展补贴活动应当坚持公平、合理、无歧视原则，确保公平对待平台内经营者、外卖骑手、消费者等各方主体。 二、外卖平台应当通过提升服务水平、提高产品质量开展良性竞争，不得通",
+   "collected": "2026-12-31",
+   "tkey": "59bcd38e51af",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/023.htm",
+    "pageTitle": "京东外卖坚决拥护《外卖平台补贴行为规范十条》：抵制“内卷式”竞争，保障商户与骑手权益 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:42+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "马斯克又“画饼”？承诺年内推出的 AI 版《奥德赛》悬了",
+   "link": "https://www.ithome.com/1/050/019.htm",
+   "published": "Wed, 30 Dec 2026 12:53:14 GMT",
+   "summary": "IT之家 12 月 30 日消息，据《商业内幕》（Business Insider）今日报道，埃隆・马斯克（Elon Musk）今年 7 月曾放话称，Grok Imagine 将打造一部完整的《奥德赛》AI 改编作品，但如今距离他自定的年底期限仅剩约一天，外界纷纷质疑这部作品究竟身在何处。 随着年底期限日益临近，不少 X 平台用户开始频频催更马斯克。有用户留言称“时间不多了”，也有人直接发问：“有进展了吗？”甚至还有部分网友配上了 2020 年 CNBC 的一篇报道截图 —— 当时马斯克称自己“高度自信”，SpaceX 将在“约六年后”把人类送上火星。 Grok Imagine 已于 10 月 23 日在 X 平台发布了一段时长 7 分钟的剧集片段；尽管马斯克最初宣称这将是一部电影，但该帖将其描述为系列剧集的第",
+   "collected": "2026-12-31",
+   "tkey": "e95973df192d",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/019.htm",
+    "pageTitle": "马斯克又“画饼”？承诺年内推出的 AI 版《奥德赛》悬了 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:42+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "淘宝闪购坚决拥护《外卖平台补贴行为规范十条》：逐条对照、逐项落实，自觉抵制“内卷式”竞争",
+   "link": "https://www.ithome.com/1/050/018.htm",
+   "published": "Wed, 30 Dec 2026 12:52:51 GMT",
+   "summary": "IT之家 12 月 30 日消息，淘宝闪购今晚发布声明称，坚决拥护市场监管总局出台的《外卖平台补贴行为规范十条》，将逐条对照、逐项落实，自觉抵制“内卷式”竞争，并持续提升自身能力。 淘宝闪购表示，在市场监管总局及地方各级市场监管部门指导下，外卖行业竞争秩序和发展态势不断向好。淘宝闪购还称，愿与同行、商家和骑手共同推动行业高质量发展。 《外卖平台补贴行为规范十条》为市场监管总局针对外卖平台补贴行为出台的规范性文件。淘宝闪购在声明中表示，下一步将聚焦商家经营能力提升、骑手权益保障和消费体验改善。 IT之家附外卖平台补贴行为规范十条如下： 一、外卖平台开展补贴活动应当坚持公平、合理、无歧视原则，确保公平对待平台内经营者、外卖骑手、消费者等各方主体。 二、外卖平台应当通过提升服务水平、提高产品质量开展良性竞争，不得通过",
+   "collected": "2026-12-31",
+   "tkey": "957cd3c4b3d4",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/018.htm",
+    "pageTitle": "淘宝闪购坚决拥护《外卖平台补贴行为规范十条》：逐条对照、逐项落实，自觉抵制“内卷式”竞争 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:42+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "OpenAI 押注的 1X NEO 机器人终于交付，但首批用户仅限团队亲友",
+   "link": "https://www.ithome.com/1/050/017.htm",
+   "published": "Wed, 30 Dec 2026 12:47:40 GMT",
+   "summary": "IT之家 12 月 30 日消息，获得 OpenAI 投资的人形机器人初创公司 1X 已开始交付其家用机器人 NEO，不过首批用户并非普通消费者，而是公司团队成员的亲友。 1X CEO 贝恩特 · 伯尔尼希（Bernt Børnich）当地时间 12 月 29 日发布年终公开信，宣布公司已于本月启动首批交付，产品仍处于早期阶段，暂时只向有限用户开放。 1X NEO 此前以 2 万美元 （IT之家注：现汇率约合 13.4 万元人民币） 的价格开放预订，消费者也可以选择每月支付 499 美元 （现汇率约合 3,334 元人民币） 订阅使用。 根据 1X 公布的信息，产品开放预订后的前 5 天内，预订人数就超过 1 万人。不过，距离开放预订一年多后，首批机器人才正式交付。 伯尔尼希在公开信中回应了消费者一直关注的问题",
+   "collected": "2026-12-31",
+   "tkey": "4a6498b764a3",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/017.htm",
+    "pageTitle": "OpenAI 押注的 1X NEO 机器人终于交付，但首批用户仅限团队亲友 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:42+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "男子凌晨落水京杭大运河，苏州民警用“水上机器人”成功施救",
+   "link": "https://www.ithome.com/1/050/014.htm",
+   "published": "Wed, 30 Dec 2026 12:37:29 GMT",
+   "summary": "IT之家 12 月 30 日消息，据央视新闻今日报道，12 月 15 日在江苏苏州京杭大运河的运河大桥南侧，一名男子凌晨落水后被水流冲至河道中央。开发区派出所民警李昊泽带领辅警赶赴现场，协调过往船只避让，并启动水上救援机器人施救。 事发于凌晨 1 时 50 分左右，群众报警称男子漂浮在水面上大声呼救。当时男子位于河道中央，随水流不断飘远，附近有船只来往，常规救生船无法第一时间靠近。 民警在桥边持续喊话，鼓励男子保持体力、稳住身体。水上机器人入水后，民警紧盯水面，指挥桥下特勤队员调整方向，引导男子伸手抓住机器人并慢慢趴稳。 确认男子身体稳定后，特勤队员操控机器人返回岸边。民警会同消防救援人员合力将男子拉上岸。因浸泡时间较长存在失温风险，民警联系 120 将其送医检查，男子身体并无大碍。 据警方介绍，该机器人名为“",
+   "collected": "2026-12-31",
+   "tkey": "feefcbbfee48",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/014.htm",
+    "pageTitle": "男子凌晨落水京杭大运河，苏州民警用“水上机器人”成功施救 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:42+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "美团：坚决落实《外卖平台补贴行为规范十条》，自觉抵制“内卷式”竞争",
+   "link": "https://www.ithome.com/1/050/013.htm",
+   "published": "Wed, 30 Dec 2026 12:27:23 GMT",
+   "summary": "IT之家 12 月 30 日消息，国家市场监督管理总局今晚发布《外卖平台补贴行为规范十条》。 美团官方随后发文，称坚决拥护，将认真对照自查、积极落实，确保各项规范落地见效， 自觉抵制“内卷式”竞争 ，维护良好的行业竞争秩序。 我们深切感受到，在市场监管总局和各级监管部门的引导下，外卖行业竞争逐步回归理性，行业生态持续改善。《外卖平台补贴行为规范十条》进一步明确了补贴行为的合规边界，划出了红线和底线，为行业长期规范、健康发展提供了重要指引。美团将严格对照各项要求，与行业各平台、商户一道，切实履行主体责任，推动外卖行业转向拼品质、拼服务的良性竞争，促进多方共赢。 IT之家附外卖平台补贴行为规范十条如下： 一、外卖平台开展补贴活动应当坚持公平、合理、无歧视原则，确保公平对待平台内经营者、外卖骑手、消费者等各方主体。 ",
+   "collected": "2026-12-31",
+   "tkey": "33ac61581fab",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/013.htm",
+    "pageTitle": "美团：坚决落实《外卖平台补贴行为规范十条》，自觉抵制“内卷式”竞争 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:42+00:00"
+   }
+  },
+  {
+   "source": "Hacker News · Agent",
+   "title": "Laid-off developers are using AI agents to clone Salesforce, Jira, and Auth0",
+   "link": "https://darklight1.substack.com/p/the-peoples-web-clawing-back-the",
+   "published": "2026-12-30T18:15:16Z",
+   "summary": "3 points · 0 comments ·",
+   "collected": "2026-12-31",
+   "tkey": "481b010a131a",
+   "verify": {
+    "ok": true,
+    "status": 403,
+    "finalUrl": "https://darklight1.substack.com/p/the-peoples-web-clawing-back-the",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-30T18:45:42+00:00"
+   }
+  },
+  {
+   "source": "Hacker News · Claude",
+   "title": "Chinese Firms Adopt 'No Claude' License to Lock Out Anthropic",
+   "link": "https://aiweekly.co/alerts/chinese-firms-adopt-no-claude-license-to-lock-out-anthropic",
+   "published": "2026-12-30T13:42:49Z",
+   "summary": "6 points · 0 comments ·",
+   "collected": "2026-12-31",
+   "tkey": "19a4c12ee84b",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://aiweekly.co/alerts/chinese-firms-adopt-no-claude-license-to-lock-out-anthropic",
+    "pageTitle": "Chinese Firms Adopt 'No Claude' License to Lock Out Anthropic | AI Weekly",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-30T18:45:42+00:00"
+   }
   }
  ],
  "sources": {
-  "The Verge · AI": {
-   "ok": 1
-  },
   "Product Hunt": {
+   "ok": 0
+  },
+  "The Verge · AI": {
    "ok": 1
   },
   "TechCrunch": {
    "ok": 0
   },
-  "Sifted": {
-   "ok": 0
-  },
-  "ReadWrite": {
-   "ok": 0
-  },
   "Wired": {
    "ok": 0
   },
-  "OpenAI News": {
+  "Sifted": {
    "ok": 0
   },
   "DEV Community": {
@@ -7423,28 +8012,34 @@
   "Ars Technica": {
    "ok": 0
   },
-  "Techmeme": {
-   "ok": 4
-  },
-  "Hacker News · Agent": {
+  "OpenAI News": {
    "ok": 0
+  },
+  "ReadWrite": {
+   "ok": 0
+  },
+  "Techmeme": {
+   "ok": 2
+  },
+  "36氪": {
+   "ok": 1
+  },
+  "量子位": {
+   "ok": 0
+  },
+  "InfoQ 中国": {
+   "ok": 1
+  },
+  "Hacker News · Startup": {
+   "ok": 1
   },
   "Hacker News · Freelance": {
    "ok": 0
   },
-  "Hacker News · Revenue": {
-   "ok": 0
-  },
-  "Hacker News · Startup": {
-   "ok": 0
-  },
-  "InfoQ 中国": {
-   "ok": 3
-  },
-  "量子位": {
-   "ok": 4
-  },
   "Solidot": {
+   "ok": 0
+  },
+  "OSCHINA": {
    "ok": 0
   },
   "Hacker News · Show HN": {
@@ -7454,23 +8049,23 @@
    "ok": 0
   },
   "IT之家": {
-   "ok": 29
+   "ok": 19
   },
-  "Hacker News · Claude": {
-   "ok": 1
+  "爱范儿": {
+   "ok": 0
   },
   "雷锋网": {
    "ok": 0,
    "err": "HTTP Error 403: Forbidden"
   },
-  "爱范儿": {
+  "Hacker News · Agent": {
+   "ok": 1
+  },
+  "Hacker News · Claude": {
+   "ok": 1
+  },
+  "Hacker News · Revenue": {
    "ok": 0
-  },
-  "36氪": {
-   "ok": 4
-  },
-  "OSCHINA": {
-   "ok": 7
   }
  },
  "errors": [
