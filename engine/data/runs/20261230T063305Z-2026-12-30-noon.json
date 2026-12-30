@@ -1,0 +1,171 @@
+{
+ "runId": "20261230T063305Z-2026-12-30-noon",
+ "date": "2026-12-30",
+ "slot": "noon",
+ "trigger": "github-actions",
+ "startedAt": "2026-12-30T06:33:05+00:00",
+ "model": "gpt-6.3-astra",
+ "steps": [
+  {
+   "step": "collect",
+   "ok": true,
+   "seconds": 5.8,
+   "pool": 373,
+   "failedSources": 1
+  },
+  {
+   "step": "verify",
+   "ok": true,
+   "seconds": 24.9,
+   "reachable": 370
+  },
+  {
+   "step": "compose",
+   "ok": true,
+   "seconds": 160.5,
+   "items": 10,
+   "target": 10,
+   "shortfall": 0
+  },
+  {
+   "step": "build",
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "step": "acceptance",
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "step": "notify",
+   "ok": true,
+   "seconds": 0.3
+  }
+ ],
+ "status": "ok",
+ "clues": 332,
+ "items": [
+  {
+   "id": "noon-01",
+   "title": "个人内容团队可借比亚迪智驾升级承接门店车主答疑包",
+   "score": 9.2,
+   "cat": "需求信号",
+   "source": "雷锋网",
+   "url": "https://www.leiphone.com/category/transportation/NjkgTkkk8Ne1EHAL.html"
+  },
+  {
+   "id": "noon-02",
+   "title": "个人电商服务商可借鼠标预订窗口接智能调参导购单",
+   "score": 8.9,
+   "cat": "玩法拆解",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/048/668.htm"
+  },
+  {
+   "id": "noon-03",
+   "title": "数据分析自由职业者可接科研团队人工智能数据核对单",
+   "score": 8.5,
+   "cat": "风险提示",
+   "source": "爱范儿",
+   "url": "https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": "noon-04",
+   "title": "技术顾问可为算力服务商承接大模型客户售前方案整理单",
+   "score": 8.1,
+   "cat": "需求信号",
+   "source": "36氪",
+   "url": "https://36kr.com/newsflashes/4131870626670339?f=rss"
+  },
+  {
+   "id": "noon-05",
+   "title": "拼多多缩短自动收货周期，个人可接商家回款自动化改造单",
+   "score": 9.2,
+   "cat": "平台规则",
+   "source": "雷锋网",
+   "url": "https://www.leiphone.com/category/industrynews/Ax9iapliJjP5znHj.html"
+  },
+  {
+   "id": "noon-06",
+   "title": "互联网人工智能人才转向制造业，个人可接跨行业求职改造单",
+   "score": 8.7,
+   "cat": "需求信号",
+   "source": "雷锋网",
+   "url": "https://www.leiphone.com/category/industrynews/kTsYhQrz1imCytVT.html"
+  },
+  {
+   "id": "noon-07",
+   "title": "餐饮后厨引入人工智能监管，小团队可接视频系统验收单",
+   "score": 8.4,
+   "cat": "需求信号",
+   "source": "雷锋网",
+   "url": "https://www.leiphone.com/category/industrynews/nIbYFG9t4LrZUIyb.html"
+  },
+  {
+   "id": "noon-08",
+   "title": "人工智能博士生集中分享研究成果，个人可接论文传播制作单",
+   "score": 8.1,
+   "cat": "玩法拆解",
+   "source": "雷锋网",
+   "url": "https://www.leiphone.com/category/academic/iEsg4GVd4Y5ude55.html"
+  },
+  {
+   "id": "noon-09",
+   "title": "个人开发者可用蚂蚁开源编程智能体接企业脚本改造订单",
+   "score": 8.5,
+   "cat": "工具新品",
+   "source": "雷锋网",
+   "url": "https://www.leiphone.com/category/industrynews/HZTaDf9kV2fcxJ1u.html"
+  },
+  {
+   "id": "noon-10",
+   "title": "科技内容编辑可向人工智能大会参会团队接演讲拆稿订单",
+   "score": 7.8,
+   "cat": "需求信号",
+   "source": "雷锋网",
+   "url": "https://www.leiphone.com/category/industrynews/LHlvHsRV5l6MYiGX.html"
+  }
+ ],
+ "publish": {
+  "ok": true,
+  "skipped": true
+ },
+ "acceptance": {
+  "local": [
+   {
+    "check": "archive_batch",
+    "ok": true,
+    "items": 10
+   },
+   {
+    "check": "archive_index",
+    "ok": true,
+    "count": 20
+   },
+   {
+    "check": "search_index",
+    "ok": true,
+    "indexed": 10
+   },
+   {
+    "check": "no_future_batch",
+    "ok": true,
+    "future": []
+   }
+  ],
+  "live": null,
+  "ok": true
+ },
+ "notify": {
+  "ok": true,
+  "key": "2026-12-30-noon",
+  "digest": "data/db/digest/2026-12-30-noon.md",
+  "sent": [
+   "ntfy"
+  ],
+  "failed": {}
+ },
+ "finishedAt": "2026-12-30T06:36:17+00:00",
+ "seconds": 191.5
+}

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>个人开发者可用蚂蚁开源编程智能体接企业脚本改造订单 · AI营情报</title>
+<meta name="description" content="从重复整理表格的小需求切入，按可运行的自动化脚本收费。">
+<link rel="canonical" href="https://shiming-ai.github.io/crazy-friday/i/2026-12-30-noon-09.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crazy Friday · AI营">
+<meta property="og:title" content="个人开发者可用蚂蚁开源编程智能体接企业脚本改造订单">
+<meta property="og:description" content="从重复整理表格的小需求切入，按可运行的自动化脚本收费。">
+<meta property="og:url" content="https://shiming-ai.github.io/crazy-friday/i/2026-12-30-noon-09.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../friday.svg">
+<link rel="alternate" type="application/rss+xml" title="AI营每日情报" href="../feed.xml">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8bf3c1;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
+.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em}
+.top .brand img{width:26px;height:24px}
+.top .back{font-size:13px;color:#a8c4b9;padding:8px 0}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:#84a89b;font-size:12.5px;letter-spacing:.02em}
+.crumb b{color:#8bf3c1;font-weight:600}
+h1{font-size:clamp(25px,4.4vw,36px);line-height:1.24;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:17px;line-height:1.65;color:#cfe0d8;margin:0 0 6px}
+.source{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;font-size:13px;color:#8bf3c1;word-break:break-all}
+.sec{margin-top:22px;padding-top:18px;border-top:1px solid #182520}
+.sec h2{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#79d7ae;margin:0 0 7px}
+.sec p{margin:0;font-size:16px;line-height:1.78;color:#d3e0d9}
+.sec.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sec.two>div+div{padding-left:18px;border-left:1px solid #182520}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.clean li{font-size:15.5px;line-height:1.65;color:#d3e0d9}
+ul.tools li b{color:#fff;font-weight:650}
+ul.tools code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8fd8b8;background:#0b1310;border:1px solid #1d2f28;padding:2px 6px;border-radius:6px;margin:0 4px;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid #22362e;border-radius:999px;background:#0b1310;color:#c1e3d5}
+ol.steps{margin:0;padding-left:21px}
+ol.steps li{font-size:16px;line-height:1.75;color:#d3e0d9;margin:6px 0;padding-left:3px}
+ol.steps li::marker{color:#7fd9b0;font-weight:700}
+.score{margin-top:24px;padding:14px 16px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;color:#93aba1;font-size:12.5px;line-height:1.65}
+.score b{color:#8bf3c1}
+.pager{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;min-width:0;display:block;padding:13px 15px;border:1px solid #1f302a;border-radius:14px;background:#0b1210;color:#d7e7df;font-size:13.5px;line-height:1.5}
+.pager a small{display:block;color:#7f9a8f;font-size:11.5px;margin-bottom:3px;letter-spacing:.04em}
+.pager a:hover{border-color:#356453;text-decoration:none}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;padding:18px;border:1px solid #1f3a30;border-radius:16px;background:linear-gradient(140deg,#0e1a16,#0a100e)}
+.cta b{display:block;font-size:16px;color:#f2faf6}
+.cta span{font-size:13px;color:#9bb5aa}
+.cta a{flex:none;padding:11px 15px;border-radius:11px;background:#8bf0be;color:#06130d;font-weight:700;font-size:14px}
+.cta a:hover{text-decoration:none;background:#a6ffd2}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:640px){
+  main{padding:20px 15px 44px}
+  .lead{font-size:16px}
+  .sec p,ol.steps li{font-size:15.5px}
+  .sec.two{grid-template-columns:1fr;gap:14px}
+  .sec.two>div+div{padding-left:0;border-left:0;border-top:1px solid #182520;padding-top:14px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "个人开发者可用蚂蚁开源编程智能体接企业脚本改造订单", "description": "从重复整理表格的小需求切入，按可运行的自动化脚本收费。", "datePublished": "2026-12-30T14:36:16+08:00", "dateModified": "2026-12-30T14:36:16+08:00", "inLanguage": "zh-CN", "articleSection": "工具新品", "author": {"@type": "Organization", "name": "Crazy Friday · AI营"}, "publisher": {"@type": "Organization", "name": "Crazy Friday"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://shiming-ai.github.io/crazy-friday/i/2026-12-30-noon-09.html"}, "isPartOf": {"@type": "WebSite", "name": "Crazy Friday · AI营", "url": "https://shiming-ai.github.io/crazy-friday/"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><img src="../friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="../index.html?date=2026-12-30&amp;slot=noon#studio26">← 回到 AI 营情报</a>
+</header>
+<main>
+<article>
+  <div class="crumb"><span>12.30 午报 12:30</span><span>·</span><b>工具新品</b><span>·</span><span>AI营评分 8.5</span></div>
+  <h1>个人开发者可用蚂蚁开源编程智能体接企业脚本改造订单</h1>
+  <p class="lead">从重复整理表格的小需求切入，按可运行的自动化脚本收费。</p>
+  <div class="sec"><h2>发生了什么</h2><p>12月26日，蚂蚁百灵正式发布并开源Ling-3.3-flash，同时开源终端编程智能体Ling-Harness。12月28日，雷锋网报道，该模型支持100万Token上下文，较上一代任务平均输出Token消耗减少27%。</p><a class="source" href="https://www.leiphone.com/category/industrynews/HZTaDf9kV2fcxJ1u.html" target="_blank" rel="noopener noreferrer">雷锋网 · Mon, 28 Dec 2026 · 查看原始来源 ↗</a></div>
+  <div class="sec"><h2>信息差与商业价值</h2><p>开源模型本身不是收费点。可以把编程智能体用于编写和修改业务脚本，将客户口述的操作流程变成能重复运行的工具。先接固定格式的表格合并、字段清洗订单，比直接承诺搭建企业智能体更容易明确验收标准。</p></div>
+  <div class="sec"><h2>目标客户与真实需求</h2><p>需要反复合并订单表、整理商品资料或汇总业务报表的小型电商团队。优先寻找能够提供脱敏样表、处理规则明确，但没有专职开发人员的负责人，向其出售可重复使用的处理脚本。</p></div>
+  <div class="sec"><h2>工具与入口</h2><ul class="clean tools"><li><b>Ling-3.3-flash</b> <code>平台内搜索：蚂蚁百灵 Ling-3.3-flash</code> — 在具备可用推理环境的前提下，分析表格处理规则并生成脚本。</li><li><b>Ling-Harness</b> <code>平台内搜索：Ling-Harness</code> — 辅助编写、修改脚本并处理测试反馈。</li><li><b>OSCHINA</b> <code>站内搜索：表格处理、数据清洗、自动化脚本</code> — 寻找相关技术讨论，发布脱敏演示和服务说明。</li></ul></div>
+  <div class="sec two"><div><h2>启动成本</h2><p>已有电脑及可用模型推理环境时，新增现金预算可按0元试做；否则先核实推理费用，不建议为首单自行部署完整模型。</p></div><div><h2>上手时间</h2><p>预计半天完成样表演示，实际交付时间按规则复杂度另定。 · 进阶</p></div></div>
+  <div class="sec"><h2>可测试的收费方式</h2><p>建议试报价399元/单，包含1个固定格式表格处理脚本、输入输出样例、操作说明及1次规则修改；新增数据格式单独报价。</p></div>
+  <div class="sec"><h2>获客渠道</h2><ul class="chips"><li>OSCHINA：搜索“表格合并”“数据清洗”，针对公开求助发布可运行的处理示例。</li><li>微信公众号：搜索“电商运营”“订单管理”，向提供公开商务联系方式的运营团队发送脱敏样表演示。</li></ul></div>
+  <div class="sec"><h2>今天就能做</h2><ol class="steps"><li>列出一种具体任务，例如将多份同格式订单表合并并按订单编号去重，30分钟内制作虚构测试数据。</li><li>核实Ling-Harness的运行要求及模型接入成本，确认现有环境能否支持试做。</li><li>生成处理脚本，分别用正常数据、重复订单和缺失字段测试，人工核对输出。</li><li>制作处理前后对照图，标注支持的输入格式、异常处理方式和试单报价。</li><li>联系有相关需求的运营负责人，索取脱敏样表，确认验收规则后再收取定金。</li></ol></div>
+  <div class="sec"><h2>风险与验证</h2><p>风险：开源不等于免费推理，模型规模可能抬高部署成本，脚本错误还可能造成订单数据遗漏。最小验证方法：先用虚构样表跑通完整流程，核算实际推理成本，再请意向客户提供脱敏样表核对结果，不直接操作客户生产数据。</p></div>
+  <div class="sec"><h2>关键数据</h2><p>模型总参数560B、激活参数25B，支持100万Token上下文；任务平均输出Token消耗较上一代减少27%。</p></div>
+  <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
+  <div class="pager"><a href="2026-12-30-noon-10.html"><small>← 上一条</small>科技内容编辑可向人工智能大会参会团队接演讲拆稿订单</a><a href="2026-12-30-noon-08.html"><small>下一条 →</small>人工智能博士生集中分享研究成果，个人可接论文传播制作单</a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../subscribe.html?from=item&amp;ref=2026-12-30-noon-09">开通年度订阅 ¥299/年 →</a></div>
+</article>
+<footer>
+  <span>© Crazy Friday · AI 营每日商业情报</span>
+  <a href="../index.html?from=item&amp;ref=2026-12-30-noon-09#contact43">联系时铭 →</a>
+</footer>
+</main>
+</body>
+</html>
