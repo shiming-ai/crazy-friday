@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>个人用免费新闻雷达搭建行业情报站向垂直客户收订阅费 · AI营情报</title>
+<meta name="description" content="把通用AI新闻筛选工作流，改造成客户愿意订阅的行业监测服务。">
+<link rel="canonical" href="https://shiming-ai.github.io/crazy-friday/i/2026-12-30-pm-09.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crazy Friday · AI营">
+<meta property="og:title" content="个人用免费新闻雷达搭建行业情报站向垂直客户收订阅费">
+<meta property="og:description" content="把通用AI新闻筛选工作流，改造成客户愿意订阅的行业监测服务。">
+<meta property="og:url" content="https://shiming-ai.github.io/crazy-friday/i/2026-12-30-pm-09.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../friday.svg">
+<link rel="alternate" type="application/rss+xml" title="AI营每日情报" href="../feed.xml">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8bf3c1;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
+.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em}
+.top .brand img{width:26px;height:24px}
+.top .back{font-size:13px;color:#a8c4b9;padding:8px 0}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:#84a89b;font-size:12.5px;letter-spacing:.02em}
+.crumb b{color:#8bf3c1;font-weight:600}
+h1{font-size:clamp(25px,4.4vw,36px);line-height:1.24;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:17px;line-height:1.65;color:#cfe0d8;margin:0 0 6px}
+.source{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;font-size:13px;color:#8bf3c1;word-break:break-all}
+.sec{margin-top:22px;padding-top:18px;border-top:1px solid #182520}
+.sec h2{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#79d7ae;margin:0 0 7px}
+.sec p{margin:0;font-size:16px;line-height:1.78;color:#d3e0d9}
+.sec.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sec.two>div+div{padding-left:18px;border-left:1px solid #182520}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.clean li{font-size:15.5px;line-height:1.65;color:#d3e0d9}
+ul.tools li b{color:#fff;font-weight:650}
+ul.tools code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8fd8b8;background:#0b1310;border:1px solid #1d2f28;padding:2px 6px;border-radius:6px;margin:0 4px;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid #22362e;border-radius:999px;background:#0b1310;color:#c1e3d5}
+ol.steps{margin:0;padding-left:21px}
+ol.steps li{font-size:16px;line-height:1.75;color:#d3e0d9;margin:6px 0;padding-left:3px}
+ol.steps li::marker{color:#7fd9b0;font-weight:700}
+.score{margin-top:24px;padding:14px 16px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;color:#93aba1;font-size:12.5px;line-height:1.65}
+.score b{color:#8bf3c1}
+.pager{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;min-width:0;display:block;padding:13px 15px;border:1px solid #1f302a;border-radius:14px;background:#0b1210;color:#d7e7df;font-size:13.5px;line-height:1.5}
+.pager a small{display:block;color:#7f9a8f;font-size:11.5px;margin-bottom:3px;letter-spacing:.04em}
+.pager a:hover{border-color:#356453;text-decoration:none}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;padding:18px;border:1px solid #1f3a30;border-radius:16px;background:linear-gradient(140deg,#0e1a16,#0a100e)}
+.cta b{display:block;font-size:16px;color:#f2faf6}
+.cta span{font-size:13px;color:#9bb5aa}
+.cta a{flex:none;padding:11px 15px;border-radius:11px;background:#8bf0be;color:#06130d;font-weight:700;font-size:14px}
+.cta a:hover{text-decoration:none;background:#a6ffd2}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:640px){
+  main{padding:20px 15px 44px}
+  .lead{font-size:16px}
+  .sec p,ol.steps li{font-size:15.5px}
+  .sec.two{grid-template-columns:1fr;gap:14px}
+  .sec.two>div+div{padding-left:0;border-left:0;border-top:1px solid #182520;padding-top:14px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "个人用免费新闻雷达搭建行业情报站向垂直客户收订阅费", "description": "把通用AI新闻筛选工作流，改造成客户愿意订阅的行业监测服务。", "datePublished": "2026-12-30T20:24:14+08:00", "dateModified": "2026-12-30T20:24:14+08:00", "inLanguage": "zh-CN", "articleSection": "玩法拆解", "author": {"@type": "Organization", "name": "Crazy Friday · AI营"}, "publisher": {"@type": "Organization", "name": "Crazy Friday"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://shiming-ai.github.io/crazy-friday/i/2026-12-30-pm-09.html"}, "isPartOf": {"@type": "WebSite", "name": "Crazy Friday · AI营", "url": "https://shiming-ai.github.io/crazy-friday/"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><img src="../friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="../index.html?date=2026-12-30&amp;slot=pm#studio26">← 回到 AI 营情报</a>
+</header>
+<main>
+<article>
+  <div class="crumb"><span>12.30 晚报 19:30</span><span>·</span><b>玩法拆解</b><span>·</span><span>AI营评分 9.1</span></div>
+  <h1>个人用免费新闻雷达搭建行业情报站向垂直客户收订阅费</h1>
+  <p class="lead">把通用AI新闻筛选工作流，改造成客户愿意订阅的行业监测服务。</p>
+  <div class="sec"><h2>发生了什么</h2><p>12月28日，DailyTechi在DEV Community发布Horizon AI News Radar搭建教程，介绍如何建立免费的AI新闻信息流，利用大语言模型处理日常网络资讯阅读工作，并指出现有AI新闻信息流存在噪声问题。</p><a class="source" href="https://dev.to/dailytechi/horizon-ai-news-radar-tutorial-build-your-own-free-ai-news-feed-1n1" target="_blank" rel="noopener noreferrer">DEV Community · Mon, 28 Dec 2026 · 查看原始来源 ↗</a></div>
+  <div class="sec"><h2>信息差与商业价值</h2><p>免费搭建信息流不等于客户能直接拿到决策依据。可以把筛选范围缩小到特定行业，将新闻加工成「发生了什么、影响谁、今天能做什么」的行动清单。收费点不是转载新闻，而是替客户完成筛选、核对和业务判断。</p></div>
+  <div class="sec"><h2>目标客户与真实需求</h2><p>缺少专职情报人员的AI工具创业团队、机器人行业销售团队和科技内容工作室。他们需要及时发现竞品更新、潜在客户和选题，但未必有时间逐条阅读行业资讯，可测试其为定向筛选和人工核验付费的意愿。</p></div>
+  <div class="sec"><h2>工具与入口</h2><ul class="clean tools"><li><b>Horizon AI News Radar</b> <code>DEV Community搜索 Horizon AI News Radar Tutorial</code> — 按照教程搭建AI新闻信息流，建立定向资讯筛选工作流。</li><li><b>DEV Community</b> <code>dev.to</code> — 搜索AI工具、Agent和自动化相关开发者文章，作为技术情报候选来源。</li><li><b>OSCHINA</b> <code>oschina.net</code> — 查找开源项目发布、版本更新和开发者生态动态，人工核对原始信息。</li></ul></div>
+  <div class="sec two"><div><h2>启动成本</h2><p>试跑预算0元，按教程的免费方案制作样刊；如后续使用付费模型或托管服务，另行核算。</p></div><div><h2>上手时间</h2><p>预计3小时完成首份样刊 · 入门</p></div></div>
+  <div class="sec"><h2>可测试的收费方式</h2><p>测试报价：个人订阅99元/月，每周交付3期垂直行业简报；团队定制699元/月，含5个指定监测主题、每周3期简报及每周1份商机清单。</p></div>
+  <div class="sec"><h2>获客渠道</h2><ul class="chips"><li>DEV Community：搜索AI Agent、AI Tools和Automation，向发布产品更新的独立开发者展示竞品监测样刊。</li><li>OSCHINA：搜索开源AI、模型部署和智能体，在相关项目讨论区发布行业动态整理样例，邀请维护者试阅。</li></ul></div>
+  <div class="sec"><h2>今天就能做</h2><ol class="steps"><li>选定一个细分方向，例如开源AI开发工具，30分钟内列出监测关键词、排除词和目标客户画像。</li><li>打开Horizon教程，按文中免费方案搭建信息流，先完成一轮资讯收集与筛选。</li><li>要求大语言模型按事件、受影响客户、潜在商机和原始出处整理候选内容，逐条人工核对。</li><li>制作一份包含5条情报的样刊，每条附原始链接和一项可立即执行的业务建议。</li><li>联系10名目标客户发送样刊，提供试阅并直接测试99元月费的接受度。</li></ol></div>
+  <div class="sec"><h2>风险与验证</h2><p>风险：客户可能认为公开新闻没有付费价值，模型也可能误读原文。最小验证方法：先人工复核样刊中的全部事实，向10名潜在客户试发，以至少获得1笔付费预订作为继续投入自动化的条件。</p></div>
+  <div class="sec"><h2>关键数据</h2><p>教程明确以搭建免费AI新闻信息流为主题，并展示了大语言模型在日常资讯阅读中的应用。</p></div>
+  <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
+  <div class="pager"><a href="2026-12-30-pm-10.html"><small>← 上一条</small>独立开发者核查开源音乐模型双重许可向音频团队收审查费</a><a href="2026-12-30-pm-08.html"><small>下一条 →</small>技术顾问用企业真实编程任务搭建智能助手采购验收题库</a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../subscribe.html?from=item&amp;ref=2026-12-30-pm-09">开通年度订阅 ¥299/年 →</a></div>
+</article>
+<footer>
+  <span>© Crazy Friday · AI 营每日商业情报</span>
+  <a href="../index.html?from=item&amp;ref=2026-12-30-pm-09#contact43">联系时铭 →</a>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,180 @@
+{
+ "runId": "20261230T122127Z-2026-12-30-pm",
+ "date": "2026-12-30",
+ "slot": "pm",
+ "trigger": "github-actions",
+ "startedAt": "2026-12-30T12:21:27+00:00",
+ "model": "gpt-6.3-astra",
+ "steps": [
+  {
+   "step": "collect",
+   "ok": true,
+   "seconds": 4.8,
+   "pool": 435,
+   "failedSources": 1
+  },
+  {
+   "step": "verify",
+   "ok": true,
+   "seconds": 19.7,
+   "reachable": 431
+  },
+  {
+   "step": "compose",
+   "ok": true,
+   "seconds": 143.2,
+   "items": 10,
+   "target": 10,
+   "shortfall": 0
+  },
+  {
+   "step": "build",
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "step": "proposals",
+   "ok": true,
+   "seconds": 34.3
+  },
+  {
+   "step": "acceptance",
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "step": "notify",
+   "ok": true,
+   "seconds": 0.1
+  }
+ ],
+ "status": "ok",
+ "clues": 393,
+ "items": [
+  {
+   "id": "pm-01",
+   "title": "自由职业者可借克劳德限时双倍额度接企业知识库整理单",
+   "score": 9.1,
+   "cat": "平台规则",
+   "source": "Hacker News · Show HN",
+   "url": "https://news.ycombinator.com/item?id=51081948"
+  },
+  {
+   "id": "pm-02",
+   "title": "独立开发者用人工智能整理汽车行驶日志切入维修辅助服务",
+   "score": 8.3,
+   "cat": "玩法拆解",
+   "source": "DEV Community",
+   "url": "https://dev.to/mateusz-dev/an-esp32-obd2-car-logger-built-with-ai-hardware-is-the-limit-393g"
+  },
+  {
+   "id": "pm-03",
+   "title": "机器人开发团队可借仿真数据平台承接实验场景设计订单",
+   "score": 8.1,
+   "cat": "工具新品",
+   "source": "雷锋网",
+   "url": "https://www.leiphone.com/category/academic/aNAwSDA4qYhZ4dPI.html"
+  },
+  {
+   "id": "pm-04",
+   "title": "独立游戏开发者可用人工智能为品牌制作原创互动试玩样稿",
+   "score": 7.9,
+   "cat": "风险提示",
+   "source": "OSCHINA",
+   "url": "https://www.oschina.net/news/504598/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes"
+  },
+  {
+   "id": "pm-05",
+   "title": "独立开发者用自动测试拦截智能体误报完工可接验收配置单",
+   "score": 9.2,
+   "cat": "玩法拆解",
+   "source": "DEV Community",
+   "url": "https://dev.to/devpingsaas/my-agent-said-it-was-done-now-it-has-to-pass-the-tests-first-3o8n"
+  },
+  {
+   "id": "pm-06",
+   "title": "小团队用双推理引擎实测为模型部署客户交付选型报告",
+   "score": 8.9,
+   "cat": "玩法拆解",
+   "source": "DEV Community",
+   "url": "https://dev.to/viswaretas_kotra/vllm-vs-lmdeploy-which-llm-serving-engine-is-faster-and-easier-to-run-16pj"
+  },
+  {
+   "id": "pm-07",
+   "title": "个人开发者借开源轻量模型为电商团队试做商品文案流水线",
+   "score": 7.8,
+   "cat": "工具新品",
+   "source": "爱范儿",
+   "url": "https://www.ifanr.com/1704735?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": "pm-08",
+   "title": "技术顾问用企业真实编程任务搭建智能助手采购验收题库",
+   "score": 8.3,
+   "cat": "需求信号",
+   "source": "DEV Community",
+   "url": "https://dev.to/bbt-zh/zai-osfoundry-bi-jiao-claude-code-he-codexyao-wen-ji-ti-cai-kan-de-chu-chai-bie--553"
+  },
+  {
+   "id": "pm-09",
+   "title": "个人用免费新闻雷达搭建行业情报站向垂直客户收订阅费",
+   "score": 9.1,
+   "cat": "玩法拆解",
+   "source": "DEV Community",
+   "url": "https://dev.to/dailytechi/horizon-ai-news-radar-tutorial-build-your-own-free-ai-news-feed-1n1"
+  },
+  {
+   "id": "pm-10",
+   "title": "独立开发者核查开源音乐模型双重许可向音频团队收审查费",
+   "score": 8.8,
+   "cat": "风险提示",
+   "source": "DEV Community",
+   "url": "https://dev.to/cherry_yan_871261020c032a/i-audited-14-open-source-ai-music-models-why-6-have-split-code-vs-weight-licenses-2026-dataset--3fic"
+  }
+ ],
+ "proposals": {
+  "ok": true,
+  "file": "data/db/proposals/2026-12-30-product-brief.md"
+ },
+ "publish": {
+  "ok": true,
+  "skipped": true
+ },
+ "acceptance": {
+  "local": [
+   {
+    "check": "archive_batch",
+    "ok": true,
+    "items": 10
+   },
+   {
+    "check": "archive_index",
+    "ok": true,
+    "count": 30
+   },
+   {
+    "check": "search_index",
+    "ok": true,
+    "indexed": 10
+   },
+   {
+    "check": "no_future_batch",
+    "ok": true,
+    "future": []
+   }
+  ],
+  "live": null,
+  "ok": true
+ },
+ "notify": {
+  "ok": true,
+  "key": "2026-12-30-pm",
+  "digest": "data/db/digest/2026-12-30-pm.md",
+  "sent": [
+   "ntfy"
+  ],
+  "failed": {}
+ },
+ "finishedAt": "2026-12-30T12:24:49+00:00",
+ "seconds": 202.2
+}

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>技术顾问用企业真实编程任务搭建智能助手采购验收题库 · AI营情报</title>
+<meta name="description" content="把容易误导采购的小样本对比，改造成企业可复用的验收流程。">
+<link rel="canonical" href="https://shiming-ai.github.io/crazy-friday/i/2026-12-30-pm-08.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crazy Friday · AI营">
+<meta property="og:title" content="技术顾问用企业真实编程任务搭建智能助手采购验收题库">
+<meta property="og:description" content="把容易误导采购的小样本对比，改造成企业可复用的验收流程。">
+<meta property="og:url" content="https://shiming-ai.github.io/crazy-friday/i/2026-12-30-pm-08.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../friday.svg">
+<link rel="alternate" type="application/rss+xml" title="AI营每日情报" href="../feed.xml">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8bf3c1;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
+.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em}
+.top .brand img{width:26px;height:24px}
+.top .back{font-size:13px;color:#a8c4b9;padding:8px 0}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:#84a89b;font-size:12.5px;letter-spacing:.02em}
+.crumb b{color:#8bf3c1;font-weight:600}
+h1{font-size:clamp(25px,4.4vw,36px);line-height:1.24;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:17px;line-height:1.65;color:#cfe0d8;margin:0 0 6px}
+.source{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;font-size:13px;color:#8bf3c1;word-break:break-all}
+.sec{margin-top:22px;padding-top:18px;border-top:1px solid #182520}
+.sec h2{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#79d7ae;margin:0 0 7px}
+.sec p{margin:0;font-size:16px;line-height:1.78;color:#d3e0d9}
+.sec.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sec.two>div+div{padding-left:18px;border-left:1px solid #182520}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.clean li{font-size:15.5px;line-height:1.65;color:#d3e0d9}
+ul.tools li b{color:#fff;font-weight:650}
+ul.tools code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8fd8b8;background:#0b1310;border:1px solid #1d2f28;padding:2px 6px;border-radius:6px;margin:0 4px;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid #22362e;border-radius:999px;background:#0b1310;color:#c1e3d5}
+ol.steps{margin:0;padding-left:21px}
+ol.steps li{font-size:16px;line-height:1.75;color:#d3e0d9;margin:6px 0;padding-left:3px}
+ol.steps li::marker{color:#7fd9b0;font-weight:700}
+.score{margin-top:24px;padding:14px 16px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;color:#93aba1;font-size:12.5px;line-height:1.65}
+.score b{color:#8bf3c1}
+.pager{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;min-width:0;display:block;padding:13px 15px;border:1px solid #1f302a;border-radius:14px;background:#0b1210;color:#d7e7df;font-size:13.5px;line-height:1.5}
+.pager a small{display:block;color:#7f9a8f;font-size:11.5px;margin-bottom:3px;letter-spacing:.04em}
+.pager a:hover{border-color:#356453;text-decoration:none}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;padding:18px;border:1px solid #1f3a30;border-radius:16px;background:linear-gradient(140deg,#0e1a16,#0a100e)}
+.cta b{display:block;font-size:16px;color:#f2faf6}
+.cta span{font-size:13px;color:#9bb5aa}
+.cta a{flex:none;padding:11px 15px;border-radius:11px;background:#8bf0be;color:#06130d;font-weight:700;font-size:14px}
+.cta a:hover{text-decoration:none;background:#a6ffd2}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:640px){
+  main{padding:20px 15px 44px}
+  .lead{font-size:16px}
+  .sec p,ol.steps li{font-size:15.5px}
+  .sec.two{grid-template-columns:1fr;gap:14px}
+  .sec.two>div+div{padding-left:0;border-left:0;border-top:1px solid #182520;padding-top:14px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "技术顾问用企业真实编程任务搭建智能助手采购验收题库", "description": "把容易误导采购的小样本对比，改造成企业可复用的验收流程。", "datePublished": "2026-12-30T20:24:14+08:00", "dateModified": "2026-12-30T20:24:14+08:00", "inLanguage": "zh-CN", "articleSection": "需求信号", "author": {"@type": "Organization", "name": "Crazy Friday · AI营"}, "publisher": {"@type": "Organization", "name": "Crazy Friday"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://shiming-ai.github.io/crazy-friday/i/2026-12-30-pm-08.html"}, "isPartOf": {"@type": "WebSite", "name": "Crazy Friday · AI营", "url": "https://shiming-ai.github.io/crazy-friday/"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><img src="../friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="../index.html?date=2026-12-30&amp;slot=pm#studio26">← 回到 AI 营情报</a>
+</header>
+<main>
+<article>
+  <div class="crumb"><span>12.30 晚报 19:30</span><span>·</span><b>需求信号</b><span>·</span><span>AI营评分 8.3</span></div>
+  <h1>技术顾问用企业真实编程任务搭建智能助手采购验收题库</h1>
+  <p class="lead">把容易误导采购的小样本对比，改造成企业可复用的验收流程。</p>
+  <div class="sec"><h2>发生了什么</h2><p>12月28日，DEV Community 一篇讨论 Claude Code 与 Codex 比较方法的文章发布模拟结果：假设两个助手答对率相同且均为75%，使用相同的10道题比较，79%的模拟会出现一方领先。作者明确说明没有实际运行任何助手。</p><a class="source" href="https://dev.to/bbt-zh/zai-osfoundry-bi-jiao-claude-code-he-codexyao-wen-ji-ti-cai-kan-de-chu-chai-bie--553" target="_blank" rel="noopener noreferrer">DEV Community · Mon, 28 Dec 2026 · 查看原始来源 ↗</a></div>
+  <div class="sec"><h2>信息差与商业价值</h2><p>采购团队看到少量任务的胜负，未必能判断哪款工具更适合自己的业务。可以出售独立于具体工具的任务题库、判分规则和结果记录模板，让客户在采购及后续续费时重复使用。</p></div>
+  <div class="sec"><h2>目标客户与真实需求</h2><p>准备采购编程助手席位的软件公司技术负责人、研发主管及外包团队。重点寻找需要向管理层解释采购理由、又缺少内部验收标准的团队。</p></div>
+  <div class="sec"><h2>工具与入口</h2><ul class="clean tools"><li><b>osFoundry</b> <code>DEV Community 搜索：osFoundry Claude Code Codex</code> — 参考文章的样本量讨论和模拟条件，设计比较方案。</li><li><b>Claude Code</b> <code>平台内搜索：Claude Code</code> — 经客户授权，在统一任务和判分条件下运行候选助手。</li><li><b>Codex</b> <code>平台内搜索：Codex</code> — 运行相同任务，记录输出和人工验收结果。</li><li><b>GitHub</b> <code>github.com</code> — 管理脱敏任务、标准答案、测试文件与版本记录。</li></ul></div>
+  <div class="sec two"><div><h2>启动成本</h2><p>题库及判分模板设计预计新增成本0元；实际运行由客户提供已授权的工具环境，使用费用另计。</p></div><div><h2>上手时间</h2><p>预计半天完成首版题库 · 进阶</p></div></div>
+  <div class="sec"><h2>可测试的收费方式</h2><p>建议试报价799元/套，含20道脱敏业务任务、逐题判分标准和结果记录模板；1999元含两款助手的试运行记录及采购建议，工具使用费另计。</p></div>
+  <div class="sec"><h2>获客渠道</h2><ul class="chips"><li>DEV Community 搜索 Claude Code vs Codex，发布小样本误判示例和企业验收题库样张。</li><li>GitHub 搜索 AI coding agent、coding assistant，联系正在公开讨论开发工具选型的团队。</li><li>OSCHINA 搜索智能编程助手、研发效能，向技术负责人提供采购验收清单试用版。</li></ul></div>
+  <div class="sec"><h2>今天就能做</h2><ol class="steps"><li>列出功能修改、错误修复、测试补充和代码解释等任务类型，30分钟内完成题库框架。</li><li>征集客户已解决且允许脱敏的历史任务，为每道题编写明确的通过条件。</li><li>固定任务输入和验收规则，在客户授权环境下分别运行候选助手。</li><li>记录逐题结果、人工修改时间及失败原因，单独标注样本不足和无法比较的任务。</li><li>交付可重复执行的题库与判分表，邀请客户用下一批真实任务复核初步结论。</li></ol></div>
+  <div class="sec"><h2>风险与验证</h2><p>风险是题库偏向某款助手，或客户把小样本领先误当成可靠的采购结论。最小验证方法是先请客户审核5道任务及判分标准，再进行匿名判分；试单仅验证流程可用性，不把建议报价中的题量宣称为统计充分样本。</p></div>
+  <div class="sec"><h2>关键数据</h2><p>在作者设定的75%相同答对率模拟中，10道题有79%的比较出现一方领先，43%出现领先至少2分的情况；每种比较重复4000次，均非助手实测成绩。</p></div>
+  <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
+  <div class="pager"><a href="2026-12-30-pm-09.html"><small>← 上一条</small>个人用免费新闻雷达搭建行业情报站向垂直客户收订阅费</a><a href="2026-12-30-pm-07.html"><small>下一条 →</small>个人开发者借开源轻量模型为电商团队试做商品文案流水线</a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../subscribe.html?from=item&amp;ref=2026-12-30-pm-08">开通年度订阅 ¥299/年 →</a></div>
+</article>
+<footer>
+  <span>© Crazy Friday · AI 营每日商业情报</span>
+  <a href="../index.html?from=item&amp;ref=2026-12-30-pm-08#contact43">联系时铭 →</a>
+</footer>
+</main>
+</body>
+</html>

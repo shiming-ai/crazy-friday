@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>独立开发者用人工智能整理汽车行驶日志切入维修辅助服务 · AI营情报</title>
+<meta name="description" content="先卖行驶数据摘要和异常线索整理，不必先做硬件量产。">
+<link rel="canonical" href="https://shiming-ai.github.io/crazy-friday/i/2026-12-30-pm-02.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crazy Friday · AI营">
+<meta property="og:title" content="独立开发者用人工智能整理汽车行驶日志切入维修辅助服务">
+<meta property="og:description" content="先卖行驶数据摘要和异常线索整理，不必先做硬件量产。">
+<meta property="og:url" content="https://shiming-ai.github.io/crazy-friday/i/2026-12-30-pm-02.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../friday.svg">
+<link rel="alternate" type="application/rss+xml" title="AI营每日情报" href="../feed.xml">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8bf3c1;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
+.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em}
+.top .brand img{width:26px;height:24px}
+.top .back{font-size:13px;color:#a8c4b9;padding:8px 0}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:#84a89b;font-size:12.5px;letter-spacing:.02em}
+.crumb b{color:#8bf3c1;font-weight:600}
+h1{font-size:clamp(25px,4.4vw,36px);line-height:1.24;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:17px;line-height:1.65;color:#cfe0d8;margin:0 0 6px}
+.source{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;font-size:13px;color:#8bf3c1;word-break:break-all}
+.sec{margin-top:22px;padding-top:18px;border-top:1px solid #182520}
+.sec h2{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#79d7ae;margin:0 0 7px}
+.sec p{margin:0;font-size:16px;line-height:1.78;color:#d3e0d9}
+.sec.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sec.two>div+div{padding-left:18px;border-left:1px solid #182520}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.clean li{font-size:15.5px;line-height:1.65;color:#d3e0d9}
+ul.tools li b{color:#fff;font-weight:650}
+ul.tools code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8fd8b8;background:#0b1310;border:1px solid #1d2f28;padding:2px 6px;border-radius:6px;margin:0 4px;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid #22362e;border-radius:999px;background:#0b1310;color:#c1e3d5}
+ol.steps{margin:0;padding-left:21px}
+ol.steps li{font-size:16px;line-height:1.75;color:#d3e0d9;margin:6px 0;padding-left:3px}
+ol.steps li::marker{color:#7fd9b0;font-weight:700}
+.score{margin-top:24px;padding:14px 16px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;color:#93aba1;font-size:12.5px;line-height:1.65}
+.score b{color:#8bf3c1}
+.pager{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;min-width:0;display:block;padding:13px 15px;border:1px solid #1f302a;border-radius:14px;background:#0b1210;color:#d7e7df;font-size:13.5px;line-height:1.5}
+.pager a small{display:block;color:#7f9a8f;font-size:11.5px;margin-bottom:3px;letter-spacing:.04em}
+.pager a:hover{border-color:#356453;text-decoration:none}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;padding:18px;border:1px solid #1f3a30;border-radius:16px;background:linear-gradient(140deg,#0e1a16,#0a100e)}
+.cta b{display:block;font-size:16px;color:#f2faf6}
+.cta span{font-size:13px;color:#9bb5aa}
+.cta a{flex:none;padding:11px 15px;border-radius:11px;background:#8bf0be;color:#06130d;font-weight:700;font-size:14px}
+.cta a:hover{text-decoration:none;background:#a6ffd2}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:640px){
+  main{padding:20px 15px 44px}
+  .lead{font-size:16px}
+  .sec p,ol.steps li{font-size:15.5px}
+  .sec.two{grid-template-columns:1fr;gap:14px}
+  .sec.two>div+div{padding-left:0;border-left:0;border-top:1px solid #182520;padding-top:14px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "独立开发者用人工智能整理汽车行驶日志切入维修辅助服务", "description": "先卖行驶数据摘要和异常线索整理，不必先做硬件量产。", "datePublished": "2026-12-30T20:24:14+08:00", "dateModified": "2026-12-30T20:24:14+08:00", "inLanguage": "zh-CN", "articleSection": "玩法拆解", "author": {"@type": "Organization", "name": "Crazy Friday · AI营"}, "publisher": {"@type": "Organization", "name": "Crazy Friday"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://shiming-ai.github.io/crazy-friday/i/2026-12-30-pm-02.html"}, "isPartOf": {"@type": "WebSite", "name": "Crazy Friday · AI营", "url": "https://shiming-ai.github.io/crazy-friday/"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><img src="../friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="../index.html?date=2026-12-30&amp;slot=pm#studio26">← 回到 AI 营情报</a>
+</header>
+<main>
+<article>
+  <div class="crumb"><span>12.30 晚报 19:30</span><span>·</span><b>玩法拆解</b><span>·</span><span>AI营评分 8.3</span></div>
+  <h1>独立开发者用人工智能整理汽车行驶日志切入维修辅助服务</h1>
+  <p class="lead">先卖行驶数据摘要和异常线索整理，不必先做硬件量产。</p>
+  <div class="sec"><h2>发生了什么</h2><p>12月28日，DEV Community 一名软件开发者分享了借助AI开发ESP32 OBD2汽车记录器的经历。他称，11月记录器在一辆车龄23年的汽车出现明显提示前捕捉到故障，读取行驶摘要的AI助手随后提供了一条排查线索。</p><a class="source" href="https://dev.to/mateusz-dev/an-esp32-obd2-car-logger-built-with-ai-hardware-is-the-limit-393g" target="_blank" rel="noopener noreferrer">DEV Community · Mon, 28 Dec 2026 · 查看原始来源 ↗</a></div>
+  <div class="sec"><h2>信息差与商业价值</h2><p>这条案例值得拆解的不是重新制造车载设备，而是把行驶记录转成维修人员容易阅读的摘要。已有数据采集条件的维修店可以先试用报告服务，开发者则能绕开首批硬件采购和安装环节，验证客户是否愿意为数据整理付费。</p></div>
+  <div class="sec"><h2>目标客户与真实需求</h2><p>已经能够导出OBD2记录的独立维修店、老车专修店。维修人员面对长时间行驶记录，需要快速找到值得复查的时间段，并向车主解释后续检查依据。</p></div>
+  <div class="sec"><h2>工具与入口</h2><ul class="clean tools"><li><b>ESP32</b> <code>DEV Community 站内搜索 ESP32 OBD2 Car Logger</code> — 参考作者的硬件记录方案，评估后续是否需要增加采集设备。</li><li><b>OBD2</b> <code>DEV Community 站内搜索 OBD2 Car Logger</code> — 确认客户现有车辆记录的来源及可导出内容。</li><li><b>Claude</b> <code>support.claude.com</code> — 在获得授权后整理脱敏行驶摘要，生成供维修人员复核的时间线。</li></ul></div>
+  <div class="sec two"><div><h2>启动成本</h2><p>已有AI使用额度且由客户提供日志时，样稿新增预算可设为0元；硬件采购、安装及车辆检测另计。</p></div><div><h2>上手时间</h2><p>预计半天完成首份日志报告样稿 · 进阶</p></div></div>
+  <div class="sec"><h2>可测试的收费方式</h2><p>建议试报价199元/车次，交付行驶记录摘要、异常时间段索引和待人工核查清单；维修店批量试单报价699元含5份报告，不含故障诊断与维修。</p></div>
+  <div class="sec"><h2>获客渠道</h2><ul class="chips"><li>DEV Community：搜索 ESP32 OBD2，联系公开展示车辆记录项目的开发者，征集授权测试日志。</li><li>YouTube：搜索 OBD2、老车维修，向公开展示诊断过程的维修店账号发送报告样稿。</li></ul></div>
+  <div class="sec"><h2>今天就能做</h2><ol class="steps"><li>阅读原始案例，用30分钟画出数据采集、摘要整理、人工复核的流程。</li><li>征集一份经车主授权并去除身份信息的历史行驶日志，确认字段和时间记录。</li><li>提取记录中的异常标记及对应时间段，让AI整理为可追溯的事件摘要。</li><li>邀请维修人员对照原始记录复核报告，删除无法从数据确认的判断。</li><li>发送单车试报价，询问维修店是否愿意按车次采购后续报告。</li></ol></div>
+  <div class="sec"><h2>风险与验证</h2><p>风险：单个车主案例不能证明AI具有可靠的故障预测能力，错误判断还可能影响行车安全。最小验证方法：先取得一份已有维修结论的历史日志，在不提供结论的情况下制作摘要，再由维修人员核对；只交付记录整理，不提供安全判断或替代专业检测。</p></div>
+  <div class="sec"><h2>关键数据</h2><p>作者称车辆已有23年车龄，从文本计划到捕捉故障相隔8天，打通工作流程用了2天编程时间。</p></div>
+  <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
+  <div class="pager"><a href="2026-12-30-pm-03.html"><small>← 上一条</small>机器人开发团队可借仿真数据平台承接实验场景设计订单</a><a href="2026-12-30-pm-01.html"><small>下一条 →</small>自由职业者可借克劳德限时双倍额度接企业知识库整理单</a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../subscribe.html?from=item&amp;ref=2026-12-30-pm-02">开通年度订阅 ¥299/年 →</a></div>
+</article>
+<footer>
+  <span>© Crazy Friday · AI 营每日商业情报</span>
+  <a href="../index.html?from=item&amp;ref=2026-12-30-pm-02#contact43">联系时铭 →</a>
+</footer>
+</main>
+</body>
+</html>
