@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>独立开发者可用开源智能编程插件向海外老软件团队收部署费 · AI营情报</title>
+<meta name="description" content="不用重写老项目，先卖旧版开发环境的AI接入服务。">
+<link rel="canonical" href="https://shiming-ai.github.io/crazy-friday/i/2027-01-01-am-09.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crazy Friday · AI营">
+<meta property="og:title" content="独立开发者可用开源智能编程插件向海外老软件团队收部署费">
+<meta property="og:description" content="不用重写老项目，先卖旧版开发环境的AI接入服务。">
+<meta property="og:url" content="https://shiming-ai.github.io/crazy-friday/i/2027-01-01-am-09.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../friday.svg">
+<link rel="alternate" type="application/rss+xml" title="AI营每日情报" href="../feed.xml">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8bf3c1;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
+.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em}
+.top .brand img{width:26px;height:24px}
+.top .back{font-size:13px;color:#a8c4b9;padding:8px 0}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:#84a89b;font-size:12.5px;letter-spacing:.02em}
+.crumb b{color:#8bf3c1;font-weight:600}
+h1{font-size:clamp(25px,4.4vw,36px);line-height:1.24;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:17px;line-height:1.65;color:#cfe0d8;margin:0 0 6px}
+.source{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;font-size:13px;color:#8bf3c1;word-break:break-all}
+.sec{margin-top:22px;padding-top:18px;border-top:1px solid #182520}
+.sec h2{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#79d7ae;margin:0 0 7px}
+.sec p{margin:0;font-size:16px;line-height:1.78;color:#d3e0d9}
+.sec.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sec.two>div+div{padding-left:18px;border-left:1px solid #182520}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.clean li{font-size:15.5px;line-height:1.65;color:#d3e0d9}
+ul.tools li b{color:#fff;font-weight:650}
+ul.tools code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8fd8b8;background:#0b1310;border:1px solid #1d2f28;padding:2px 6px;border-radius:6px;margin:0 4px;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid #22362e;border-radius:999px;background:#0b1310;color:#c1e3d5}
+ol.steps{margin:0;padding-left:21px}
+ol.steps li{font-size:16px;line-height:1.75;color:#d3e0d9;margin:6px 0;padding-left:3px}
+ol.steps li::marker{color:#7fd9b0;font-weight:700}
+.score{margin-top:24px;padding:14px 16px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;color:#93aba1;font-size:12.5px;line-height:1.65}
+.score b{color:#8bf3c1}
+.pager{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;min-width:0;display:block;padding:13px 15px;border:1px solid #1f302a;border-radius:14px;background:#0b1210;color:#d7e7df;font-size:13.5px;line-height:1.5}
+.pager a small{display:block;color:#7f9a8f;font-size:11.5px;margin-bottom:3px;letter-spacing:.04em}
+.pager a:hover{border-color:#356453;text-decoration:none}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;padding:18px;border:1px solid #1f3a30;border-radius:16px;background:linear-gradient(140deg,#0e1a16,#0a100e)}
+.cta b{display:block;font-size:16px;color:#f2faf6}
+.cta span{font-size:13px;color:#9bb5aa}
+.cta a{flex:none;padding:11px 15px;border-radius:11px;background:#8bf0be;color:#06130d;font-weight:700;font-size:14px}
+.cta a:hover{text-decoration:none;background:#a6ffd2}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:640px){
+  main{padding:20px 15px 44px}
+  .lead{font-size:16px}
+  .sec p,ol.steps li{font-size:15.5px}
+  .sec.two{grid-template-columns:1fr;gap:14px}
+  .sec.two>div+div{padding-left:0;border-left:0;border-top:1px solid #182520;padding-top:14px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "独立开发者可用开源智能编程插件向海外老软件团队收部署费", "description": "不用重写老项目，先卖旧版开发环境的AI接入服务。", "datePublished": "2027-01-01T03:07:25+08:00", "dateModified": "2027-01-01T03:07:25+08:00", "inLanguage": "zh-CN", "articleSection": "工具新品", "author": {"@type": "Organization", "name": "Crazy Friday · AI营"}, "publisher": {"@type": "Organization", "name": "Crazy Friday"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://shiming-ai.github.io/crazy-friday/i/2027-01-01-am-09.html"}, "isPartOf": {"@type": "WebSite", "name": "Crazy Friday · AI营", "url": "https://shiming-ai.github.io/crazy-friday/"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><img src="../friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="../index.html?date=2027-01-01&amp;slot=am#studio26">← 回到 AI 营情报</a>
+</header>
+<main>
+<article>
+  <div class="crumb"><span>01.01 早报 08:00</span><span>·</span><b>工具新品</b><span>·</span><span>AI营评分 8.7</span></div>
+  <h1>独立开发者可用开源智能编程插件向海外老软件团队收部署费</h1>
+  <p class="lead">不用重写老项目，先卖旧版开发环境的AI接入服务。</p>
+  <div class="sec"><h2>发生了什么</h2><p>2026年12月29日，开发者在Hacker News展示开源项目NyoCoder。这款采用MIT许可证的Visual Studio扩展支持2005至2026版本，可在Windows XP及以上系统运行，为旧版开发环境引入AI智能体编程功能。</p><a class="source" href="https://github.com/randomNinja64/NyoCoder" target="_blank" rel="noopener noreferrer">Hacker News · Agent · 2026-12-29T14:20 · 查看原始来源 ↗</a></div>
+  <div class="sec"><h2>信息差与商业价值</h2><p>值得关注的不是又一款AI编程工具，而是它覆盖了旧版开发环境。可以把开源插件包装成兼容性验证、安装配置和使用培训服务，向仍需维护旧项目的海外团队收费，而不是靠转卖插件赚钱。</p></div>
+  <div class="sec"><h2>目标客户与真实需求</h2><p>海外桌面软件维护商、工业软件外包团队及仍使用旧版Visual Studio的独立开发者。重点寻找想尝试AI辅助编程、但暂时不准备迁移开发环境的客户，测试其是否愿意为兼容性验证和部署节省时间。</p></div>
+  <div class="sec"><h2>工具与入口</h2><ul class="clean tools"><li><b>NyoCoder</b> <code>github.com/randomNinja64/NyoCoder</code> — 阅读项目说明、核对依赖，在测试环境中安装并验证AI编程功能。</li><li><b>Visual Studio</b> <code>平台内搜索：Visual Studio 2008</code> — 使用已有合法开发环境和自建示例项目进行兼容性验证。</li><li><b>Hacker News</b> <code>站内搜索：NyoCoder</code> — 查看项目讨论，收集潜在用户关心的版本兼容问题。</li></ul></div>
+  <div class="sec two"><div><h2>启动成本</h2><p>已有合法开发环境时，插件获取成本为0元；模型调用及额外测试环境费用需另行核实。</p></div><div><h2>上手时间</h2><p>预计半天完成首个版本的兼容性验证与服务样稿。 · 进阶</p></div></div>
+  <div class="sec"><h2>可测试的收费方式</h2><p>试报价99美元／次，交付单个开发环境的兼容性报告、安装配置和演示录像；团队版试报价399美元，含3个开发环境配置及一次远程培训。模型费用另计。</p></div>
+  <div class="sec"><h2>获客渠道</h2><ul class="chips"><li>Hacker News：搜索Visual Studio 2008、legacy .NET，在相关技术讨论中分享实测兼容清单，邀请有旧项目维护需求的开发者咨询。</li><li>DEV Community：搜索legacy .NET、Visual Studio extensions，发布英文安装实测文章，附兼容性评估服务报价。</li></ul></div>
+  <div class="sec"><h2>今天就能做</h2><ol class="steps"><li>打开NyoCoder项目页，用30分钟整理支持版本、安装依赖、模型配置要求及待验证事项。</li><li>选择自己已有的合法Visual Studio环境，建立不含商业代码的示例项目，验证安装和基础编程功能。</li><li>录制英文操作演示，制作包含开发环境版本、测试结果和限制条件的兼容性报告样稿。</li><li>发布实测文章和99美元试单报价，邀请潜在客户提交脱敏后的环境版本信息。</li><li>征得客户授权后再安排测试部署，明确模型费用、代码处理范围及卸载方案。</li></ol></div>
+  <div class="sec"><h2>风险与验证</h2><p>风险：项目声明支持旧版本，不代表所有企业环境都能稳定运行，客户也可能禁止代码发送至外部模型。最小验证方法：先用自建示例项目完成一次安装测试，再向3名旧项目维护者展示结果；获得付费试单且确认数据处理要求后再投入多版本适配。</p></div>
+  <div class="sec"><h2>关键数据</h2><p>支持Visual Studio 2005至2026版本，最低运行环境为Windows XP；采用MIT许可证，2005至2008版本使用.NET 3.5构建。</p></div>
+  <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
+  <div class="pager"><a href="2027-01-01-am-10.html"><small>← 上一条</small>出海服务商可用自动邀评流程向海外本地商家收取月费</a><a href="2027-01-01-am-08.html"><small>下一条 →</small>设计师用智能体会话补齐决策记录，可向海外外包团队收交接费</a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../subscribe.html?from=item&amp;ref=2027-01-01-am-09">开通年度订阅 ¥299/年 →</a></div>
+</article>
+<footer>
+  <span>© Crazy Friday · AI 营每日商业情报</span>
+  <a href="../index.html?from=item&amp;ref=2027-01-01-am-09#contact43">联系时铭 →</a>
+</footer>
+</main>
+</body>
+</html>
