@@ -1,0 +1,171 @@
+{
+ "runId": "20261231T062533Z-2026-12-31-noon",
+ "date": "2026-12-31",
+ "slot": "noon",
+ "trigger": "github-actions",
+ "startedAt": "2026-12-31T06:25:33+00:00",
+ "model": "gpt-6.3-astra",
+ "steps": [
+  {
+   "step": "collect",
+   "ok": true,
+   "seconds": 6.6,
+   "pool": 523,
+   "failedSources": 1
+  },
+  {
+   "step": "verify",
+   "ok": true,
+   "seconds": 5.8,
+   "reachable": 519
+  },
+  {
+   "step": "compose",
+   "ok": true,
+   "seconds": 175.9,
+   "items": 10,
+   "target": 10,
+   "shortfall": 0
+  },
+  {
+   "step": "build",
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "step": "acceptance",
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "step": "notify",
+   "ok": true,
+   "seconds": 0.3
+  }
+ ],
+ "status": "ok",
+ "clues": 430,
+ "items": [
+  {
+   "id": "noon-01",
+   "title": "个人接单者可用智能相机市场数据切入大疆配件店内容代做",
+   "score": 8.5,
+   "cat": "需求信号",
+   "source": "雷锋网",
+   "url": "https://www.leiphone.com/category/industrynews/4QZJ2TA3thvI40nu.html"
+  },
+  {
+   "id": "noon-02",
+   "title": "财务培训接单者可借人工智能冒用身份风险试卖企业防骗演练",
+   "score": 8.2,
+   "cat": "风险提示",
+   "source": "少数派",
+   "url": "https://sspai.com/post/121734"
+  },
+  {
+   "id": "noon-03",
+   "title": "技术编辑可用模型发布证据核查接人工智能账号审稿订单",
+   "score": 8.1,
+   "cat": "玩法拆解",
+   "source": "DEV Community",
+   "url": "https://dev.to/modelito/grok-48-is-not-out-yet-how-to-read-musks-568-benchmark-chart-400p"
+  },
+  {
+   "id": "noon-04",
+   "title": "独立产品顾问可为人工智能创业团队接功能重叠诊断订单",
+   "score": 7.9,
+   "cat": "产业观察",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+  },
+  {
+   "id": "noon-05",
+   "title": "独立开发者可为开源项目团队提供中文技术文档本地化服务",
+   "score": 8.5,
+   "cat": "需求信号",
+   "source": "OSCHINA",
+   "url": "https://www.oschina.net/news/504553"
+  },
+  {
+   "id": "noon-06",
+   "title": "小型开发团队可用版本兼容性检查承接组件升级迁移订单",
+   "score": 8.1,
+   "cat": "玩法拆解",
+   "source": "OSCHINA",
+   "url": "https://www.oschina.net/news/504590"
+  },
+  {
+   "id": "noon-07",
+   "title": "技术服务商可为人工智能开发团队提供终端安全培训与制度交付",
+   "score": 8.4,
+   "cat": "风险提示",
+   "source": "36氪",
+   "url": "https://36kr.com/p/4132535926433283?f=rss"
+  },
+  {
+   "id": "noon-08",
+   "title": "机器人开发小团队可围绕国产具身智能平台承接部署评估订单",
+   "score": 7.8,
+   "cat": "工具新品",
+   "source": "36氪",
+   "url": "https://36kr.com/newsflashes/4132782760027653?f=rss"
+  },
+  {
+   "id": "noon-09",
+   "title": "独立开发者用开源编程助手接多模型开发环境配置订单",
+   "score": 8.3,
+   "cat": "工具新品",
+   "source": "Hacker News · Agent",
+   "url": "https://github.com/Spidertox-Labs/Antitox-vscode-extension"
+  },
+  {
+   "id": "noon-10",
+   "title": "技术接单者用智能体和笔记本给小团队交付数据处理模板",
+   "score": 7.8,
+   "cat": "玩法拆解",
+   "source": "OSCHINA",
+   "url": "https://www.oschina.net/news/504604"
+  }
+ ],
+ "publish": {
+  "ok": true,
+  "skipped": true
+ },
+ "acceptance": {
+  "local": [
+   {
+    "check": "archive_batch",
+    "ok": true,
+    "items": 10
+   },
+   {
+    "check": "archive_index",
+    "ok": true,
+    "count": 20
+   },
+   {
+    "check": "search_index",
+    "ok": true,
+    "indexed": 10
+   },
+   {
+    "check": "no_future_batch",
+    "ok": true,
+    "future": []
+   }
+  ],
+  "live": null,
+  "ok": true
+ },
+ "notify": {
+  "ok": true,
+  "key": "2026-12-31-noon",
+  "digest": "data/db/digest/2026-12-31-noon.md",
+  "sent": [
+   "ntfy"
+  ],
+  "failed": {}
+ },
+ "finishedAt": "2026-12-31T06:28:41+00:00",
+ "seconds": 188.6
+}
