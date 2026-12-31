@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:25:33+00:00",
+ "updated": "2026-12-31T12:46:17+00:00",
  "items": [
   {
    "source": "Product Hunt",
@@ -49,7 +49,7 @@
     "finalUrl": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
     "pageTitle": "How Hinge is courting an AI-wary Gen Z | TechCrunch",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:18+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -66,7 +66,7 @@
     "finalUrl": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
     "pageTitle": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use | WIRED",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:16+00:00"
+    "checkedAt": "2026-12-31T12:46:42+00:00"
    }
   },
   {
@@ -83,7 +83,7 @@
     "finalUrl": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
     "pageTitle": "You’ll Need to Update Your Phone More Often Now | WIRED",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:16+00:00"
+    "checkedAt": "2026-12-31T12:46:42+00:00"
    }
   },
   {
@@ -100,7 +100,7 @@
     "finalUrl": "https://www.techmeme.com/261228/p14#a261228p14",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:25+00:00"
+    "checkedAt": "2026-12-31T12:46:49+00:00"
    }
   },
   {
@@ -117,7 +117,7 @@
     "finalUrl": "https://www.techmeme.com/261228/p11#a261228p11",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:27+00:00"
+    "checkedAt": "2026-12-31T12:46:49+00:00"
    }
   },
   {
@@ -134,7 +134,7 @@
     "finalUrl": "https://www.techmeme.com/261228/p6#a261228p6",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:27+00:00"
+    "checkedAt": "2026-12-31T12:46:49+00:00"
    }
   },
   {
@@ -355,7 +355,7 @@
     "finalUrl": "https://www.qbitai.com/2026/12/519915.html",
     "pageTitle": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本 – 量子位",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:29+00:00"
+    "checkedAt": "2026-12-31T12:46:50+00:00"
    }
   },
   {
@@ -372,7 +372,7 @@
     "finalUrl": "https://www.qbitai.com/2026/12/519889.html",
     "pageTitle": "20%任务吃掉80%Token预算！大模型算账指南来了 – 量子位",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:30+00:00"
+    "checkedAt": "2026-12-31T12:46:50+00:00"
    }
   },
   {
@@ -384,10 +384,12 @@
    "collected": "2026-12-29",
    "tkey": "6950612905ab",
    "verify": {
-    "ok": false,
-    "status": 0,
-    "error": "TimeoutError",
-    "checkedAt": "2026-12-30T06:33:30+00:00"
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.infoq.cn/article/c8Fiq0xJpmtZWs2UCkb1?utm_source=rss&utm_medium=article",
+    "pageTitle": "告别传统模式：生成式 AI 如何重构直播新生态？ - InfoQ",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:47+00:00"
    }
   },
   {
@@ -404,7 +406,7 @@
     "finalUrl": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&utm_medium=article",
     "pageTitle": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表 - InfoQ",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:32+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -421,7 +423,7 @@
     "finalUrl": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article",
     "pageTitle": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险 - InfoQ",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:18+00:00"
+    "checkedAt": "2026-12-31T12:46:45+00:00"
    }
   },
   {
@@ -438,7 +440,7 @@
     "finalUrl": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&utm_medium=article",
     "pageTitle": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash - InfoQ",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:18+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -455,7 +457,7 @@
     "finalUrl": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&utm_medium=article",
     "pageTitle": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践 - InfoQ",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:32+00:00"
+    "checkedAt": "2026-12-31T12:46:45+00:00"
    }
   },
   {
@@ -591,7 +593,7 @@
     "finalUrl": "https://www.solidot.org/story?sid=86280",
     "pageTitle": "奇客Solidot | OpenSSH 10.7 释出",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:17+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -608,7 +610,7 @@
     "finalUrl": "https://sspai.com/post/121734",
     "pageTitle": "派早报：国补带动销售超 2.4 万亿，将优化实施机制 - 少数派",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:28+00:00"
+    "checkedAt": "2026-12-31T12:46:52+00:00"
    }
   },
   {
@@ -625,7 +627,7 @@
     "finalUrl": "https://sspai.com/post/121513",
     "pageTitle": "派早报：腾讯混元发布 Hy4.1 flash 模型等 - 少数派",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:32+00:00"
+    "checkedAt": "2026-12-31T12:46:55+00:00"
    }
   },
   {
@@ -693,7 +695,7 @@
     "finalUrl": "https://www.oschina.net/news/504598/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.04,
-    "checkedAt": "2026-12-30T06:33:19+00:00"
+    "checkedAt": "2026-12-31T12:46:47+00:00"
    }
   },
   {
@@ -710,7 +712,7 @@
     "finalUrl": "https://www.oschina.net/doc/869",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T06:33:23+00:00"
+    "checkedAt": "2026-12-31T12:46:46+00:00"
    }
   },
   {
@@ -727,7 +729,7 @@
     "finalUrl": "https://www.oschina.net/news/504594/esr-osai-defense",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T06:33:23+00:00"
+    "checkedAt": "2026-12-31T12:46:46+00:00"
    }
   },
   {
@@ -744,7 +746,7 @@
     "finalUrl": "https://www.oschina.net/news/504593",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.05,
-    "checkedAt": "2026-12-30T06:33:23+00:00"
+    "checkedAt": "2026-12-31T12:46:48+00:00"
    }
   },
   {
@@ -761,7 +763,7 @@
     "finalUrl": "https://www.oschina.net/doc/867",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T06:33:23+00:00"
+    "checkedAt": "2026-12-31T12:46:49+00:00"
    }
   },
   {
@@ -778,7 +780,7 @@
     "finalUrl": "https://www.oschina.net/news/504591/surprising-agent-behavior-in-eim1",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T06:33:27+00:00"
+    "checkedAt": "2026-12-31T12:46:48+00:00"
    }
   },
   {
@@ -795,7 +797,7 @@
     "finalUrl": "https://www.oschina.net/news/504590",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T06:33:27+00:00"
+    "checkedAt": "2026-12-31T12:46:49+00:00"
    }
   },
   {
@@ -812,7 +814,7 @@
     "finalUrl": "https://www.oschina.net/news/504584",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.08,
-    "checkedAt": "2026-12-30T06:33:28+00:00"
+    "checkedAt": "2026-12-31T12:46:48+00:00"
    }
   },
   {
@@ -829,7 +831,7 @@
     "finalUrl": "https://www.oschina.net/news/504572",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T06:33:28+00:00"
+    "checkedAt": "2026-12-31T12:46:50+00:00"
    }
   },
   {
@@ -846,7 +848,7 @@
     "finalUrl": "https://www.oschina.net/news/504570",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T06:33:28+00:00"
+    "checkedAt": "2026-12-31T12:46:50+00:00"
    }
   },
   {
@@ -863,7 +865,7 @@
     "finalUrl": "https://www.oschina.net/news/504568",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T06:33:28+00:00"
+    "checkedAt": "2026-12-31T12:46:54+00:00"
    }
   },
   {
@@ -880,7 +882,7 @@
     "finalUrl": "https://www.oschina.net/news/504567",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T06:33:30+00:00"
+    "checkedAt": "2026-12-31T12:46:50+00:00"
    }
   },
   {
@@ -897,7 +899,7 @@
     "finalUrl": "https://www.oschina.net/news/504566",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.12,
-    "checkedAt": "2026-12-30T06:33:32+00:00"
+    "checkedAt": "2026-12-31T12:46:51+00:00"
    }
   },
   {
@@ -914,7 +916,7 @@
     "finalUrl": "https://www.oschina.net/news/504563",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T06:33:19+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -931,7 +933,7 @@
     "finalUrl": "https://www.oschina.net/news/504562/mateone-0-3-0-released",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.03,
-    "checkedAt": "2026-12-30T06:33:19+00:00"
+    "checkedAt": "2026-12-31T12:46:43+00:00"
    }
   },
   {
@@ -948,7 +950,7 @@
     "finalUrl": "https://www.oschina.net/news/504561",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T06:33:20+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -965,7 +967,7 @@
     "finalUrl": "https://www.oschina.net/doc/866",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.12,
-    "checkedAt": "2026-12-30T06:33:29+00:00"
+    "checkedAt": "2026-12-31T12:46:51+00:00"
    }
   },
   {
@@ -982,7 +984,7 @@
     "finalUrl": "https://www.oschina.net/news/504556",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T06:33:29+00:00"
+    "checkedAt": "2026-12-31T12:46:52+00:00"
    }
   },
   {
@@ -999,7 +1001,7 @@
     "finalUrl": "https://www.oschina.net/news/504555",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.08,
-    "checkedAt": "2026-12-30T06:33:30+00:00"
+    "checkedAt": "2026-12-31T12:46:52+00:00"
    }
   },
   {
@@ -1016,7 +1018,7 @@
     "finalUrl": "https://www.oschina.net/news/504553",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T06:33:32+00:00"
+    "checkedAt": "2026-12-31T12:46:52+00:00"
    }
   },
   {
@@ -1033,7 +1035,7 @@
     "finalUrl": "https://www.oschina.net/news/504550",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T06:33:31+00:00"
+    "checkedAt": "2026-12-31T12:46:52+00:00"
    }
   },
   {
@@ -1050,7 +1052,7 @@
     "finalUrl": "https://www.oschina.net/news/504549",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.03,
-    "checkedAt": "2026-12-30T06:33:32+00:00"
+    "checkedAt": "2026-12-31T12:46:53+00:00"
    }
   },
   {
@@ -1067,7 +1069,7 @@
     "finalUrl": "https://www.oschina.net/news/504547",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T06:33:31+00:00"
+    "checkedAt": "2026-12-31T12:46:54+00:00"
    }
   },
   {
@@ -1084,7 +1086,7 @@
     "finalUrl": "https://www.oschina.net/news/504542",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T06:33:31+00:00"
+    "checkedAt": "2026-12-31T12:46:53+00:00"
    }
   },
   {
@@ -1118,7 +1120,7 @@
     "finalUrl": "https://www.ithome.com/1/048/808.htm",
     "pageTitle": "LG Innotek 将在 CES 2027 展出约 40 款物理 AI 产品，含人形机器人掌心镜头 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:23+00:00"
+    "checkedAt": "2026-12-31T12:46:47+00:00"
    }
   },
   {
@@ -1135,7 +1137,7 @@
     "finalUrl": "https://www.ithome.com/1/048/787.htm",
     "pageTitle": "腾讯混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:24+00:00"
+    "checkedAt": "2026-12-31T12:46:47+00:00"
    }
   },
   {
@@ -1152,7 +1154,7 @@
     "finalUrl": "https://www.ithome.com/1/048/784.htm",
     "pageTitle": "TCOMAS 公布 CES 2027 展品：进一步丰富液冷阵容，进军内存模组散热 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:24+00:00"
+    "checkedAt": "2026-12-31T12:46:48+00:00"
    }
   },
   {
@@ -1169,7 +1171,7 @@
     "finalUrl": "https://www.ithome.com/1/048/782.htm",
     "pageTitle": "OpenAI 被曝计划明年对外销售自研芯片，预计广告收入将覆盖全球免费用户成本 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:24+00:00"
+    "checkedAt": "2026-12-31T12:46:48+00:00"
    }
   },
   {
@@ -1186,7 +1188,7 @@
     "finalUrl": "https://www.ithome.com/1/048/780.htm",
     "pageTitle": "英伟达研究员透露公司正研发 2 万亿参数旗舰级 Nemotron 模型，预计 2027 年发布 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:24+00:00"
+    "checkedAt": "2026-12-31T12:46:48+00:00"
    }
   },
   {
@@ -1203,7 +1205,7 @@
     "finalUrl": "https://www.ithome.com/1/048/779.htm",
     "pageTitle": "TCL 115C12M 上市：超大尺寸 SQD-Mini LED 电视，5184 万象分区 II，XDR6500，69999 元 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:24+00:00"
+    "checkedAt": "2026-12-31T12:46:48+00:00"
    }
   },
   {
@@ -1220,7 +1222,7 @@
     "finalUrl": "https://www.ithome.com/1/048/778.htm",
     "pageTitle": "月之暗面 Kimi K3.2 Flash 模型 API 上线，支持 5 档推理强度 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:24+00:00"
+    "checkedAt": "2026-12-31T12:46:48+00:00"
    }
   },
   {
@@ -1237,7 +1239,7 @@
     "finalUrl": "https://www.ithome.com/1/048/777.htm",
     "pageTitle": "DRAM 直接堆叠在 GPU 上，消息称 SK 海力士明年拟推出 sHBM 样品 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:24+00:00"
+    "checkedAt": "2026-12-31T12:46:48+00:00"
    }
   },
   {
@@ -1254,7 +1256,7 @@
     "finalUrl": "https://www.ithome.com/1/048/775.htm",
     "pageTitle": "TCL SQD-Mini LED 电视 115X11M 上线：20736 万象分区 II，XDR10000 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:24+00:00"
+    "checkedAt": "2026-12-31T12:46:48+00:00"
    }
   },
   {
@@ -1271,7 +1273,7 @@
     "finalUrl": "https://www.ithome.com/1/048/773.htm",
     "pageTitle": "摩尔线程拟发布 MTT S6000 等多款新品，应用于 AI 大模型训练、推理等 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:24+00:00"
+    "checkedAt": "2026-12-31T12:46:48+00:00"
    }
   },
   {
@@ -1288,7 +1290,7 @@
     "finalUrl": "https://www.ithome.com/1/048/771.htm",
     "pageTitle": "渣打银行亚洲多地网银再度服务中断，官方称“与安全事件无关” - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:24+00:00"
+    "checkedAt": "2026-12-31T12:46:48+00:00"
    }
   },
   {
@@ -1305,7 +1307,7 @@
     "finalUrl": "https://www.ithome.com/1/048/766.htm",
     "pageTitle": "图灵量子 QuSlim 1.0 发布，量子算法助力降低大模型推理成本 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:24+00:00"
+    "checkedAt": "2026-12-31T12:46:48+00:00"
    }
   },
   {
@@ -1322,7 +1324,7 @@
     "finalUrl": "https://www.ithome.com/1/048/722.htm",
     "pageTitle": "调查：2027 年韩国大企业研发招聘将收缩，IT 行业受 AI 影响最为明显 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:24+00:00"
+    "checkedAt": "2026-12-31T12:46:48+00:00"
    }
   },
   {
@@ -1339,7 +1341,7 @@
     "finalUrl": "https://www.ithome.com/1/048/720.htm",
     "pageTitle": "南京启动首批词元券（Token 券）兑付，单个主体最高补贴 500 万元 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:24+00:00"
+    "checkedAt": "2026-12-31T12:46:48+00:00"
    }
   },
   {
@@ -1356,7 +1358,7 @@
     "finalUrl": "https://www.ithome.com/1/048/716.htm",
     "pageTitle": "拓竹为涉大疆竞业纠纷员工兜底：支持维权，承担其相应经济负担 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:24+00:00"
+    "checkedAt": "2026-12-31T12:46:48+00:00"
    }
   },
   {
@@ -1373,7 +1375,7 @@
     "finalUrl": "https://www.ithome.com/1/048/714.htm",
     "pageTitle": "立讯精密旗下湖州立讯取得摩托车生产资质：定位“摆渡人”，不做自有品牌 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:24+00:00"
+    "checkedAt": "2026-12-31T12:46:48+00:00"
    }
   },
   {
@@ -1390,7 +1392,7 @@
     "finalUrl": "https://www.ithome.com/1/048/713.htm",
     "pageTitle": "曾承诺“买断无订阅”：Rabbit R1 取消所有免费 AI 功能，年费超硬件原价 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:24+00:00"
+    "checkedAt": "2026-12-31T12:46:48+00:00"
    }
   },
   {
@@ -1407,7 +1409,7 @@
     "finalUrl": "https://www.ithome.com/1/048/712.htm",
     "pageTitle": "布局核能电池汽车？吉利汽车集团急聘核能新型能源专家，负责车用动力系统机理研究等 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:24+00:00"
+    "checkedAt": "2026-12-31T12:46:49+00:00"
    }
   },
   {
@@ -1424,7 +1426,7 @@
     "finalUrl": "https://www.ithome.com/1/048/709.htm",
     "pageTitle": "消息称英伟达重组 AI 芯片测试部门，以应对 GPU 设计复杂度不断提升 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:24+00:00"
+    "checkedAt": "2026-12-31T12:46:49+00:00"
    }
   },
   {
@@ -1441,7 +1443,7 @@
     "finalUrl": "https://www.ithome.com/1/048/668.htm",
     "pageTitle": "VGN 发布蜻蜓 F2 V2 系列鼠标：重约 43g，首发 179 元起 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:25+00:00"
+    "checkedAt": "2026-12-31T12:46:49+00:00"
    }
   },
   {
@@ -1458,7 +1460,7 @@
     "finalUrl": "https://www.ithome.com/1/048/661.htm",
     "pageTitle": "零跑汽车徐军出任首任轮值 CEO，曹力转任国内营销负责人 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:24+00:00"
+    "checkedAt": "2026-12-31T12:46:49+00:00"
    }
   },
   {
@@ -1475,7 +1477,7 @@
     "finalUrl": "https://www.ithome.com/1/048/648.htm",
     "pageTitle": "宇树全开源 Unitree Dex5-S 转笔与遥操新技能 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:25+00:00"
+    "checkedAt": "2026-12-31T12:46:49+00:00"
    }
   },
   {
@@ -1492,7 +1494,7 @@
     "finalUrl": "https://www.ithome.com/1/048/635.htm",
     "pageTitle": "华为 WATCH 6 系列智能手表开推鸿蒙 HarmonyOS 7.0.0.130 版本，新增支持双手机通话管理 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:25+00:00"
+    "checkedAt": "2026-12-31T12:46:49+00:00"
    }
   },
   {
@@ -1509,7 +1511,7 @@
     "finalUrl": "https://www.ithome.com/1/048/615.htm",
     "pageTitle": "国办印发科学素质实施方案：2030 年公民具备科学素质比例达 22%，加强中小学 AI 教育 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:25+00:00"
+    "checkedAt": "2026-12-31T12:46:49+00:00"
    }
   },
   {
@@ -1526,7 +1528,7 @@
     "finalUrl": "https://www.ifanr.com/1704735?utm_source=rss&utm_medium=rss&utm_campaign",
     "pageTitle": "花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德 | 爱范儿",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:28+00:00"
+    "checkedAt": "2026-12-31T12:46:49+00:00"
    }
   },
   {
@@ -1543,7 +1545,7 @@
     "finalUrl": "https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign",
     "pageTitle": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」 | 爱范儿",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:29+00:00"
+    "checkedAt": "2026-12-31T12:46:50+00:00"
    }
   },
   {
@@ -1560,7 +1562,7 @@
     "finalUrl": "https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign",
     "pageTitle": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密 | 爱范儿",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:28+00:00"
+    "checkedAt": "2026-12-31T12:46:50+00:00"
    }
   },
   {
@@ -1577,7 +1579,7 @@
     "finalUrl": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign",
     "pageTitle": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻 | 爱范儿",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:16+00:00"
+    "checkedAt": "2026-12-31T12:46:43+00:00"
    }
   },
   {
@@ -1594,7 +1596,7 @@
     "finalUrl": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign",
     "pageTitle": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI | 爱范儿",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:31+00:00"
+    "checkedAt": "2026-12-31T12:46:53+00:00"
    }
   },
   {
@@ -1611,7 +1613,7 @@
     "finalUrl": "https://www.leiphone.com/category/ai/HbpHZyHFdEmcX5fc.html",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:17+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -1628,7 +1630,7 @@
     "finalUrl": "https://www.leiphone.com/category/industrynews/QI1XlxLPunrK3POQ.html",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:18+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -1645,7 +1647,7 @@
     "finalUrl": "https://www.leiphone.com/category/ai/TykGzWkzqMdjxGSl.html",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:19+00:00"
+    "checkedAt": "2026-12-31T12:46:45+00:00"
    }
   },
   {
@@ -1662,7 +1664,7 @@
     "finalUrl": "https://www.leiphone.com/category/transportation/XuZGjDKrhIoETY4r.html",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:19+00:00"
+    "checkedAt": "2026-12-31T12:46:45+00:00"
    }
   },
   {
@@ -1679,7 +1681,7 @@
     "finalUrl": "https://www.leiphone.com/category/industrynews/p4tkQk6WksgRHYxw.html",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:20+00:00"
+    "checkedAt": "2026-12-31T12:46:45+00:00"
    }
   },
   {
@@ -1696,7 +1698,7 @@
     "finalUrl": "https://www.leiphone.com/category/transportation/NjkgTkkk8Ne1EHAL.html",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:19+00:00"
+    "checkedAt": "2026-12-31T12:46:45+00:00"
    }
   },
   {
@@ -1713,7 +1715,7 @@
     "finalUrl": "https://www.leiphone.com/category/industrynews/FzgaqFvXqOpDldbW.html",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:20+00:00"
+    "checkedAt": "2026-12-31T12:46:45+00:00"
    }
   },
   {
@@ -1730,7 +1732,7 @@
     "finalUrl": "https://www.leiphone.com/category/academic/iEsg4GVd4Y5ude55.html",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:20+00:00"
+    "checkedAt": "2026-12-31T12:46:45+00:00"
    }
   },
   {
@@ -1747,7 +1749,7 @@
     "finalUrl": "https://www.leiphone.com/category/ai/klv8cIpXh0EvU9hx.html",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:21+00:00"
+    "checkedAt": "2026-12-31T12:46:46+00:00"
    }
   },
   {
@@ -1764,7 +1766,7 @@
     "finalUrl": "https://www.leiphone.com/category/industrynews/4QZJ2TA3thvI40nu.html",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:21+00:00"
+    "checkedAt": "2026-12-31T12:46:46+00:00"
    }
   },
   {
@@ -1781,7 +1783,7 @@
     "finalUrl": "https://www.leiphone.com/category/industrynews/lfK9rqQd3VgzH0hF.html",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:20+00:00"
+    "checkedAt": "2026-12-31T12:46:46+00:00"
    }
   },
   {
@@ -1798,7 +1800,7 @@
     "finalUrl": "https://www.leiphone.com/category/industrynews/WSK32LpqjjuX3j11.html",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:22+00:00"
+    "checkedAt": "2026-12-31T12:46:46+00:00"
    }
   },
   {
@@ -1815,7 +1817,7 @@
     "finalUrl": "https://www.leiphone.com/category/chipdesign/yYAtUchKGfabiRwf.html",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:21+00:00"
+    "checkedAt": "2026-12-31T12:46:48+00:00"
    }
   },
   {
@@ -1832,7 +1834,7 @@
     "finalUrl": "https://www.leiphone.com/category/industrynews/Ax9iapliJjP5znHj.html",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:21+00:00"
+    "checkedAt": "2026-12-31T12:46:47+00:00"
    }
   },
   {
@@ -1849,7 +1851,7 @@
     "finalUrl": "https://www.leiphone.com/category/industrynews/nIbYFG9t4LrZUIyb.html",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:22+00:00"
+    "checkedAt": "2026-12-31T12:46:47+00:00"
    }
   },
   {
@@ -1866,7 +1868,7 @@
     "finalUrl": "https://www.leiphone.com/category/industrynews/kTsYhQrz1imCytVT.html",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:22+00:00"
+    "checkedAt": "2026-12-31T12:46:48+00:00"
    }
   },
   {
@@ -1883,7 +1885,7 @@
     "finalUrl": "https://www.leiphone.com/category/academic/aNAwSDA4qYhZ4dPI.html",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:23+00:00"
+    "checkedAt": "2026-12-31T12:46:47+00:00"
    }
   },
   {
@@ -1900,7 +1902,7 @@
     "finalUrl": "https://www.leiphone.com/category/industrynews/HZTaDf9kV2fcxJ1u.html",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:23+00:00"
+    "checkedAt": "2026-12-31T12:46:48+00:00"
    }
   },
   {
@@ -1917,7 +1919,7 @@
     "finalUrl": "https://www.leiphone.com/category/industrynews/LHlvHsRV5l6MYiGX.html",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:24+00:00"
+    "checkedAt": "2026-12-31T12:46:49+00:00"
    }
   },
   {
@@ -1934,7 +1936,7 @@
     "finalUrl": "https://dev.to/suraj_kumarjha_48d97a177/a-29-30c-fee-on-5-is-it-44-or-45-cents-4j74",
     "pageTitle": "A 2.9% + 30¢ fee on $5: is it 44 or 45 cents? - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:18+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -1951,7 +1953,7 @@
     "finalUrl": "https://dev.to/monfardinel/running-github-actions-on-aws-codebuild-with-terraform-170j",
     "pageTitle": "Running GitHub Actions on AWS CodeBuild with Terraform - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:18+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -1968,7 +1970,7 @@
     "finalUrl": "https://dev.to/joejoereyprog/i-built-a-desktop-pet-that-chats-through-a-local-ollama-model-4cfj",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:18+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -1985,7 +1987,7 @@
     "finalUrl": "https://dev.to/bbt-zh/zai-osfoundry-bi-jiao-claude-code-he-codexyao-wen-ji-ti-cai-kan-de-chu-chai-bie--553",
     "pageTitle": "在 osFoundry 比較 Claude Code 和 Codex，要問幾題才看得出差別？ - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:18+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -2002,7 +2004,7 @@
     "finalUrl": "https://dev.to/mateusz-dev/an-esp32-obd2-car-logger-built-with-ai-hardware-is-the-limit-393g",
     "pageTitle": "An ESP32 OBD2 Car Logger Built With AI: Hardware Is the Limit - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:18+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -2019,7 +2021,7 @@
     "finalUrl": "https://dev.to/nightmaretv/we-fixed-one-sentence-and-rolled-our-website-back-by-1411-commits-45no",
     "pageTitle": "We fixed one sentence and rolled our website back by 1,411 commits - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:18+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -2036,7 +2038,7 @@
     "finalUrl": "https://dev.to/viswaretas_kotra/vllm-vs-lmdeploy-which-llm-serving-engine-is-faster-and-easier-to-run-16pj",
     "pageTitle": "vLLM vs LMDeploy: which LLM serving engine is faster and easier to run? - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:18+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -2053,7 +2055,7 @@
     "finalUrl": "https://dev.to/techmaven_dev/a-200-ok-is-a-weak-test-for-a-public-share-link-2ph9",
     "pageTitle": "A 200 OK is a weak test for a public share link - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:18+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -2070,7 +2072,7 @@
     "finalUrl": "https://dev.to/devpingsaas/my-agent-said-it-was-done-now-it-has-to-pass-the-tests-first-3o8n",
     "pageTitle": "My agent said it was done. Now it has to pass the tests first. - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:18+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -2087,7 +2089,7 @@
     "finalUrl": "https://dev.to/dailytechi/self-hosting-explained-running-your-own-tools-instead-of-renting-them-3o1g",
     "pageTitle": "Self-Hosting Explained: Running Your Own Tools Instead of Renting Them - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:18+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -2104,7 +2106,7 @@
     "finalUrl": "https://dev.to/dailytechi/horizon-ai-news-radar-tutorial-build-your-own-free-ai-news-feed-1n1",
     "pageTitle": "Horizon AI News Radar Tutorial: Build Your Own Free AI News Feed - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:18+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -2121,7 +2123,7 @@
     "finalUrl": "https://dev.to/cherry_yan_871261020c032a/i-audited-14-open-source-ai-music-models-why-6-have-split-code-vs-weight-licenses-2026-dataset--3fic",
     "pageTitle": "I Audited 14 Open-Source AI Music Models: Why 6 Have Split Code vs. Weight Licenses (2026 Dataset + Verifier) - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:18+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -2138,7 +2140,7 @@
     "finalUrl": "https://dev.to/nicolas_vbgh/you-cant-max-all-six-stats-54gm",
     "pageTitle": "You Can't Max All - DEV Community",
     "titleMatch": 0.67,
-    "checkedAt": "2026-12-30T06:33:18+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -2155,7 +2157,7 @@
     "finalUrl": "https://dev.to/mateus_florncio/how-to-check-if-chatgpt-recommends-your-brand-34h8",
     "pageTitle": "How to check if ChatGPT recommends your brand - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:18+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -2189,7 +2191,7 @@
     "finalUrl": "https://dev.to/botslavehq/two-way-sync-conflicts-decide-which-system-owns-each-field-154k",
     "pageTitle": "Two-Way Sync Conflicts: Decide Which System Owns Each Field - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:17+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -2206,7 +2208,7 @@
     "finalUrl": "https://dev.to/veknyreai/run-13-passed-refusal-post-check-took-our-3b-brain-to-911-3m49",
     "pageTitle": "Run 13 passed: refusal post-check took our 3B brain to 9/11 - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:17+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -2223,7 +2225,7 @@
     "finalUrl": "https://dev.to/houssain_elmarouni_09942/an-empty-api-response-told-the-agent-nothing-my-fix-is-now-in-googles-adk-10cg",
     "pageTitle": "An empty API response told the agent nothing. My fix is now in Google's ADK. - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:17+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -2240,7 +2242,7 @@
     "finalUrl": "https://dev.to/chenyuan20509/openssh-107-changed-ssh-keygens-default-to-ecdsa-p-384-what-breaks-in-scripts-configs-and-1a02",
     "pageTitle": "OpenSSH 10.7 Changed ssh-keygen's Default to ECDSA P-384: What Breaks in Scripts, Configs, and Defaults - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:18+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -2257,7 +2259,7 @@
     "finalUrl": "https://dev.to/copyleftdev/i-hid-seven-bits-in-a-lowercase-g-then-i-deleted-it-3ggi",
     "pageTitle": "I hid seven bits in a lowercase g. Then I deleted it. - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:18+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -2274,7 +2276,7 @@
     "finalUrl": "https://dev.to/idlecultivation/idle-rpg-updates-the-opening-rebuilt-and-a-politer-market-1h4e",
     "pageTitle": "Idle rpg updates: the opening rebuilt and a politer market - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:18+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -2291,7 +2293,7 @@
     "finalUrl": "https://dev.to/modelito/grok-48-is-not-out-yet-how-to-read-musks-568-benchmark-chart-400p",
     "pageTitle": "Grok 4.8 is not out yet: a private beta and an unconfirmed 56.8 score - DEV Community",
     "titleMatch": 0.44,
-    "checkedAt": "2026-12-30T06:33:18+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -2308,7 +2310,7 @@
     "finalUrl": "https://dev.to/modelito/codex-cloud-now-previews-iphone-apps-without-xcode-you-still-need-a-mac-to-install-them-5c67",
     "pageTitle": "Codex Cloud now previews iPhone apps without Xcode. You still need a Mac to install them - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:18+00:00"
+    "checkedAt": "2026-12-31T12:46:44+00:00"
    }
   },
   {
@@ -2325,7 +2327,7 @@
     "finalUrl": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
     "pageTitle": "AI's gift to workers in 2027 could be more security holes to patch | TechCrunch",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:17+00:00"
+    "checkedAt": "2026-12-31T12:46:43+00:00"
    }
   },
   {
@@ -2342,7 +2344,7 @@
     "finalUrl": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
     "pageTitle": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 | TechCrunch",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:17+00:00"
+    "checkedAt": "2026-12-31T12:46:43+00:00"
    }
   },
   {
@@ -2427,7 +2429,7 @@
     "finalUrl": "https://github.com/Spidertox-Labs/Antitox-vscode-extension",
     "pageTitle": "GitHub - Spidertox-Labs/Antitox-vscode-extension: AntiTox Code for VS Code (formerly Intelli) — Antigravity, Claude Code, Codex & OpenCode chat sidebar + Connect to Phone pairing. · GitHub",
     "titleMatch": 0.33,
-    "checkedAt": "2026-12-30T06:33:31+00:00"
+    "checkedAt": "2026-12-31T12:46:52+00:00"
    }
   },
   {
@@ -2444,7 +2446,7 @@
     "finalUrl": "https://www.oschina.net/news/504607",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:39+00:00"
    }
   },
   {
@@ -2461,7 +2463,7 @@
     "finalUrl": "https://www.oschina.net/news/504604",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.05,
-    "checkedAt": "2026-12-30T06:33:16+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -2478,7 +2480,7 @@
     "finalUrl": "https://www.oschina.net/news/504603",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.04,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -2495,7 +2497,7 @@
     "finalUrl": "https://www.oschina.net/news/504601",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T06:33:17+00:00"
+    "checkedAt": "2026-12-31T12:46:40+00:00"
    }
   },
   {
@@ -2512,7 +2514,7 @@
     "finalUrl": "https://www.oschina.net/news/504600",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.04,
-    "checkedAt": "2026-12-30T06:33:16+00:00"
+    "checkedAt": "2026-12-31T12:46:42+00:00"
    }
   },
   {
@@ -2529,7 +2531,7 @@
     "finalUrl": "https://www.ifanr.com/1705017?utm_source=rss&utm_medium=rss&utm_campaign",
     "pageTitle": "早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架 | 爱范儿",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:16+00:00"
+    "checkedAt": "2026-12-31T12:46:42+00:00"
    }
   },
   {
@@ -2563,7 +2565,7 @@
     "finalUrl": "https://www.ithome.com/1/049/001.htm",
     "pageTitle": "MTT E300 装入人形机器人，摩尔线程推出具身智能全栈平台 MT LambdaX - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:14+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -2580,7 +2582,7 @@
     "finalUrl": "https://www.ithome.com/1/048/977.htm",
     "pageTitle": "“令人失望”：曝三星 Galaxy S27 Ultra 手机 3 倍变焦 AI 味太重 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:14+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -2597,7 +2599,7 @@
     "finalUrl": "https://www.ithome.com/1/048/967.htm",
     "pageTitle": "摩尔线程 MUSA 6 全栈软硬件一体化解决方案发布，国内首发支持 Windows 和 WSL - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:14+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -2614,7 +2616,7 @@
     "finalUrl": "https://www.ithome.com/1/048/941.htm",
     "pageTitle": "摩尔线程新品两连发：“发烧级 PC”MTT Gaming Monster、超级智能工作站 MTT Token Studio - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -2631,7 +2633,7 @@
     "finalUrl": "https://www.ithome.com/1/048/937.htm",
     "pageTitle": "蚂蚁灵波完成 60 亿元 A 轮融资，加速具身原生基础模型研发、商业化落地 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -2648,7 +2650,7 @@
     "finalUrl": "https://www.ithome.com/1/048/936.htm",
     "pageTitle": "96GB 超大显存！摩尔线程 MTT S180 全功能显卡发布，3A 游戏大作全部畅玩 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -2665,7 +2667,7 @@
     "finalUrl": "https://www.ithome.com/1/048/933.htm",
     "pageTitle": "AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -2682,7 +2684,7 @@
     "finalUrl": "https://www.ithome.com/1/048/915.htm",
     "pageTitle": "摩尔线程 MTT T1000 数据中心级 AI 推理 GPU 发布：192GB 显存，还有 32 卡互联超节点 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -2699,7 +2701,7 @@
     "finalUrl": "https://www.ithome.com/1/048/908.htm",
     "pageTitle": "定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -2716,7 +2718,7 @@
     "finalUrl": "https://www.ithome.com/1/048/902.htm",
     "pageTitle": "摩尔线程第一台 AI 智算服务器 MTT SGX6000H 发布，号称单台性能强于“国际旗舰 BXXX” - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -2733,7 +2735,7 @@
     "finalUrl": "https://www.ithome.com/1/048/895.htm",
     "pageTitle": "命中率 25%：马斯克两年立下 28 个特斯拉 Flag，只兑现了 7 个 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -2750,7 +2752,7 @@
     "finalUrl": "https://www.ithome.com/1/048/893.htm",
     "pageTitle": "摩尔线程夸娥 3.0 十万卡超级智算集群发布，支持 10 万亿参数 AI 训练 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -2767,7 +2769,7 @@
     "finalUrl": "https://www.ithome.com/1/048/891.htm",
     "pageTitle": "三呆科技（Sand.ai）开源 MAGI-2 视频生成模型，支持多场景生成与多硬件适配 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -2784,7 +2786,7 @@
     "finalUrl": "https://www.ithome.com/1/048/890.htm",
     "pageTitle": "曝马斯克的 Grok 4.8 智能指数将超越 Gemini 4 Neon，有望跻身全球第四 AI - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -2801,7 +2803,7 @@
     "finalUrl": "https://www.ithome.com/1/048/888.htm",
     "pageTitle": "上海：加快推动 L3、L4 级自动驾驶汽车量产应用 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -2818,7 +2820,7 @@
     "finalUrl": "https://www.ithome.com/1/048/880.htm",
     "pageTitle": "上海：加强具身模型、操作系统、具身智能芯片、高性能电池、关节模组、灵巧手等软硬件攻关 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -2835,7 +2837,7 @@
     "finalUrl": "https://www.ithome.com/1/048/873.htm",
     "pageTitle": "马斯克反驳“赢家通吃”论，称光速限制将催生海量 AI 超级智能 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -2852,7 +2854,7 @@
     "finalUrl": "https://www.ithome.com/1/048/872.htm",
     "pageTitle": "违规收集个人信息、窗口乱跳转，工信部通报 41 款 App 及 SDK - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -2869,7 +2871,7 @@
     "finalUrl": "https://www.ithome.com/1/048/871.htm",
     "pageTitle": "苹果诉 OpenAI 窃取商业秘密案新进展：法院要求 OpenAI 提交相关文件，苹果需缩小取证范围 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -2886,7 +2888,7 @@
     "finalUrl": "https://www.ithome.com/1/048/870.htm",
     "pageTitle": "摩尔线程官宣 MUSA 中国开发者数量超 100 万，开源项目超 300 个 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -2903,7 +2905,7 @@
     "finalUrl": "https://www.ithome.com/1/048/867.htm",
     "pageTitle": "AI 冲击音乐人“饭碗”，过半韩国音乐表演者预计将导致表演收入减少 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -2920,7 +2922,7 @@
     "finalUrl": "https://www.ithome.com/1/048/865.htm",
     "pageTitle": "一段手机视频，GPT-6.3 Astra AI 还原出可漫步的 3D 卧室 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -2937,7 +2939,7 @@
     "finalUrl": "https://www.ithome.com/1/048/853.htm",
     "pageTitle": "索尼 PS5 Pro 原生运行微软 Win11 跑分曝光，追平 RTX 3070 Ti - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:42+00:00"
    }
   },
   {
@@ -2954,7 +2956,7 @@
     "finalUrl": "https://www.ithome.com/1/048/850.htm",
     "pageTitle": "通过对话就能检测可疑文件，国家计算机病毒协同分析平台推出智能体技能包 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:42+00:00"
    }
   },
   {
@@ -2971,7 +2973,7 @@
     "finalUrl": "https://www.ithome.com/1/048/845.htm",
     "pageTitle": "VZMORE 预告 AX9 Max (Gen 2) 迷你主机，首批采用 LPCAMM2 内存模组 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:42+00:00"
    }
   },
   {
@@ -2988,7 +2990,7 @@
     "finalUrl": "https://www.ithome.com/1/048/844.htm",
     "pageTitle": "微软更新 Copilot Cowork 模型清单：5 款 Claude 在列，自家 MAI 缺席 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:42+00:00"
    }
   },
   {
@@ -3005,7 +3007,7 @@
     "finalUrl": "https://www.ithome.com/1/048/841.htm",
     "pageTitle": "英国监管机构提醒消费者：别把你的银行密码交给 AI 智能体 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:42+00:00"
    }
   },
   {
@@ -3022,7 +3024,7 @@
     "finalUrl": "https://www.ithome.com/1/048/836.htm",
     "pageTitle": "三星首款“安卓本”新线索浮出水面，Bixby 代码暗示 AI 键唤醒、文本拖放等功能 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:42+00:00"
    }
   },
   {
@@ -3039,7 +3041,7 @@
     "finalUrl": "https://www.ithome.com/1/048/831.htm",
     "pageTitle": "华为何刚预热 FreeClip 2 耳夹耳机匠心系列：充电盒变身“玲珑宝匣”，用上细木镶嵌手艺 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:42+00:00"
    }
   },
   {
@@ -3056,7 +3058,7 @@
     "finalUrl": "https://www.ithome.com/1/048/828.htm",
     "pageTitle": "华硕预告新一代灵耀双屏笔记本：“新一代 DUO”即将到来 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:16+00:00"
+    "checkedAt": "2026-12-31T12:46:42+00:00"
    }
   },
   {
@@ -3073,7 +3075,7 @@
     "finalUrl": "https://www.ithome.com/1/048/827.htm",
     "pageTitle": "《幻兽帕鲁》开发商 Pocketpair 高管认为 Steam 不应封禁 AI 游戏，交给评价机制自然淘汰即可 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:17+00:00"
+    "checkedAt": "2026-12-31T12:46:43+00:00"
    }
   },
   {
@@ -3090,7 +3092,7 @@
     "finalUrl": "https://omalled.com/projects/apps/uncraq/",
     "pageTitle": "Uncraq: Put Humpty Dumpty back together with AI in your browser | Daniel O’Malley",
     "titleMatch": 0.8,
-    "checkedAt": "2026-12-30T06:33:31+00:00"
+    "checkedAt": "2026-12-31T12:46:52+00:00"
    }
   },
   {
@@ -3107,7 +3109,7 @@
     "finalUrl": "https://dev.to/mm_tamur/how-much-does-a-shorter-test-log-actually-save-during-a-bug-fix-5097",
     "pageTitle": "How much does a shorter test log actually save during a bug fix? - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:14+00:00"
+    "checkedAt": "2026-12-31T12:46:40+00:00"
    }
   },
   {
@@ -3124,7 +3126,7 @@
     "finalUrl": "https://dev.to/anil_nhayade_0a5eba0ee64e/from-announced-capacity-to-useful-ai-compute-110j",
     "pageTitle": "From Announced Capacity to Useful AI Compute - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:14+00:00"
+    "checkedAt": "2026-12-31T12:46:40+00:00"
    }
   },
   {
@@ -3141,7 +3143,7 @@
     "finalUrl": "https://dev.to/pulsar-k/google-antigravity-year-end-mega-drop-v2431-free-remote-agents-2-way-plugin-sync-mobile-ui--12f4",
     "pageTitle": "Google Antigravity Year-End Mega Drop (v2.43.1): Free Remote Agents, 2-Way Plugin Sync, Mobile UI & Stitch Design - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:14+00:00"
+    "checkedAt": "2026-12-31T12:46:40+00:00"
    }
   },
   {
@@ -3158,7 +3160,7 @@
     "finalUrl": "https://dev.to/bbt-it/trovare-i-conflitti-tra-i-worktree-di-claude-code-prima-del-merge-con-git-merge-tree-e-osfoundry-3fjk",
     "pageTitle": "Trovare i conflitti tra i worktree di Claude Code prima del merge, con git merge-tree e osFoundry - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:14+00:00"
+    "checkedAt": "2026-12-31T12:46:40+00:00"
    }
   },
   {
@@ -3175,7 +3177,7 @@
     "finalUrl": "https://dev.to/abdullahbinamin/production-incident-007-traffic-doubled-no-new-instances-launched-33mi",
     "pageTitle": "Production Incident #007: Traffic Doubled. No New Instances Launched. - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:14+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -3192,7 +3194,7 @@
     "finalUrl": "https://dev.to/anilkkcs/will-ai-reduce-jobs-in-the-future-or-create-more-employment-opportunities-3pp1",
     "pageTitle": "Will AI Reduce Jobs in the Future or Create More Employment Opportunities? - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:14+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -3209,7 +3211,7 @@
     "finalUrl": "https://dev.to/wowsql/the-password-was-correct-so-why-did-login-return-no-session-1067",
     "pageTitle": "The password was correct. So why did login return no session? - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:14+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -3226,7 +3228,7 @@
     "finalUrl": "https://sspai.com/post/121835",
     "pageTitle": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等 - 少数派",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:16+00:00"
+    "checkedAt": "2026-12-31T12:46:42+00:00"
    }
   },
   {
@@ -3243,7 +3245,7 @@
     "finalUrl": "https://www.leiphone.com/category/industrynews/tWWkJ2W2MUzyv2QJ.html",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:14+00:00"
+    "checkedAt": "2026-12-31T12:46:40+00:00"
    }
   },
   {
@@ -3260,7 +3262,7 @@
     "finalUrl": "https://www.techmeme.com/261229/p3#a261229p3",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:43+00:00"
+    "checkedAt": "2026-12-31T12:46:40+00:00"
    }
   },
   {
@@ -3277,7 +3279,7 @@
     "finalUrl": "https://www.techmeme.com/261229/p1#a261229p1",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:43+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -3294,7 +3296,7 @@
     "finalUrl": "https://www.techmeme.com/261228/p24#a261228p24",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:43+00:00"
+    "checkedAt": "2026-12-31T12:46:43+00:00"
    }
   },
   {
@@ -3311,7 +3313,7 @@
     "finalUrl": "https://dev.to/discovia-media/i-asked-claude-for-json-on-20-messy-invoices-zero-of-40-replies-were-valid-json-until-i-added-one-mei",
     "pageTitle": "I asked Claude for JSON on 20 messy invoices. Zero of 40 replies were valid JSON until I added one flag. - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:41+00:00"
+    "checkedAt": "2026-12-31T12:46:38+00:00"
    }
   },
   {
@@ -3328,7 +3330,7 @@
     "finalUrl": "https://dev.to/quietmethod01/testing-open-source-eldoc-idp-oss-document-ai-on-poor-quality-scans-and-complex-multi-page-pdfs-1p7e",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:38+00:00"
    }
   },
   {
@@ -3345,7 +3347,7 @@
     "finalUrl": "https://dev.to/damir-karimov/claude-code-hooks-what-each-one-does-25j6",
     "pageTitle": "Claude Code Hooks: What Each One Does - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:38+00:00"
    }
   },
   {
@@ -3362,7 +3364,7 @@
     "finalUrl": "https://dev.to/xsgunfzqkobl/how-to-compare-llm-api-providers-a-practical-checklist-for-developers-7kd",
     "pageTitle": "How to Compare LLM API Providers: A Practical Checklist for Developers - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:38+00:00"
    }
   },
   {
@@ -3379,7 +3381,7 @@
     "finalUrl": "https://dev.to/r7lab/shipping-a-two-origin-open-agentic-web-trust-mesh-zero-daemons-live-mcp-tls-13-ml-kem-e16",
     "pageTitle": "Shipping a Two-Origin Open Agentic Web Trust Mesh (Zero Daemons, Live MCP + TLS 1.3 ML-KEM) - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:38+00:00"
    }
   },
   {
@@ -3396,7 +3398,7 @@
     "finalUrl": "https://dev.to/jbvk/creating-your-own-streaming-service-with-aws-10aa",
     "pageTitle": "Creating your own streaming service with AWS - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:38+00:00"
    }
   },
   {
@@ -3413,7 +3415,7 @@
     "finalUrl": "https://dev.to/iamayuv/your-agent-doesnt-need-a-better-prompt-it-needs-a-harness-1ga5",
     "pageTitle": "Your agent doesn't need a better prompt. It needs a harness. - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:38+00:00"
    }
   },
   {
@@ -3430,7 +3432,7 @@
     "finalUrl": "https://dev.to/crisplostudio/why-excel-silently-corrupts-shopify-woocommerce-barcodes-to-123e11-and-how-to-catch-it-before-5d17",
     "pageTitle": "Why Excel Silently Corrupts Shopify & WooCommerce Barcodes to 1.23E+11 (and How to Catch It Before Import) - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:38+00:00"
    }
   },
   {
@@ -3447,7 +3449,7 @@
     "finalUrl": "https://dev.to/ccxt/combine-three-btc-hourly-feeds-into-one-table-binance-bybit-and-okx-with-ccxt-in-python-484g",
     "pageTitle": "Combine three BTC hourly feeds into one table — Binance, Bybit and OKX with CCXT in Python - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:38+00:00"
    }
   },
   {
@@ -3464,7 +3466,7 @@
     "finalUrl": "https://dev.to/abhinash_kumar/your-clients-website-returns-200-ok-it-can-still-be-dead-2ll0",
     "pageTitle": "Your client's website returns 200 OK. It can still be dead. - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:38+00:00"
    }
   },
   {
@@ -3481,7 +3483,7 @@
     "finalUrl": "https://dev.to/breadboardnotes/mqtt-from-an-esp32-the-exact-bytes-on-the-wire-captured-from-a-real-broker-35ni",
     "pageTitle": "MQTT from an ESP32: the exact bytes on the wire, captured from a real broker - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:38+00:00"
    }
   },
   {
@@ -3498,7 +3500,7 @@
     "finalUrl": "https://36kr.com/p/4133201263732232?f=rss",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:45+00:00"
+    "checkedAt": "2026-12-31T12:46:53+00:00"
    }
   },
   {
@@ -3515,7 +3517,7 @@
     "finalUrl": "https://36kr.com/p/4133140513679111?f=rss",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:48+00:00"
+    "checkedAt": "2026-12-31T12:46:54+00:00"
    }
   },
   {
@@ -3532,7 +3534,7 @@
     "finalUrl": "https://36kr.com/p/4133152528492289?f=rss",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:46+00:00"
+    "checkedAt": "2026-12-31T12:46:54+00:00"
    }
   },
   {
@@ -3549,7 +3551,7 @@
     "finalUrl": "https://36kr.com/p/4133103957550852?f=rss",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:51+00:00"
+    "checkedAt": "2026-12-31T12:46:54+00:00"
    }
   },
   {
@@ -3566,7 +3568,7 @@
     "finalUrl": "https://36kr.com/p/4133022027245058?f=rss",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:46+00:00"
+    "checkedAt": "2026-12-31T12:46:55+00:00"
    }
   },
   {
@@ -3583,7 +3585,7 @@
     "finalUrl": "https://36kr.com/p/4133044748674562?f=rss",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:47+00:00"
+    "checkedAt": "2026-12-31T12:46:55+00:00"
    }
   },
   {
@@ -3634,7 +3636,7 @@
     "finalUrl": "https://36kr.com/newsflashes/4133183847114504?f=rss",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:46+00:00"
+    "checkedAt": "2026-12-31T12:46:53+00:00"
    }
   },
   {
@@ -3651,7 +3653,7 @@
     "finalUrl": "https://36kr.com/newsflashes/4133151549744646?f=rss",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:45+00:00"
+    "checkedAt": "2026-12-31T12:46:55+00:00"
    }
   },
   {
@@ -3668,7 +3670,7 @@
     "finalUrl": "https://36kr.com/newsflashes/4133179122787840?f=rss",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:46+00:00"
+    "checkedAt": "2026-12-31T12:46:54+00:00"
    }
   },
   {
@@ -3685,7 +3687,7 @@
     "finalUrl": "https://36kr.com/newsflashes/4133150600259329?f=rss",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:46+00:00"
+    "checkedAt": "2026-12-31T12:46:54+00:00"
    }
   },
   {
@@ -3702,7 +3704,7 @@
     "finalUrl": "https://www.qbitai.com/2026/12/520025.html",
     "pageTitle": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重 – 量子位",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:44+00:00"
+    "checkedAt": "2026-12-31T12:46:42+00:00"
    }
   },
   {
@@ -3719,7 +3721,7 @@
     "finalUrl": "https://www.qbitai.com/2026/12/519999.html",
     "pageTitle": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！ – 量子位",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:45+00:00"
+    "checkedAt": "2026-12-31T12:46:42+00:00"
    }
   },
   {
@@ -3736,7 +3738,7 @@
     "finalUrl": "https://www.infoq.cn/article/JxP3MAsGwU3ZaOvSpvGg?utm_source=rss&utm_medium=article",
     "pageTitle": "从问数到自建 Agent，出海企业正在把主动权还给业务一线 - InfoQ",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:41+00:00"
+    "checkedAt": "2026-12-31T12:46:37+00:00"
    }
   },
   {
@@ -3753,7 +3755,7 @@
     "finalUrl": "https://www.infoq.cn/article/UdNAhSydKP6rOIIKSIFW?utm_source=rss&utm_medium=article",
     "pageTitle": "全球金融系统遭遇 AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线 - InfoQ",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:44+00:00"
+    "checkedAt": "2026-12-31T12:46:40+00:00"
    }
   },
   {
@@ -3770,7 +3772,7 @@
     "finalUrl": "https://www.infoq.cn/article/m4LTSRxlQkg5HqjQzMv3?utm_source=rss&utm_medium=article",
     "pageTitle": "从一人卖家到全球品牌：Amazon Quick 如何让跨境电商用 AI 做到十倍效率 - InfoQ",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:45+00:00"
+    "checkedAt": "2026-12-31T12:46:40+00:00"
    }
   },
   {
@@ -3787,7 +3789,7 @@
     "finalUrl": "https://www.oschina.net/news/504633",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.05,
-    "checkedAt": "2026-12-30T12:21:48+00:00"
+    "checkedAt": "2026-12-31T12:46:39+00:00"
    }
   },
   {
@@ -3804,7 +3806,7 @@
     "finalUrl": "https://www.oschina.net/news/504629/anthropic-removes-test-code-to-catch-resellers",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:37+00:00"
    }
   },
   {
@@ -3821,7 +3823,7 @@
     "finalUrl": "https://www.oschina.net/news/504628",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.05,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:37+00:00"
    }
   },
   {
@@ -3838,7 +3840,7 @@
     "finalUrl": "https://my.oschina.net/u/9771256/blog/19854851",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T12:21:41+00:00"
+    "checkedAt": "2026-12-31T12:46:36+00:00"
    }
   },
   {
@@ -3855,7 +3857,7 @@
     "finalUrl": "https://www.oschina.net/news/504615/google-supply-chain-ai-platform-with-adk-and-mcp",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T12:21:45+00:00"
+    "checkedAt": "2026-12-31T12:46:38+00:00"
    }
   },
   {
@@ -3872,7 +3874,7 @@
     "finalUrl": "https://www.oschina.net/news/504614",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:40+00:00"
    }
   },
   {
@@ -3889,7 +3891,7 @@
     "finalUrl": "https://www.ifanr.com/1705128?utm_source=rss&utm_medium=rss&utm_campaign",
     "pageTitle": "极飞发布新一代农业无人机，推出 RaaS 计划，农户不用买机器人也能用上机器人 | 爱范儿",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:43+00:00"
+    "checkedAt": "2026-12-31T12:46:41+00:00"
    }
   },
   {
@@ -3906,7 +3908,7 @@
     "finalUrl": "https://www.ithome.com/1/049/356.htm",
     "pageTitle": "联想 ThinkBook 六合一 AI PC 概念笔记本曝光：双屏双铰链，可拆卸键盘 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:38+00:00"
    }
   },
   {
@@ -3923,7 +3925,7 @@
     "finalUrl": "https://www.ithome.com/1/049/348.htm",
     "pageTitle": "SK 海力士加速推进 sHBM 技术：英特尔、台积电为潜在合作方，Coral Rapids、Iron Rapids 至强处理器有望采用 3D 堆叠 DRAM - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:38+00:00"
    }
   },
   {
@@ -3940,7 +3942,7 @@
     "finalUrl": "https://www.ithome.com/1/049/347.htm",
     "pageTitle": "卢放履新东风本田：消息称规划了三款新车，智能座舱、辅助驾驶引入华为和 Momenta 方案 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:39+00:00"
    }
   },
   {
@@ -3957,7 +3959,7 @@
     "finalUrl": "https://www.ithome.com/1/049/346.htm",
     "pageTitle": "Mistral 坦言无法确认遭黑客复制走的具体数据内容，敦促用户速换密码及 API 密钥 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:39+00:00"
    }
   },
   {
@@ -3974,7 +3976,7 @@
     "finalUrl": "https://www.ithome.com/1/049/345.htm",
     "pageTitle": "科龙发布无音感磁悬浮技术：噪音降至 13 分贝，刷新全球空调静音纪录 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:39+00:00"
    }
   },
   {
@@ -3991,7 +3993,7 @@
     "finalUrl": "https://www.ithome.com/1/049/343.htm",
     "pageTitle": "国家发改委公布 2027 年国补政策：消费品以旧换新将重点支持新能源汽车、家庭清洁机器人等领域 - IT之家",
     "titleMatch": 0.45,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:39+00:00"
    }
   },
   {
@@ -4008,7 +4010,7 @@
     "finalUrl": "https://www.ithome.com/1/049/341.htm",
     "pageTitle": "行业最高 3313 万可视色立体色域：TCL 推出 SQD-Mini LED 技术及 X11M、Q10N / Pro 系列电视，6299-99999 元 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:39+00:00"
    }
   },
   {
@@ -4025,7 +4027,7 @@
     "finalUrl": "https://www.ithome.com/1/049/337.htm",
     "pageTitle": "车门把手、组合驾驶辅助系统安全要求即将落地：新申报车型 2027 年 1 月 1 日起执行 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:39+00:00"
    }
   },
   {
@@ -4042,7 +4044,7 @@
     "finalUrl": "https://www.ithome.com/1/049/328.htm",
     "pageTitle": "全球首次：中国电信联合中兴完成面向 6G 的 50Gb/s 前传光模块试验，零丢包 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:39+00:00"
    }
   },
   {
@@ -4059,7 +4061,7 @@
     "finalUrl": "https://www.ithome.com/1/049/297.htm",
     "pageTitle": "韩国首个 AI 除雪机器人项目开启试点：首批两台落地首尔江西区，支持行人识别与语音交互 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:39+00:00"
    }
   },
   {
@@ -4076,7 +4078,7 @@
     "finalUrl": "https://www.ithome.com/1/049/283.htm",
     "pageTitle": "Anthropic 承认 Claude Desktop 反欺诈检测测试：仅涉及不到 10% 个人账号，正在删除已收集数据 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:39+00:00"
    }
   },
   {
@@ -4093,7 +4095,7 @@
     "finalUrl": "https://www.ithome.com/1/049/280.htm",
     "pageTitle": "韩国呼叫中心服务商网络攻击影响扩大：10 家客户约 2.4 万条电话号码泄露 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:39+00:00"
    }
   },
   {
@@ -4110,7 +4112,7 @@
     "finalUrl": "https://www.ithome.com/1/049/275.htm",
     "pageTitle": "马斯克吐槽“学术界有太多注水论文”遭杨立昆反怼 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:39+00:00"
    }
   },
   {
@@ -4127,7 +4129,7 @@
     "finalUrl": "https://www.ithome.com/1/049/253.htm",
     "pageTitle": "安卓手机也能跑 HarmonyOS 7：开发者开源 Droidmony 项目，还能运行电脑端鸿蒙系统 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:40+00:00"
    }
   },
   {
@@ -4144,7 +4146,7 @@
     "finalUrl": "https://www.ithome.com/1/049/247.htm",
     "pageTitle": "巨头退场但需求旺盛：消息称成熟制程晶圆代工 2027Q1 报价上涨多达 20% - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:43+00:00"
+    "checkedAt": "2026-12-31T12:46:39+00:00"
    }
   },
   {
@@ -4161,7 +4163,7 @@
     "finalUrl": "https://www.ithome.com/1/049/229.htm",
     "pageTitle": "12 月第十次故障：DeepSeek 网页与 API 性能下降约 34 分钟，服务恢复后短时间内再次遇到问题 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:40+00:00"
    }
   },
   {
@@ -4178,7 +4180,7 @@
     "finalUrl": "https://www.ithome.com/1/049/231.htm",
     "pageTitle": "2026 年美国数据中心建设许可数量同比激增 83%，弗吉尼亚州独占近半 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:40+00:00"
    }
   },
   {
@@ -4195,7 +4197,7 @@
     "finalUrl": "https://www.ithome.com/1/049/227.htm",
     "pageTitle": "摩尔线程创始人张建中称中美 AI 算力 1:7，差距必须通过芯片去填补 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:43+00:00"
+    "checkedAt": "2026-12-31T12:46:40+00:00"
    }
   },
   {
@@ -4212,7 +4214,7 @@
     "finalUrl": "https://www.ithome.com/1/049/225.htm",
     "pageTitle": "追觅将 642 个商标质押给京东 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:43+00:00"
+    "checkedAt": "2026-12-31T12:46:40+00:00"
    }
   },
   {
@@ -4229,7 +4231,7 @@
     "finalUrl": "https://www.ithome.com/1/049/223.htm",
     "pageTitle": "深度 deepin 27 系统前瞻：锚定 Agent OS，计划向 ChatGPT、Claude、WorkBuddy 等智能体开放系统上下文与安全能力 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:40+00:00"
    }
   },
   {
@@ -4246,7 +4248,7 @@
     "finalUrl": "https://www.ithome.com/1/049/169.htm",
     "pageTitle": "公安部刑侦局：银企直联遭 AI 攻击，请企事业单位立即排查安全风险 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:43+00:00"
+    "checkedAt": "2026-12-31T12:46:40+00:00"
    }
   },
   {
@@ -4263,7 +4265,7 @@
     "finalUrl": "https://www.ithome.com/1/049/167.htm",
     "pageTitle": "平均海拔超 5100 米：西藏最大风电基地一期全容量并网，年发电量 3.94 亿千瓦时 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:43+00:00"
+    "checkedAt": "2026-12-31T12:46:40+00:00"
    }
   },
   {
@@ -4280,7 +4282,7 @@
     "finalUrl": "https://www.ithome.com/1/049/166.htm",
     "pageTitle": "LG 预告 2027 款 gram Pro 系列笔记本：17 英寸 RTX 5060 独显机型仅重 1570 克 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:43+00:00"
+    "checkedAt": "2026-12-31T12:46:40+00:00"
    }
   },
   {
@@ -4297,7 +4299,7 @@
     "finalUrl": "https://www.ithome.com/1/049/165.htm",
     "pageTitle": "希腊央行行长建议民众在家中储备少量现金：网络攻击事件频发，该国多家银行接连中招 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:43+00:00"
+    "checkedAt": "2026-12-31T12:46:40+00:00"
    }
   },
   {
@@ -4314,7 +4316,7 @@
     "finalUrl": "https://www.ithome.com/1/049/164.htm",
     "pageTitle": "手机变电脑：PocketNT 项目爆火，免 root 让安卓跑原版 Win11 程序 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:43+00:00"
+    "checkedAt": "2026-12-31T12:46:40+00:00"
    }
   },
   {
@@ -4331,7 +4333,7 @@
     "finalUrl": "https://www.ithome.com/1/049/157.htm",
     "pageTitle": "曝追觅多条核心产线复工，主要供应海外市场 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:43+00:00"
+    "checkedAt": "2026-12-31T12:46:40+00:00"
    }
   },
   {
@@ -4348,7 +4350,7 @@
     "finalUrl": "https://www.ithome.com/1/049/156.htm",
     "pageTitle": "韩国国家情报院预计 2027 年自主黑客 AI 将扩散，家用电器都会成为目标 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:43+00:00"
+    "checkedAt": "2026-12-31T12:46:40+00:00"
    }
   },
   {
@@ -4365,7 +4367,7 @@
     "finalUrl": "https://teale.com/",
     "pageTitle": "Distributed AI inference network for open models | Teale",
     "titleMatch": 0.67,
-    "checkedAt": "2026-12-30T12:21:43+00:00"
+    "checkedAt": "2026-12-31T12:46:52+00:00"
    }
   },
   {
@@ -4382,7 +4384,7 @@
     "finalUrl": "https://github.com/Sanoy24/job-outreach-skill",
     "pageTitle": "GitHub - Sanoy24/job-outreach-skill: Find the jobs you can actually get. An Agent Skill that checks if a job is real and open to you, finds who to write to, and tailors your CV without inventing anyth",
     "titleMatch": 0.8,
-    "checkedAt": "2026-12-30T12:21:44+00:00"
+    "checkedAt": "2026-12-31T12:46:52+00:00"
    }
   },
   {
@@ -4399,7 +4401,7 @@
     "finalUrl": "https://www.leiphone.com/category/industrynews/VPgVXJE7nQtGczog.html",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:39+00:00"
+    "checkedAt": "2026-12-31T12:46:36+00:00"
    }
   },
   {
@@ -4416,7 +4418,7 @@
     "finalUrl": "https://www.leiphone.com/category/industrynews/j5wqGwMAhL6ClKcG.html",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:40+00:00"
+    "checkedAt": "2026-12-31T12:46:38+00:00"
    }
   },
   {
@@ -4433,7 +4435,7 @@
     "finalUrl": "https://www.leiphone.com/category/ai/CPCtyokc2C6eD7TF.html",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:41+00:00"
+    "checkedAt": "2026-12-31T12:46:38+00:00"
    }
   },
   {
@@ -4450,7 +4452,7 @@
     "finalUrl": "https://www.leiphone.com/category/industrynews/Hp5E2SS2L8HVPgYb.html",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:41+00:00"
+    "checkedAt": "2026-12-31T12:46:38+00:00"
    }
   },
   {
@@ -4467,7 +4469,7 @@
     "finalUrl": "https://www.leiphone.com/category/yanxishe/btwA1VQK0Vu2YwOG.html",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:38+00:00"
    }
   },
   {
@@ -4484,7 +4486,7 @@
     "finalUrl": "https://www.leiphone.com/category/ai/KrqFzIxribelX9jS.html",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:43+00:00"
+    "checkedAt": "2026-12-31T12:46:39+00:00"
    }
   },
   {
@@ -5300,7 +5302,7 @@
     "finalUrl": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
     "pageTitle": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work | The Verge",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:13+00:00"
+    "checkedAt": "2026-12-31T12:46:33+00:00"
    }
   },
   {
@@ -5317,7 +5319,7 @@
     "finalUrl": "https://dev.to/russel_dsouza_bd584a3cb2a/what-does-missing-compliance-mean-in-testflight-and-how-do-you-fix-it-in-expo-2d4n",
     "pageTitle": "What does \"Missing Compliance\" mean in TestFlight, and how do you fix it in Expo? - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:11+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -5334,7 +5336,7 @@
     "finalUrl": "https://dev.to/ai_agentix/your-ai-chatbot-is-only-as-good-as-the-one-page-behind-it-57ld",
     "pageTitle": "Your AI chatbot is only as good as the one page behind it - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:11+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -5351,7 +5353,7 @@
     "finalUrl": "https://dev.to/secularlabsco/your-mcp-server-works-can-anyone-tell-its-yours-g2m",
     "pageTitle": "Your MCP Server Works. Can Anyone Tell It’s Yours? - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:11+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -5368,7 +5370,7 @@
     "finalUrl": "https://dev.to/aws-builders/your-ai-agent-is-guessing-aws-context-gives-it-a-map-39bc",
     "pageTitle": "Your AI Agent Is Guessing. AWS Context Gives It a Map - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:11+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -5385,7 +5387,7 @@
     "finalUrl": "https://dev.to/divyakush/i-let-an-llm-fix-security-bugs-but-only-when-the-compiler-agrees-20g2",
     "pageTitle": "I Let an LLM Fix Security Bugs, but Only When the Compiler Agrees - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:11+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -5402,7 +5404,7 @@
     "finalUrl": "https://dev.to/hueorchard/whats-inside-a-procreate-swatches-file-and-how-to-write-one-in-15-lines-of-python-24gn",
     "pageTitle": "What's inside a Procreate .swatches file (and how to write one in 15 lines of Python) - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:11+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -5419,7 +5421,7 @@
     "finalUrl": "https://dev.to/macwelltechnologies/enforcing-multi-tenant-data-isolation-in-go-chiv5-sqlc-mysql-without-orm-magic-4h4m",
     "pageTitle": "Enforcing Multi-Tenant Data Isolation in Go (chi/v5 + sqlc + MySQL) Without ORM Magic - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:11+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -5436,7 +5438,7 @@
     "finalUrl": "https://dev.to/byteforgehq/i-run-my-channels-on-free-ai-tools-here-is-exactly-where-free-runs-out-1baf",
     "pageTitle": "I Run My Channels on Free AI Tools. Here Is Exactly Where Free Runs Out. - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:11+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -5453,7 +5455,7 @@
     "finalUrl": "https://dev.to/manthan_labs/did-my-opencode-request-use-my-manthan-plan-or-wallet-240",
     "pageTitle": "Did my OpenCode request use my Manthan plan or wallet? - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:11+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -5470,7 +5472,7 @@
     "finalUrl": "https://dev.to/furkangrbz/a-practical-guide-to-business-process-automation-11aj",
     "pageTitle": "A Practical Guide to Business Process Automation - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:11+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -5487,7 +5489,7 @@
     "finalUrl": "https://www.techmeme.com/261230/p4#a261230p4",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:12+00:00"
+    "checkedAt": "2026-12-31T12:46:32+00:00"
    }
   },
   {
@@ -5504,7 +5506,7 @@
     "finalUrl": "https://www.techmeme.com/261229/p28#a261229p28",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:12+00:00"
+    "checkedAt": "2026-12-31T12:46:32+00:00"
    }
   },
   {
@@ -5521,7 +5523,7 @@
     "finalUrl": "https://www.techmeme.com/261229/p27#a261229p27",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:12+00:00"
+    "checkedAt": "2026-12-31T12:46:32+00:00"
    }
   },
   {
@@ -5538,7 +5540,7 @@
     "finalUrl": "https://www.techmeme.com/261229/p18#a261229p18",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:12+00:00"
+    "checkedAt": "2026-12-31T12:46:32+00:00"
    }
   },
   {
@@ -5555,7 +5557,7 @@
     "finalUrl": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
     "pageTitle": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture | TechCrunch",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:12+00:00"
+    "checkedAt": "2026-12-31T12:46:32+00:00"
    }
   },
   {
@@ -5572,7 +5574,7 @@
     "finalUrl": "https://inzuapp.com/en",
     "pageTitle": "Restaurant cost control from a receipt photo | Inzu",
     "titleMatch": 0.12,
-    "checkedAt": "2026-12-30T06:33:13+00:00"
+    "checkedAt": "2026-12-31T12:46:33+00:00"
    }
   },
   {
@@ -5589,7 +5591,7 @@
     "finalUrl": "https://sspai.com/post/121914",
     "pageTitle": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等 - 少数派",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:13+00:00"
+    "checkedAt": "2026-12-31T12:46:33+00:00"
    }
   },
   {
@@ -5606,7 +5608,7 @@
     "finalUrl": "https://www.ifanr.com/1705285?utm_source=rss&utm_medium=rss&utm_campaign",
     "pageTitle": "早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体 | 爱范儿",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:13+00:00"
+    "checkedAt": "2026-12-31T12:46:33+00:00"
    }
   },
   {
@@ -5623,7 +5625,7 @@
     "finalUrl": "https://www.ifanr.com/1705261?utm_source=rss&utm_medium=rss&utm_campaign",
     "pageTitle": "96GB 显存！摩尔线程发布新游戏显卡，但瞄准的还是 AI | 爱范儿",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:13+00:00"
+    "checkedAt": "2026-12-31T12:46:33+00:00"
    }
   },
   {
@@ -5640,7 +5642,7 @@
     "finalUrl": "https://www.infoq.cn/article/YrjlVQZS8Esh5rDwIa7b?utm_source=rss&utm_medium=article",
     "pageTitle": "TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升 - InfoQ",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:14+00:00"
+    "checkedAt": "2026-12-31T12:46:31+00:00"
    }
   },
   {
@@ -5657,7 +5659,7 @@
     "finalUrl": "https://www.ithome.com/1/049/689.htm",
     "pageTitle": "魅族 AI 小方块核心配置曝光：工程版搭载紫光展锐 8 核 5G 处理器、后置 5000 万像素镜头 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:11+00:00"
+    "checkedAt": "2026-12-31T12:46:31+00:00"
    }
   },
   {
@@ -5674,7 +5676,7 @@
     "finalUrl": "https://www.ithome.com/1/049/686.htm",
     "pageTitle": "Anthropic 遭全球开发者社区抵制，约 1.8 万个 GitHub 代码库采用 MITNC 许可 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:11+00:00"
+    "checkedAt": "2026-12-31T12:46:31+00:00"
    }
   },
   {
@@ -5689,9 +5691,9 @@
     "ok": true,
     "status": 200,
     "finalUrl": "https://www.ithome.com/1/049/685.htm",
-    "pageTitle": "小米发布 Xiaomi-Robotics-2 通用机器人基座模型：汽车产线连续打工 20 小时，还能自己叠衣服 - IT之家",
-    "titleMatch": 0.64,
-    "checkedAt": "2026-12-30T06:33:11+00:00"
+    "pageTitle": "国内首个“真实场景开箱即用”的具身模型：小米发布 Xiaomi-Robotics-2，汽车产线连续打工 20 小时，还能自己叠衣服 - IT之家",
+    "titleMatch": 0.39,
+    "checkedAt": "2026-12-31T12:46:31+00:00"
    }
   },
   {
@@ -5708,7 +5710,7 @@
     "finalUrl": "https://www.ithome.com/1/049/682.htm",
     "pageTitle": "科技巨头竞相招聘公关人才，试图说服社区居民接纳数据中心 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:11+00:00"
+    "checkedAt": "2026-12-31T12:46:31+00:00"
    }
   },
   {
@@ -5725,7 +5727,7 @@
     "finalUrl": "https://www.ithome.com/1/049/681.htm",
     "pageTitle": "历时 40 天接力：openPangu 打通昇腾 950 与 A3 训推全流程，6 大代码仓开源 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:12+00:00"
+    "checkedAt": "2026-12-31T12:46:31+00:00"
    }
   },
   {
@@ -5742,7 +5744,7 @@
     "finalUrl": "https://www.ithome.com/1/049/675.htm",
     "pageTitle": "400 亿元！2027 年第一批“国补”资金正式下达 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:11+00:00"
+    "checkedAt": "2026-12-31T12:46:31+00:00"
    }
   },
   {
@@ -5759,7 +5761,7 @@
     "finalUrl": "https://www.ithome.com/1/049/673.htm",
     "pageTitle": "韩国出台公共机构 AI 智能体来电接听指南：AI 辱骂或反复来电时，客服有权挂断 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:11+00:00"
+    "checkedAt": "2026-12-31T12:46:31+00:00"
    }
   },
   {
@@ -5776,7 +5778,7 @@
     "finalUrl": "https://www.ithome.com/1/049/671.htm",
     "pageTitle": "吉利李书福 2027 新年致辞：依赖短期流量、价格战和低水平同质化竞争，无法支撑长期可持续发展，要杜绝“短平快”理念造车 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:11+00:00"
+    "checkedAt": "2026-12-31T12:46:31+00:00"
    }
   },
   {
@@ -5793,7 +5795,7 @@
     "finalUrl": "https://www.ithome.com/1/049/669.htm",
     "pageTitle": "无需密码、直接拿下最高权限：潜伏 Linux 长达 26 年的高危漏洞曝光 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:11+00:00"
+    "checkedAt": "2026-12-31T12:46:31+00:00"
    }
   },
   {
@@ -5810,7 +5812,7 @@
     "finalUrl": "https://www.ithome.com/1/049/661.htm",
     "pageTitle": "16GB 内存就能跑：Unsloth 量化阿里 Qwen4 AI 大模型，单张 RTX 5090 每秒狂飙 450 词元 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:11+00:00"
+    "checkedAt": "2026-12-31T12:46:31+00:00"
    }
   },
   {
@@ -5827,7 +5829,7 @@
     "finalUrl": "https://www.ithome.com/1/049/660.htm",
     "pageTitle": "德明利推出 PCIe Gen6 企业级固态硬盘：顺序读取 28GB/s，随机读取接近翻倍 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:11+00:00"
+    "checkedAt": "2026-12-31T12:46:31+00:00"
    }
   },
   {
@@ -5844,7 +5846,7 @@
     "finalUrl": "https://www.ithome.com/1/049/657.htm",
     "pageTitle": "总台发布 2026 年度国内、国际十大科技新闻：我国可回收火箭历史性突破、邓煜王虹获菲尔兹奖等入选 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:11+00:00"
+    "checkedAt": "2026-12-31T12:46:31+00:00"
    }
   },
   {
@@ -5861,7 +5863,7 @@
     "finalUrl": "https://www.ithome.com/1/049/656.htm",
     "pageTitle": "用自研真武 810 练出世界最强音：阿里 Qwen-Audio-4-TTS 模型登顶权威 AI 榜单双第一 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:11+00:00"
+    "checkedAt": "2026-12-31T12:46:31+00:00"
    }
   },
   {
@@ -5878,7 +5880,7 @@
     "finalUrl": "https://www.ithome.com/1/049/654.htm",
     "pageTitle": "《明日方舟：终末地》联动水月雨，合作款耳夹式耳机公布 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:13+00:00"
+    "checkedAt": "2026-12-31T12:46:31+00:00"
    }
   },
   {
@@ -5895,7 +5897,7 @@
     "finalUrl": "https://www.ithome.com/1/049/646.htm",
     "pageTitle": "继 AMD、英伟达后曝英特尔也会频繁写入 SSD：可选遥测软件实测单日可达 11.5GB - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:11+00:00"
+    "checkedAt": "2026-12-31T12:46:31+00:00"
    }
   },
   {
@@ -5912,7 +5914,7 @@
     "finalUrl": "https://www.ithome.com/1/049/598.htm",
     "pageTitle": "Counterpoint：2035 年全球物理 AI 设备出货量将超 3500 万台 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:12+00:00"
+    "checkedAt": "2026-12-31T12:46:31+00:00"
    }
   },
   {
@@ -5929,7 +5931,7 @@
     "finalUrl": "https://www.ithome.com/1/049/594.htm",
     "pageTitle": "deepin 27 正式版发布：时尚任务栏回归，小 U 同学升级桌面级 AI 能力 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:11+00:00"
+    "checkedAt": "2026-12-31T12:46:31+00:00"
    }
   },
   {
@@ -5946,7 +5948,7 @@
     "finalUrl": "https://www.ithome.com/1/049/591.htm",
     "pageTitle": "甲骨文拟向博通借款 157 亿美元，采购 OpenAI 定制芯片 Jalapeño - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:12+00:00"
+    "checkedAt": "2026-12-31T12:46:31+00:00"
    }
   },
   {
@@ -5963,7 +5965,7 @@
     "finalUrl": "https://www.ithome.com/1/049/579.htm",
     "pageTitle": "中国支付清算协会回应“黑客借 AI 攻击银企直连账户”：仅企业端财务系统遭零星攻击 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:12+00:00"
+    "checkedAt": "2026-12-31T12:46:31+00:00"
    }
   },
   {
@@ -5980,7 +5982,7 @@
     "finalUrl": "https://www.ithome.com/1/049/575.htm",
     "pageTitle": "实验室排错能力反超 Claude Opus 5.5：月之暗面发布 Kimi 生命科学套件，用 AI 帮科学家破局研发 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:12+00:00"
+    "checkedAt": "2026-12-31T12:46:31+00:00"
    }
   },
   {
@@ -5997,7 +5999,7 @@
     "finalUrl": "https://www.ithome.com/1/049/574.htm",
     "pageTitle": "华为新年致辞：战略聚焦，激发活力，全力以赴抓住时代机遇 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:12+00:00"
+    "checkedAt": "2026-12-31T12:46:32+00:00"
    }
   },
   {
@@ -6014,7 +6016,7 @@
     "finalUrl": "https://www.ithome.com/1/049/569.htm",
     "pageTitle": "“硬核”应对新年假期网络安全威胁：日本金融巨头瑞穗银行将暂时关闭网银等线上服务 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:12+00:00"
+    "checkedAt": "2026-12-31T12:46:31+00:00"
    }
   },
   {
@@ -6031,7 +6033,7 @@
     "finalUrl": "https://www.ithome.com/1/049/568.htm",
     "pageTitle": "Gemini 代码被盗和 AI 监管加码致美股科技股承压，标普 500 现“死亡交叉” - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:12+00:00"
+    "checkedAt": "2026-12-31T12:46:32+00:00"
    }
   },
   {
@@ -6048,7 +6050,7 @@
     "finalUrl": "https://www.ithome.com/1/049/518.htm",
     "pageTitle": "技嘉发布 7 款 CES 2027 电竞显示器新品：6 款 OLED + 1 款 IPS LCD - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:12+00:00"
+    "checkedAt": "2026-12-31T12:46:32+00:00"
    }
   },
   {
@@ -6065,7 +6067,7 @@
     "finalUrl": "https://www.ithome.com/1/049/501.htm",
     "pageTitle": "因遭遇多轮网络攻击，美国怀俄明州宣布进入紧急状态 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:12+00:00"
+    "checkedAt": "2026-12-31T12:46:32+00:00"
    }
   },
   {
@@ -6082,7 +6084,7 @@
     "finalUrl": "https://www.ithome.com/1/049/498.htm",
     "pageTitle": "25 年苹果资深开发者哀叹：GPT-6 等 AI 正瓦解传统软件护城河，明年恐不再手敲代码 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:12+00:00"
+    "checkedAt": "2026-12-31T12:46:32+00:00"
    }
   },
   {
@@ -6099,7 +6101,7 @@
     "finalUrl": "https://www.ithome.com/1/049/480.htm",
     "pageTitle": "微软新研究让 AI 学会自己“招兵买马”，147 个智能体狂肝 3 小时写赢世界冠军方案 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:12+00:00"
+    "checkedAt": "2026-12-31T12:46:32+00:00"
    }
   },
   {
@@ -6116,7 +6118,7 @@
     "finalUrl": "https://www.ithome.com/1/049/478.htm",
     "pageTitle": "少点一次鼠标：微软 Edge 浏览器将简化下载流程，可直接弹出“另存为”窗口 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:12+00:00"
+    "checkedAt": "2026-12-31T12:46:32+00:00"
    }
   },
   {
@@ -6133,7 +6135,7 @@
     "finalUrl": "https://www.ithome.com/1/049/476.htm",
     "pageTitle": "Claude 陷“间谍软件”风波，OpenAI 顺势补刀并连送两天 AI 额度重置 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:12+00:00"
+    "checkedAt": "2026-12-31T12:46:32+00:00"
    }
   },
   {
@@ -6150,7 +6152,7 @@
     "finalUrl": "https://www.ithome.com/1/049/474.htm",
     "pageTitle": "“开源 Windows”ReactOS 迎重大更新：现代硬件启动进展显著、修复多项驱动问题 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:12+00:00"
+    "checkedAt": "2026-12-31T12:46:32+00:00"
    }
   },
   {
@@ -6167,7 +6169,7 @@
     "finalUrl": "https://www.ithome.com/1/049/472.htm",
     "pageTitle": "AI 魔法对轰：企业用 AI 折磨消费者，人类客服被用户 AI 逼疯 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:12+00:00"
+    "checkedAt": "2026-12-31T12:46:32+00:00"
    }
   },
   {
@@ -6184,7 +6186,7 @@
     "finalUrl": "https://www.ithome.com/1/049/469.htm",
     "pageTitle": "只靠 AI 和常规 CT 扫描，牛津大学新发明有望提前数年预警心脏病发作风险 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:12+00:00"
+    "checkedAt": "2026-12-31T12:46:32+00:00"
    }
   },
   {
@@ -6201,7 +6203,7 @@
     "finalUrl": "https://www.ithome.com/1/049/468.htm",
     "pageTitle": "AI 降本增效已烧到最高管理层：澳洲一公司宣布 CEO 离职，AI 顶上 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T06:33:12+00:00"
+    "checkedAt": "2026-12-31T12:46:32+00:00"
    }
   },
   {
@@ -6218,7 +6220,7 @@
     "finalUrl": "https://36kr.com/p/4134121137939972?f=rss",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:14+00:00"
+    "checkedAt": "2026-12-31T12:46:34+00:00"
    }
   },
   {
@@ -6235,7 +6237,7 @@
     "finalUrl": "https://36kr.com/p/4124254097051912?f=rss",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:37+00:00"
    }
   },
   {
@@ -6252,7 +6254,7 @@
     "finalUrl": "https://36kr.com/p/4133946246620680?f=rss",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:15+00:00"
+    "checkedAt": "2026-12-31T12:46:36+00:00"
    }
   },
   {
@@ -6269,7 +6271,7 @@
     "finalUrl": "https://36kr.com/newsflashes/4134332346934791?f=rss",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:13+00:00"
+    "checkedAt": "2026-12-31T12:46:37+00:00"
    }
   },
   {
@@ -6286,7 +6288,7 @@
     "finalUrl": "https://36kr.com/newsflashes/4134314944816648?f=rss",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:13+00:00"
+    "checkedAt": "2026-12-31T12:46:34+00:00"
    }
   },
   {
@@ -6303,7 +6305,7 @@
     "finalUrl": "https://36kr.com/newsflashes/4134301955581699?f=rss",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T06:33:14+00:00"
+    "checkedAt": "2026-12-31T12:46:34+00:00"
    }
   },
   {
@@ -6320,7 +6322,7 @@
     "finalUrl": "https://www.oschina.net/news/504643",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.03,
-    "checkedAt": "2026-12-30T06:33:13+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -6337,7 +6339,7 @@
     "finalUrl": "https://www.oschina.net/news/504635",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.07,
-    "checkedAt": "2026-12-30T06:33:14+00:00"
+    "checkedAt": "2026-12-31T12:46:34+00:00"
    }
   },
   {
@@ -6354,7 +6356,7 @@
     "finalUrl": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
     "pageTitle": "Google pulls yet another Pixel AI feature that it hyped at launch | The Verge",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:37+00:00"
+    "checkedAt": "2026-12-31T12:46:32+00:00"
    }
   },
   {
@@ -6371,7 +6373,7 @@
     "finalUrl": "https://www.producthunt.com/products/left-on-readme",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:37+00:00"
+    "checkedAt": "2026-12-31T12:46:33+00:00"
    }
   },
   {
@@ -6388,7 +6390,7 @@
     "finalUrl": "https://dev.to/aventus_informatics/what-is-vibe-coding-and-can-it-build-real-software-1ol9",
     "pageTitle": "What Is Vibe Coding, and Can It Build Real Software? - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:32+00:00"
+    "checkedAt": "2026-12-31T12:46:28+00:00"
    }
   },
   {
@@ -6405,7 +6407,7 @@
     "finalUrl": "https://dev.to/_db7b567fd98ca02715924/why-crypto-paid-gpu-llm-prices-can-be-8-off-the-list-rate-and-a-free-live-index-for-it-plus-16om",
     "pageTitle": "Why crypto-paid GPU & LLM prices can be 8% off the list rate — and a free live index for it (plus hosted MCP server) - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:32+00:00"
+    "checkedAt": "2026-12-31T12:46:28+00:00"
    }
   },
   {
@@ -6422,7 +6424,7 @@
     "finalUrl": "https://dev.to/richardshareflo/letting-claude-edit-a-cap-table-without-letting-it-break-one-3bf9",
     "pageTitle": "Letting Claude edit a cap table without letting it break one - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:32+00:00"
+    "checkedAt": "2026-12-31T12:46:28+00:00"
    }
   },
   {
@@ -6439,7 +6441,7 @@
     "finalUrl": "https://dev.to/flisk/spring-boot-next-to-your-frontend-and-postgres-without-the-setup-weekend-58cp",
     "pageTitle": "Spring Boot Next to Your Frontend and Postgres, Without the Setup Weekend - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:32+00:00"
+    "checkedAt": "2026-12-31T12:46:28+00:00"
    }
   },
   {
@@ -6456,7 +6458,7 @@
     "finalUrl": "https://dev.to/zhaodx_milo4210_f77b96b3d/i-rebuilt-citewise-so-single-checks-and-batch-audits-use-the-same-engine-9l8",
     "pageTitle": "I rebuilt CiteWise so single checks and batch audits use the same engine - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:32+00:00"
+    "checkedAt": "2026-12-31T12:46:28+00:00"
    }
   },
   {
@@ -6473,7 +6475,7 @@
     "finalUrl": "https://dev.to/miguelbc7/tu-modelo-de-ia-no-es-el-cuello-de-botella-tu-repositorio-si-como-auditar-la-madurez-agent-ready-44na",
     "pageTitle": "Tu modelo de IA no es el cuello de botella, tu repositorio sí: cómo auditar la madurez Agent-Ready de tu equipo antes de escalar licencias - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:32+00:00"
+    "checkedAt": "2026-12-31T12:46:28+00:00"
    }
   },
   {
@@ -6490,7 +6492,7 @@
     "finalUrl": "https://dev.to/minhaiamepassou/games-to-learn-python-for-free-9-options-and-which-ones-run-on-a-phone-5bk5",
     "pageTitle": "Games to learn Python for free: 9 options, and which ones run on a phone - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:32+00:00"
+    "checkedAt": "2026-12-31T12:46:28+00:00"
    }
   },
   {
@@ -6507,7 +6509,7 @@
     "finalUrl": "https://dev.to/rajni_walia_e6082454c67a9/how-ai-agents-work-with-shopify-architecture-apis-and-implementation-25kj",
     "pageTitle": "How AI Agents Work with Shopify: Architecture, APIs, and Implementation - DEV Community",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:32+00:00"
+    "checkedAt": "2026-12-31T12:46:28+00:00"
    }
   },
   {
@@ -6524,7 +6526,7 @@
     "finalUrl": "https://www.techmeme.com/261230/p13#a261230p13",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:36+00:00"
+    "checkedAt": "2026-12-31T12:46:31+00:00"
    }
   },
   {
@@ -6541,7 +6543,7 @@
     "finalUrl": "https://www.techmeme.com/261230/p10#a261230p10",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:36+00:00"
+    "checkedAt": "2026-12-31T12:46:31+00:00"
    }
   },
   {
@@ -6558,7 +6560,7 @@
     "finalUrl": "https://www.techmeme.com/261230/p7#a261230p7",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:36+00:00"
+    "checkedAt": "2026-12-31T12:46:32+00:00"
    }
   },
   {
@@ -6575,7 +6577,7 @@
     "finalUrl": "https://www.techmeme.com/261230/p6#a261230p6",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:36+00:00"
+    "checkedAt": "2026-12-31T12:46:32+00:00"
    }
   },
   {
@@ -6592,7 +6594,7 @@
     "finalUrl": "https://www.infoq.cn/article/NuCCUO7UDhaJf3vQlovS?utm_source=rss&utm_medium=article",
     "pageTitle": "Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失 - InfoQ",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:35+00:00"
+    "checkedAt": "2026-12-31T12:46:29+00:00"
    }
   },
   {
@@ -6609,7 +6611,7 @@
     "finalUrl": "https://www.infoq.cn/article/12btA4CoBaoxhuJI9O3j?utm_source=rss&utm_medium=article",
     "pageTitle": "AI 说“做完了”，客户凭什么付钱？ - InfoQ",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:34+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -6626,7 +6628,7 @@
     "finalUrl": "https://www.infoq.cn/article/8xlyYhoZUpMfGU5ZyjFh?utm_source=rss&utm_medium=article",
     "pageTitle": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本 - InfoQ",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:35+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -6643,7 +6645,7 @@
     "finalUrl": "https://www.qbitai.com/2026/12/520099.html",
     "pageTitle": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型 – 量子位",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:37+00:00"
+    "checkedAt": "2026-12-31T12:46:32+00:00"
    }
   },
   {
@@ -6660,7 +6662,7 @@
     "finalUrl": "https://www.qbitai.com/2026/12/520088.html",
     "pageTitle": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐 – 量子位",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:37+00:00"
+    "checkedAt": "2026-12-31T12:46:32+00:00"
    }
   },
   {
@@ -6677,7 +6679,7 @@
     "finalUrl": "https://www.qbitai.com/2026/12/520085.html",
     "pageTitle": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一 – 量子位",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:38+00:00"
+    "checkedAt": "2026-12-31T12:46:32+00:00"
    }
   },
   {
@@ -6694,7 +6696,7 @@
     "finalUrl": "https://www.qbitai.com/2026/12/520049.html",
     "pageTitle": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密 – 量子位",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:38+00:00"
+    "checkedAt": "2026-12-31T12:46:33+00:00"
    }
   },
   {
@@ -6711,7 +6713,7 @@
     "finalUrl": "https://www.ithome.com/1/050/009.htm",
     "pageTitle": "全球首款 RGB-Mini LED 显示器海信 UX 32 发布：4K160Hz 双模，首发 9999 元 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:33+00:00"
+    "checkedAt": "2026-12-31T12:46:28+00:00"
    }
   },
   {
@@ -6726,9 +6728,9 @@
     "ok": true,
     "status": 200,
     "finalUrl": "https://www.ithome.com/1/050/008.htm",
-    "pageTitle": "平台不得强制商家骑手承担补贴成本，市场监管总局发布外卖平台补贴行为规范 - IT之家",
+    "pageTitle": "平台不得强制商家骑手承担补贴成本，市场监管总局发布外卖平台补贴行为规范十条 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:33+00:00"
+    "checkedAt": "2026-12-31T12:46:28+00:00"
    }
   },
   {
@@ -6745,7 +6747,7 @@
     "finalUrl": "https://www.ithome.com/1/050/004.htm",
     "pageTitle": "美国车商遇上“AI 砍价王”：大批智能体代客询价，经销商拟开发“反机器人”工具应对 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:34+00:00"
+    "checkedAt": "2026-12-31T12:46:28+00:00"
    }
   },
   {
@@ -6762,7 +6764,7 @@
     "finalUrl": "https://www.ithome.com/1/050/001.htm",
     "pageTitle": "字节跳动否认 Seedance 年化收入接近 45 亿美元：完全错误，与实际差距较大 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:34+00:00"
+    "checkedAt": "2026-12-31T12:46:29+00:00"
    }
   },
   {
@@ -6779,7 +6781,7 @@
     "finalUrl": "https://www.ithome.com/1/049/999.htm",
     "pageTitle": "OpenAI 董事长布雷特：AI 将取代一线电销岗位，单通电话成本可降两个数量级 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:34+00:00"
+    "checkedAt": "2026-12-31T12:46:29+00:00"
    }
   },
   {
@@ -6796,7 +6798,7 @@
     "finalUrl": "https://www.ithome.com/1/049/998.htm",
     "pageTitle": "中国科学院研发自进化元求解器：引入 AI 大语言模型智能体自主设计和优化算法，用一套算法解决多个问题 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:34+00:00"
+    "checkedAt": "2026-12-31T12:46:29+00:00"
    }
   },
   {
@@ -6813,7 +6815,7 @@
     "finalUrl": "https://www.ithome.com/1/049/986.htm",
     "pageTitle": "雷军宣布小米计划近期全面开源 Xiaomi-Robotics-2，号称国内首个“真实场景开箱即用”具身模型 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:34+00:00"
+    "checkedAt": "2026-12-31T12:46:29+00:00"
    }
   },
   {
@@ -6830,7 +6832,7 @@
     "finalUrl": "https://www.ithome.com/1/049/983.htm",
     "pageTitle": "汽车 L2 辅助驾驶首个强制性国标 1 月 1 日起实施：明确三大类产品，厘清责任边界 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:34+00:00"
+    "checkedAt": "2026-12-31T12:46:29+00:00"
    }
   },
   {
@@ -6847,7 +6849,7 @@
     "finalUrl": "https://www.ithome.com/1/049/982.htm",
     "pageTitle": "最强国产显卡：摩尔线程 MTT S180 初测 3DMark Speedway，跑分接近 RTX 5060 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:35+00:00"
+    "checkedAt": "2026-12-31T12:46:29+00:00"
    }
   },
   {
@@ -6864,7 +6866,7 @@
     "finalUrl": "https://www.ithome.com/1/049/981.htm",
     "pageTitle": "荣耀 MagicOS 2027 年 1 月升级内容公布：新增手机投屏至 iPhone、iPad，还能远程操控 Mac - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:35+00:00"
+    "checkedAt": "2026-12-31T12:46:29+00:00"
    }
   },
   {
@@ -6881,7 +6883,7 @@
     "finalUrl": "https://www.ithome.com/1/049/979.htm",
     "pageTitle": "AI 出手又圆一梦：华为 Mate 40 Pro 手机成功用上鸿蒙 HarmonyOS 7 系统 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:35+00:00"
+    "checkedAt": "2026-12-31T12:46:29+00:00"
    }
   },
   {
@@ -6898,7 +6900,7 @@
     "finalUrl": "https://www.ithome.com/1/049/977.htm",
     "pageTitle": "摩托罗拉 RAZR 27 折叠手机曝光：3 种配色、高通第五代骁龙 8 芯片 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:35+00:00"
+    "checkedAt": "2026-12-31T12:46:29+00:00"
    }
   },
   {
@@ -6915,7 +6917,7 @@
     "finalUrl": "https://www.ithome.com/1/049/956.htm",
     "pageTitle": "韩国启动前沿 AI 开发计划，将投入逾 9 万亿韩元挑战 10 万亿参数模型 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:35+00:00"
+    "checkedAt": "2026-12-31T12:46:29+00:00"
    }
   },
   {
@@ -6932,7 +6934,7 @@
     "finalUrl": "https://www.ithome.com/1/049/951.htm",
     "pageTitle": "京东上线 2026 年国补倒计时“这次真没了”，部分地区已无手机补贴领取入口 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:35+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -6949,7 +6951,7 @@
     "finalUrl": "https://www.ithome.com/1/049/920.htm",
     "pageTitle": "消息称小米与徕卡持续深度合作，其它头部手机厂商在研究类似“传奇一瞬”方案 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:35+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -6966,7 +6968,7 @@
     "finalUrl": "https://www.ithome.com/1/049/916.htm",
     "pageTitle": "机械革命暗示 CES 2027 新品搭载 44 线程 AMD \"Medusa Point\" 处理器 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:35+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -6983,7 +6985,7 @@
     "finalUrl": "https://www.ithome.com/1/049/914.htm",
     "pageTitle": "AI 挑战“数学大统一理论”：约 1800 万行代码、近 100GB 的“神级证明”空降开源社区 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:35+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -7000,7 +7002,7 @@
     "finalUrl": "https://www.ithome.com/1/049/913.htm",
     "pageTitle": "消息称意大利因担忧算力需求有限放弃投标欧盟 AI 超级工厂补贴 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:35+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -7017,7 +7019,7 @@
     "finalUrl": "https://www.ithome.com/1/049/902.htm",
     "pageTitle": "2026 年 12 月网络游戏版号下发：米哈游《雨之城》、腾讯《遗落灯塔》、网易雷火《风华决战》获批 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:35+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -7034,7 +7036,7 @@
     "finalUrl": "https://www.ithome.com/1/049/898.htm",
     "pageTitle": "英国零部件供应商 RS Group 遭网络攻击，预计营收损失最高达 1 亿英镑 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:35+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -7051,7 +7053,7 @@
     "finalUrl": "https://www.ithome.com/1/049/863.htm",
     "pageTitle": "华尔街预计美国五大科技巨头明年资本支出达 1.2 万亿美元，超标普 500 其余企业总和 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:36+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -7068,7 +7070,7 @@
     "finalUrl": "https://www.ithome.com/1/049/854.htm",
     "pageTitle": "说话时也能听用户说，蚂蚁集团开源全双工语音模型 LLaDA3.0-Live - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:36+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -7085,7 +7087,7 @@
     "finalUrl": "https://www.ithome.com/1/049/849.htm",
     "pageTitle": "上海：到 2030 年智能算力规模力争突破 500EFlops、互联网国际出口带宽力争突破 15Tbps - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:36+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -7102,7 +7104,7 @@
     "finalUrl": "https://www.ithome.com/1/049/843.htm",
     "pageTitle": "勒索组织 The Gentlemen 宣称窃取台积电、AMD、IBM、日月光、安靠等企业数据 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:36+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -7119,7 +7121,7 @@
     "finalUrl": "https://www.ithome.com/1/049/826.htm",
     "pageTitle": "上海：适时启动 6G 商用，到 2030 年本市企业运营在轨卫星力争超 3000 颗 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:36+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -7136,7 +7138,7 @@
     "finalUrl": "https://www.ithome.com/1/049/823.htm",
     "pageTitle": "全球首个原生全双工全模态智能体模型，面壁智能 MiniCPM-o 5.5 正式开源 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:36+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -7153,7 +7155,7 @@
     "finalUrl": "https://www.ithome.com/1/049/820.htm",
     "pageTitle": "2026 年小鹏海外年销量首次突破 10 万辆，同比增长 122% 创历史新高 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:36+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -7170,7 +7172,7 @@
     "finalUrl": "https://www.ithome.com/1/049/817.htm",
     "pageTitle": "安卓版 Skydive？谷歌 Gemini Live 新功能曝光：让 AI 直接操控安卓应用 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:36+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -7187,7 +7189,7 @@
     "finalUrl": "https://www.ithome.com/1/049/816.htm",
     "pageTitle": "美国 AI 数据中心与居民争水：100MW 设施日耗水约 200 万升可抵 6500 户家庭用量，微软赞助人工海狸水坝推进生态修复 - IT之家",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:36+00:00"
+    "checkedAt": "2026-12-31T12:46:30+00:00"
    }
   },
   {
@@ -7204,7 +7206,7 @@
     "finalUrl": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
     "pageTitle": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
     "titleMatch": 1.0,
-    "checkedAt": "2026-12-30T12:21:37+00:00"
+    "checkedAt": "2026-12-31T12:46:33+00:00"
    }
   },
   {
@@ -7221,7 +7223,7 @@
     "finalUrl": "https://36kr.com/p/4127139571833353?f=rss",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:40+00:00"
+    "checkedAt": "2026-12-31T12:46:33+00:00"
    }
   },
   {
@@ -7238,7 +7240,7 @@
     "finalUrl": "https://36kr.com/newsflashes/4134668917434120?f=rss",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:38+00:00"
+    "checkedAt": "2026-12-31T12:46:33+00:00"
    }
   },
   {
@@ -7255,7 +7257,7 @@
     "finalUrl": "https://36kr.com/newsflashes/4134594820892164?f=rss",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:39+00:00"
+    "checkedAt": "2026-12-31T12:46:35+00:00"
    }
   },
   {
@@ -7272,7 +7274,7 @@
     "finalUrl": "https://36kr.com/newsflashes/4134582916720136?f=rss",
     "pageTitle": "",
     "titleMatch": null,
-    "checkedAt": "2026-12-30T12:21:42+00:00"
+    "checkedAt": "2026-12-31T12:46:33+00:00"
    }
   },
   {
@@ -7289,7 +7291,7 @@
     "finalUrl": "https://www.oschina.net/news/504667/google-cries-thief-as-attacker-steals-code-from-two-ai-models",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T12:21:36+00:00"
+    "checkedAt": "2026-12-31T12:46:29+00:00"
    }
   },
   {
@@ -7306,7 +7308,7 @@
     "finalUrl": "https://www.oschina.net/news/504665/nvidia-nanolize-code2video",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.12,
-    "checkedAt": "2026-12-30T12:21:36+00:00"
+    "checkedAt": "2026-12-31T12:46:28+00:00"
    }
   },
   {
@@ -7323,7 +7325,7 @@
     "finalUrl": "https://www.oschina.net/news/504664/easysearch-3-0-0-release",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T12:21:39+00:00"
+    "checkedAt": "2026-12-31T12:46:27+00:00"
    }
   },
   {
@@ -7340,7 +7342,7 @@
     "finalUrl": "https://www.oschina.net/news/504663",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T12:21:37+00:00"
+    "checkedAt": "2026-12-31T12:46:28+00:00"
    }
   },
   {
@@ -7357,7 +7359,7 @@
     "finalUrl": "https://www.oschina.net/news/504649",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T12:21:37+00:00"
+    "checkedAt": "2026-12-31T12:46:29+00:00"
    }
   },
   {
@@ -7374,7 +7376,7 @@
     "finalUrl": "https://www.oschina.net/news/504645",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T12:21:37+00:00"
+    "checkedAt": "2026-12-31T12:46:31+00:00"
    }
   },
   {
@@ -7391,7 +7393,7 @@
     "finalUrl": "https://www.oschina.net/news/504642",
     "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
     "titleMatch": 0.0,
-    "checkedAt": "2026-12-30T12:21:37+00:00"
+    "checkedAt": "2026-12-31T12:46:31+00:00"
    }
   },
   {
@@ -8889,84 +8891,849 @@
     "titleMatch": 0.08,
     "checkedAt": "2026-12-31T06:25:41+00:00"
    }
+  },
+  {
+   "source": "DEV Community",
+   "title": "\"The Human Factor in AI-Driven Cybersecurity Risks, Limits, and Resilience\"",
+   "link": "https://dev.to/jose_adony_19f5b70c47676b/the-human-factor-in-ai-driven-cybersecurity-risks-limits-and-resilience-1a3",
+   "published": "Thu, 31 Dec 2026 12:43:15 +0000",
+   "summary": "When we talk about cybersecurity, we usually picture firewalls, code, alerts, and increasingly advanced tools. Today, with the rise of artificial intelligence, that assumption is even stronger. Yet one truth remains unchanged: the human factor is still at the center of defense . The Role of AI in Cybersecurity AI is reshaping how teams monitor, detect, and r",
+   "collected": "2026-12-31",
+   "tkey": "bfc6ca1ddc7e",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/jose_adony_19f5b70c47676b/the-human-factor-in-ai-driven-cybersecurity-risks-limits-and-resilience-1a3",
+    "pageTitle": "\"The Human Factor in AI-Driven Cybersecurity Risks, Limits, and Resilience\" - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:22+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Your Backtest's Worst Loss Got Beaten in 69% of 10,000 Runs. Nothing Was Broken",
+   "link": "https://dev.to/ayratmurtazin/your-backtests-worst-loss-got-beaten-in-69-of-10000-runs-nothing-was-broken-41dk",
+   "published": "Thu, 31 Dec 2026 12:43:11 +0000",
+   "summary": "I simulated 10,000 trading strategies. Each got a 5-year backtest, then 10 more years of \"live\" trading. The rules, the quality and the risk never changed. In 69% of the runs, the live period had a worse loss than anything in the backtest. No bug, no overfitting, no market crash. Just a statistic that many people read the wrong way. I first wrote about it fo",
+   "collected": "2026-12-31",
+   "tkey": "a04e34cc3850",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/ayratmurtazin/your-backtests-worst-loss-got-beaten-in-69-of-10000-runs-nothing-was-broken-41dk",
+    "pageTitle": "Your Backtest's Worst Loss Got Beaten in 69% of 10,000 Runs. Nothing Was Broken - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:22+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "How to Share Search Filters in a URL Without Losing Empty Fields",
+   "link": "https://dev.to/kaomojiya/how-to-share-search-filters-in-a-url-without-losing-empty-fields-14d5",
+   "published": "Thu, 31 Dec 2026 12:42:43 +0000",
+   "summary": "place and paper both start with P and contain an A. Only one fits the clue P _ A _ _ . Here's a surprisingly easy way to send someone the wrong list of words. const boxes = [ \"P\" , \"\" , \"A\" , \"\" , \"\" ] const pattern = boxes . filter ( Boolean ) . join ( \"\" ) console . log ( pattern ) // \"PA\" That empty string between P and A was doing a job. Removing it move",
+   "collected": "2026-12-31",
+   "tkey": "e7e7c9eeb5b6",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/kaomojiya/how-to-share-search-filters-in-a-url-without-losing-empty-fields-14d5",
+    "pageTitle": "How to Share Search Filters in a URL Without Losing Empty Fields - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:22+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "2026: The Year I Built, Learned, Failed, and Kept Going — My Technology Journey.",
+   "link": "https://dev.to/richard_dorglo_73b9ac0455/2026-the-year-i-built-learned-failed-and-kept-going-my-technology-journey-2b96",
+   "published": "Thu, 31 Dec 2026 12:42:22 +0000",
+   "summary": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I Built I approached this project as a way to combine personal storytelling with technology. I started by reflecting on my activities throughout 2026 and identifying the experiences that best represented my development journey. I organized the information into categories coveri",
+   "collected": "2026-12-31",
+   "tkey": "849e9750fa37",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/richard_dorglo_73b9ac0455/2026-the-year-i-built-learned-failed-and-kept-going-my-technology-journey-2b96",
+    "pageTitle": "2026: The Year I Built, Learned, Failed, and Kept Going — My Technology Journey. - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:22+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Comment trouver le plugin qui échoue sans erreur dans Claude Code et osFoundry",
+   "link": "https://dev.to/bbt-fr/comment-trouver-le-plugin-qui-echoue-sans-erreur-dans-claude-code-et-osfoundry-mn2",
+   "published": "Thu, 31 Dec 2026 12:42:18 +0000",
+   "summary": "Trois semaines de suite, la fiche destinée aux parents d'un club de programmation pour enfants était fausse. Le résumé de chaque séance enregistrée se lisait bien et semblait complet, mais il ne disait plus quel animateur avait donné quel devoir. Personne n'avait vu d'erreur, puisqu'il n'y en avait pas. Ce club est un exemple et ses chiffres sont fictifs. Le",
+   "collected": "2026-12-31",
+   "tkey": "c0679a02031b",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/bbt-fr/comment-trouver-le-plugin-qui-echoue-sans-erreur-dans-claude-code-et-osfoundry-mn2",
+    "pageTitle": "Comment trouver le plugin qui échoue sans erreur dans Claude Code et osFoundry - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:22+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "What Is Safe to Paste Into an AI Chatbot? A Practical Test",
+   "link": "https://dev.to/jenni-tyler/what-is-safe-to-paste-into-an-ai-chatbot-a-practical-test-470m",
+   "published": "Thu, 31 Dec 2026 12:42:15 +0000",
+   "summary": "You have a document open, a chatbot window beside it, and one question in your head: is it safe to paste this? The honest answer is that there is no single list of safe things, because safety here depends on three separate things: which tool you are using, which settings that account has, and what your employer's policy says about it. What you can do is sort",
+   "collected": "2026-12-31",
+   "tkey": "2b8c191e0b85",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/jenni-tyler/what-is-safe-to-paste-into-an-ai-chatbot-a-practical-test-470m",
+    "pageTitle": "What Is Safe to Paste Into an AI Chatbot? A Practical Test - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:22+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Building 4 Zero-Login Atmospheric Calculators on Cloudflare Workers (FD Winds, Aurora Dipole, ASCE 7, and 180-Degree ND)",
+   "link": "https://dev.to/aloftwatch/building-4-zero-login-atmospheric-calculators-on-cloudflare-workers-fd-winds-aurora-dipole-asce-5d8k",
+   "published": "Thu, 31 Dec 2026 12:41:54 +0000",
+   "summary": "Most weather apps flatten atmospheric data into a single surface temperature and a 10-meter wind icon. That works fine for checking whether to carry an umbrella, yet it breaks down quickly for four specialized outdoor groups: student pilots decoding upper-air bulletins, astrophotographers chasing clear aurora windows, crane crews estimating wind loads on hoi",
+   "collected": "2026-12-31",
+   "tkey": "aab5d4e3cbf0",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/aloftwatch/building-4-zero-login-atmospheric-calculators-on-cloudflare-workers-fd-winds-aurora-dipole-asce-5d8k",
+    "pageTitle": "Building 4 Zero-Login Atmospheric Calculators on Cloudflare Workers (FD Winds, Aurora Dipole, ASCE 7, and 180-Degree ND) - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:22+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "I got tired of losing project specs in AI chat threads, so I built a VS Code extension for it",
+   "link": "https://dev.to/pradeepkumar_r/i-got-tired-of-losing-project-specs-in-ai-chat-threads-so-i-built-a-vs-code-extension-for-it-3daj",
+   "published": "Thu, 31 Dec 2026 12:41:13 +0000",
+   "summary": "Every time I started a new side project with an LLM, the same thing happened. I'd open a chat window, brainstorm the idea, ask for requirements, sketch out an architecture, and then spend the next 20 minutes scrolling up through a giant thread trying to remember why I picked one database over another. By the time I actually opened VS Code, half the context w",
+   "collected": "2026-12-31",
+   "tkey": "b00caf480530",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/pradeepkumar_r/i-got-tired-of-losing-project-specs-in-ai-chat-threads-so-i-built-a-vs-code-extension-for-it-3daj",
+    "pageTitle": "I got tired of losing project specs in AI chat threads, so I built a VS Code extension for it - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:22+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Maybe it's time to stop reading the code?",
+   "link": "https://dev.to/bengreenberg/maybe-its-time-to-stop-reading-the-code-1723",
+   "published": "Thu, 31 Dec 2026 12:40:32 +0000",
+   "summary": "This week I shipped an app in a programming language I don't know. I looked over the architecture before it went out and it looked sound, but I didn't read the code line by line. The language is Blood , and it had been public for eight days. At 10:20 on Wednesday morning I asked my agent whether an Arbitrum demo in it was even possible. By 11:15 we had the f",
+   "collected": "2026-12-31",
+   "tkey": "950b56a8d2b2",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/bengreenberg/maybe-its-time-to-stop-reading-the-code-1723",
+    "pageTitle": "Maybe it's time to stop reading the code? - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:22+00:00"
+   }
+  },
+  {
+   "source": "Techmeme",
+   "title": "Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots (Christopher Otts/Wall ",
+   "link": "https://www.techmeme.com/261231/p9#a261231p9",
+   "published": "Thu, 31 Dec 2026 07:25:01 -0500",
+   "summary": "Christopher Otts / Wall Street Journal : Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots — Auto dealers find themselves pitted against AI bots that can't be worn down by the usual tactics — Marcus Kelley was a relentless negotiator.",
+   "collected": "2026-12-31",
+   "tkey": "b452ac007754",
+   "verify": {
+    "ok": true,
+    "status": 403,
+    "finalUrl": "https://www.techmeme.com/261231/p9#a261231p9",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-31T12:46:24+00:00"
+   }
+  },
+  {
+   "source": "Techmeme",
+   "title": "OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 (Tim Bradshaw/Financial Times)",
+   "link": "https://www.techmeme.com/261231/p6#a261231p6",
+   "published": "Thu, 31 Dec 2026 02:35:01 -0500",
+   "summary": "Tim Bradshaw / Financial Times : OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 — OpenAI, Apple and a range of start-ups are set to unveil devices that bring AI assistants into the physical world — A deluge of new AI-powered devices …",
+   "collected": "2026-12-31",
+   "tkey": "df109fd5b25a",
+   "verify": {
+    "ok": true,
+    "status": 403,
+    "finalUrl": "https://www.techmeme.com/261231/p6#a261231p6",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-31T12:46:24+00:00"
+   }
+  },
+  {
+   "source": "Techmeme",
+   "title": "Hedge funds are on track for their worst year since the 2022 tech stock slump, after the AI trade began to unwind in the second half of 2026 (Financial Times)",
+   "link": "https://www.techmeme.com/261231/p4#a261231p4",
+   "published": "Thu, 31 Dec 2026 01:30:00 -0500",
+   "summary": "Financial Times : Hedge funds are on track for their worst year since the 2022 tech stock slump, after the AI trade began to unwind in the second half of 2026 — Managers are on track for their worst year since 2022 tech stock sell-off — Hedge funds are on course for their worst year of performance since …",
+   "collected": "2026-12-31",
+   "tkey": "3fc6ad528fe8",
+   "verify": {
+    "ok": true,
+    "status": 403,
+    "finalUrl": "https://www.techmeme.com/261231/p4#a261231p4",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-31T12:46:24+00:00"
+   }
+  },
+  {
+   "source": "Techmeme",
+   "title": "Following a probe, China's market regulator issues 10 food delivery rules, including a ban on subsidies that drive prices below cost or disrupt \"normal pricing\" (Aileen Chuang/Bloo",
+   "link": "https://www.techmeme.com/261231/p1#a261231p1",
+   "published": "Thu, 31 Dec 2026 00:30:02 -0500",
+   "summary": "Aileen Chuang / Bloomberg : Following a probe, China's market regulator issues 10 food delivery rules, including a ban on subsidies that drive prices below cost or disrupt “normal pricing” — Tesla Stock Faces Rare Yearly Drop as AI, Deal Hopes Atrophy … Subscribe",
+   "collected": "2026-12-31",
+   "tkey": "cb9fa7dae69a",
+   "verify": {
+    "ok": true,
+    "status": 403,
+    "finalUrl": "https://www.techmeme.com/261231/p1#a261231p1",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-31T12:46:24+00:00"
+   }
+  },
+  {
+   "source": "InfoQ 中国",
+   "title": "微软只开源权重，Tiiny 连训练流水线也公开了：4B 编程 Agent 再现突破",
+   "link": "https://www.infoq.cn/article/LWhIeowfm2E22L6jO2wg?utm_source=rss&utm_medium=article",
+   "published": "Thu, 31 Dec 2026 18:08:15 GMT",
+   "summary": "点击查看原文>",
+   "collected": "2026-12-31",
+   "tkey": "272d00b3a8bf",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.infoq.cn/article/LWhIeowfm2E22L6jO2wg?utm_source=rss&utm_medium=article",
+    "pageTitle": "微软只开源权重，Tiiny 连训练流水线也公开了：4B 编程 Agent 再现突破 - InfoQ",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:25+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "2027年，很可能是AI游戏元年？| 游戏风向标",
+   "link": "https://36kr.com/p/4135869922961152?f=rss",
+   "published": "2026-12-31 17:11:49  +0800",
+   "summary": "文 | 果脯 2026年的最后一篇文章，我想先提一嘴今年见到的两款AI赛车游戏。 2月2日，OpenAI发布编程工具Codex的桌面应用，曾拿一款叫《Voxel Velocity》的卡丁车游戏作为样例。而12月19日，开发者社区LINUX DO上一位叫「花色毛衣」的网友，也晒了一段八人同屏飙车的演示。 他以前没设计过游戏，这回想趁过年，跟家里人挤在一块儿玩。这俩游戏除了对手分别是电脑和玩家，其他设计几乎不存在太大差别。考虑到操作问题，花色毛衣让AI额外设计了一套功能：大家掏出手机，扫个码，手机就能变成手柄。他还把这套手柄和多台设备之间的通信功能单独做成了工具包，打算下一款游戏接着用。 手机手柄 至于新手该怎么上手做游戏，花色毛衣倒是很推荐从「许愿」开始。他记得，自己第一条提示词大概就这么一句。 「我要开发一个卡",
+   "collected": "2026-12-31",
+   "tkey": "68b4fe800a4c",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/p/4135869922961152?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-31T12:46:27+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "求购垣信老股份额；求购上海微电子老股份额｜资情留言板第187期",
+   "link": "https://36kr.com/p/4069176073343879?f=rss",
+   "published": "2026-12-31 17:03:40  +0800",
+   "summary": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第187期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com） 一、本月新增 1、求购垣信老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约5000万人民币 交易方式：直接老股交易，可以接受进入结构 联系方式：zcjy@36kr.com 2、求购上海微电子老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约5000万人民币 交易方式：直接老股交易，可以接受进",
+   "collected": "2026-12-31",
+   "tkey": "2f3e532482b7",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/p/4069176073343879?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-31T12:46:28+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "求购Deepseek老股份额；求购月之暗面老股份额｜资情留言板第186期",
+   "link": "https://36kr.com/p/3989837206338560?f=rss",
+   "published": "2026-12-31 17:03:01  +0800",
+   "summary": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第186期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com） 一、本月新增 1、求购Deepseek老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约5000万人民币 交易方式：直接老股交易，可以接受锚定份额和进入结构 联系方式：zcjy@36kr.com 2、求购月之暗面老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约3000万美金 交易方式：优先老",
+   "collected": "2026-12-31",
+   "tkey": "067aafb1667c",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/p/3989837206338560?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-31T12:46:29+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "求购具身智能行业公司老股份额；求购月之暗面老股份额｜资情留言板第185期",
+   "link": "https://36kr.com/p/3929011297746054?f=rss",
+   "published": "2026-12-31 17:02:13  +0800",
+   "summary": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。 本文是这个栏目的第185期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com） 一、本月新增 1、求购Deepseek老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约5000万人民币 交易方式：直接老股交易，可以接受锚定份额和进入结构 联系方式：zcjy@36kr.com 2、求购月之暗面老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约3000万美金 交易方式：直接老",
+   "collected": "2026-12-31",
+   "tkey": "78d5ed356165",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/p/3929011297746054?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-31T12:46:27+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "智能戒指制造商Oura提交空白招股书，21亿美元IPO重启在即",
+   "link": "https://36kr.com/newsflashes/4136076099462659?f=rss",
+   "published": "2026-12-31 19:54:10  +0800",
+   "summary": "智能戒指制造商Oura在周三提交了一份新的空白申报文件（指SEC允许发行人在正式提交招股书前，先以空白形式提交注册文件，保留后续填写发行条款的灵活性），撤回了此前21亿美元IPO的定价条款。据了解，这家总部位于旧金山、2013年成立于芬兰的健康科技公司三个月前刚刚在距离敲钟仅一步之遥时踩下刹车。（新浪财经）",
+   "collected": "2026-12-31",
+   "tkey": "2c60a55151ab",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/newsflashes/4136076099462659?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-31T12:46:27+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "国家主席习近平发表二〇二七年新年贺词",
+   "link": "https://36kr.com/newsflashes/4136043961312769?f=rss",
+   "published": "2026-12-31 19:21:29  +0800",
+   "summary": "新年前夕，国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词。习近平表示，我国经济在风浪中顶压前行，彰显出强大活力和韧性，国内生产总值预计约148万亿元。科技创新和产业创新深度融合，关键核心技术接连突破。运载火箭海陆双双回收成功，“新新三样”擦亮中国名片。平陆运河通江达海，“六张网”建设如火如荼。我们持续推进绿色低碳转型，积极应对全球能源冲击，油价物价保持基本稳定。粮食生产再获丰收，田间稻菽香，神州谷满仓。当前，人工智能迅猛发展，国产智算集群拔地而起，大模型迭代精进，AI日益走进人们生活。我到乌兰察布看了算力中心，塞外边城转型为草原“云谷”。我们举办世界人工智能大会，发起成立世界人工智能合作组织，统筹推动发展和治理，让科技更好为业赋能、为民造福。（央视新闻）",
+   "collected": "2026-12-31",
+   "tkey": "4446625e23b6",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/newsflashes/4136043961312769?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2026-12-31T12:46:25+00:00"
+   }
+  },
+  {
+   "source": "OSCHINA",
+   "title": "独立开源浏览器 Ladybird 发布 Windows 版本",
+   "link": "https://www.oschina.net/news/504694/ladybird-windows-alpha",
+   "published": "Thu, 31 Dec 2026 18:35:31 +0800",
+   "summary": "Ladybird 是一个从零编写的开源浏览器引擎，不基于 Chromium、Gecko 或 WebKit，由一家 501(c)(3) 非营利组织支持。项目方在官网列出三条定位：引擎独立、只做浏览器不做其他产品、不做默认搜索集成等形式的用户变现。 Ladybird 的首个 alpha 发布于 11 月 23 日，当时只有 macOS 和 Linux 两个平台。官方对这版 alpha ...",
+   "collected": "2026-12-31",
+   "tkey": "b0ac7aa02247",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.oschina.net/news/504694/ladybird-windows-alpha",
+    "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
+    "titleMatch": 0.08,
+    "checkedAt": "2026-12-31T12:46:24+00:00"
+   }
+  },
+  {
+   "source": "OSCHINA",
+   "title": "qData 数据中台开源版 v2.0.2 发布：增强 SQL 解析能力，优化脚本执行与 Oracle 元数据采集",
+   "link": "https://www.oschina.net/news/504690",
+   "published": "Thu, 31 Dec 2026 16:55:21 +0800",
+   "summary": "qData 数据中台开源版 v2.0.2 正式发布。 本次更新重点完善自定义 SQL 解析与动态参数处理，优化离线、实时脚本执行策略，同时升级 Oracle 数据连接与元数据采集能力，并对平台基础功能进行细节完善。 产品入口： https://gitee.com/qiantongtech/qData 01 自定义 SQL 解析：支持动态参数与字段识别 本次更新完善了单表离...",
+   "collected": "2026-12-31",
+   "tkey": "d8c018346e9a",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.oschina.net/news/504690",
+    "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
+    "titleMatch": 0.04,
+    "checkedAt": "2026-12-31T12:46:26+00:00"
+   }
+  },
+  {
+   "source": "OSCHINA",
+   "title": "AMH 7.4 发布，安全稳定轻量纯净的主机面板",
+   "link": "https://www.oschina.net/news/504686",
+   "published": "Thu, 31 Dec 2026 16:20:44 +0800",
+   "summary": "AMH7.4已按计划上线发布，新版本更新优化30余项， 此版本是AMH7改进版本，新版本面板商店增加开发平台，支持在线开发软件与测试，可直接发布提交至商店，与增强软件开发控制，便捷开发一键安装程序等各方面优化。 AMH是国内首款开源的主机面板，目前已持续不中断更新15年。安心建站首选AMH面板， 面板纯净安全稳定，使用...",
+   "collected": "2026-12-31",
+   "tkey": "019b11b7c7bb",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.oschina.net/news/504686",
+    "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
+    "titleMatch": 0.0,
+    "checkedAt": "2026-12-31T12:46:25+00:00"
+   }
+  },
+  {
+   "source": "OSCHINA",
+   "title": "“安卓跑 iOS”开源项目 iDroid 发布更新，显著提升帧率刷新绘制性能",
+   "link": "https://www.oschina.net/news/504684",
+   "published": "Thu, 31 Dec 2026 15:48:39 +0800",
+   "summary": "iDroid 是国内知名开源开发者“weishu”发起的项目，支持在 Android 手机上运行未修改的 iOS 系统，不需要刷机、不需要 root，也没有 CPU 模拟，打开 App 就是 iOS。它在 Google 的 arm64 设备上直接执行苹果的二进制代码，代价是只替换内核部分。 实现上，iOS 的每次系统调用由 seccomp 拦截后交给 iDroid 自带的 iker...",
+   "collected": "2026-12-31",
+   "tkey": "714edc9af14b",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.oschina.net/news/504684",
+    "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
+    "titleMatch": 0.04,
+    "checkedAt": "2026-12-31T12:46:25+00:00"
+   }
+  },
+  {
+   "source": "OSCHINA",
+   "title": "2027 年，AI 行业会迎来十倍加速的跃迁式增长吗？",
+   "link": "https://my.oschina.net/IDP/blog/19873395",
+   "published": "Thu, 31 Dec 2026 14:38:07 +0800",
+   "summary": "AI 行业正处于加速迈向奇点的关键周期，2027 年将迎来能力与产业价值的十倍增长，智能体集群、弱递归自我改进与跨学科技术突破将成为核心驱动力，彻底拉开指数型参与者与线性参与者的发展差距。 技术的浪潮从不以多数人的认知节奏前行。这篇预判既是对行业趋势的系统梳理，也是一次关于 \"如何身处 AI 时代\" 的提醒 ----...",
+   "collected": "2026-12-31",
+   "tkey": "ae5739731a13",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://my.oschina.net/IDP/blog/19873395",
+    "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
+    "titleMatch": 0.0,
+    "checkedAt": "2026-12-31T12:46:27+00:00"
+   }
+  },
+  {
+   "source": "OSCHINA",
+   "title": "AI Agent 上下文越聊越长？我给 Agent 腾出了 4 万 Token",
+   "link": "https://my.oschina.net/u/5783135/blog/19844775",
+   "published": "Thu, 31 Dec 2026 14:37:29 +0800",
+   "summary": "不改客户端源码，也不额外调用大模型，纯靠本地规则在请求发出去之前悄悄瘦身。在 6 轮真实大文件源码审计里，它把总输入 Token 砍掉了 30.7% 、末轮窗口压掉43.8% ，跨轮 6 道精准回忆题全对，本地处理延迟平均只有 4.65 毫秒。",
+   "collected": "2026-12-31",
+   "tkey": "3e84e43d7ba3",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://my.oschina.net/u/5783135/blog/19844775",
+    "pageTitle": "OSCHINA - 开源 × AI · 开发者生态社区",
+    "titleMatch": 0.0,
+    "checkedAt": "2026-12-31T12:46:25+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "P-256 正式被弃用！美国五部门点名 4 类高危加密算法，2027 年底后禁用",
+   "link": "https://www.ithome.com/1/050/635.htm",
+   "published": "Thu, 31 Dec 2026 12:19:14 GMT",
+   "summary": "IT之家 12 月 31 日消息，在引发数周猜测之后，美国国家安全局（NSA）联合美国国家情报总监办公室（ODNI）、国家网络总监办公室（ONCD）、网络安全和基础设施安全局（CISA）以及国家标准与技术研究院（NIST）于当地时间 2026 年 12 月 30 日发布后续联合声明，正式点名需要优先加速迁移至后量子密码（PQC）的 4 类脆弱加密算法。 这 4 类被要求加速淘汰的算法分别为： DSA（数字签名算法） 已弃用的 Diffie-Hellman 群（例如 IKE 群 22、23 与 24） 基于配对的椭圆曲线密码学（Elliptic Curve Pairing-based cryptography） 除 P-384 或 P-521 之外的素域椭圆曲线密码学（包括广泛使用的 ECDH P-256、ECD",
+   "collected": "2026-12-31",
+   "tkey": "d946ae1c0c9a",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/635.htm",
+    "pageTitle": "P-256 正式被弃用！美国五部门点名 4 类高危加密算法，2027 年底后禁用 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:22+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "让索尼 PS Portal 变身安卓掌机：搭载高通骁龙 680 + 4GB 内存，开发者成功刷入 Android 15",
+   "link": "https://www.ithome.com/1/050/621.htm",
+   "published": "Thu, 31 Dec 2026 12:00:22 GMT",
+   "summary": "IT之家 12 月 31 日消息，今日，开发者 TheFloW（Andy Nguyen）在 GitHub 上发布了开源工具 Q-HEN，可为索尼 PlayStation Portal 刷入完整的 Android 15 系统，让这款原本主要用于串流 PS5 游戏的设备获得运行 Android 应用和游戏模拟器的能力。 此前，开发者已经展示过在 PlayStation Portal 上运行 Steam 的方案，但此前公开的工具存在一个问题：设备每次重启后都会丢失 Root 权限，需要重新执行授权流程才能运行第三方程序。 Q-HEN 则采用了解锁 Bootloader 的方式，允许设备安装 Android 15 通用系统镜像（GSI），不再依赖每次启动时的临时 Root 授权。 从 GitHub 公开截图来看，刷入 ",
+   "collected": "2026-12-31",
+   "tkey": "6bf6a354289f",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/621.htm",
+    "pageTitle": "让索尼 PS Portal 变身安卓掌机：搭载高通骁龙 680 + 4GB 内存，开发者成功刷入 Android 15 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:22+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "公司该不该区分“研究员”与“工程师”？马斯克与杨立昆再掀论战",
+   "link": "https://www.ithome.com/1/050/619.htm",
+   "published": "Thu, 31 Dec 2026 11:45:58 GMT",
+   "summary": "IT之家 12 月 31 日消息，埃隆・马斯克（Elon Musk）表示 SpaceX 和特斯拉“开展了大量研究工作”，但明确反对将员工划分为“研究员”与“工程师”两类。这番表态随即在 X 平台引发了他与 AI 领域泰斗、图灵奖得主杨立昆（Yann LeCun）之间的一场长篇论战。 当地时间 12 月 30 日（周三）清晨，马斯克在 X 平台发文称：“ 我所反对的，是任何会建立‘领主与农民’阶层结构的制度，例如把公司划分为研究员和工程师。 ”他认为，员工应当去解决真正制约进展的瓶颈问题 —— 有时这需要探索新想法，但大多数时候属于“让它真正落地运转”的问题。 这场争论最早始于本周一（12 月 28 日）。当时马斯克回复一条讨论同行评审机制的贴文称：“学术界大多充斥着毫无意义的论文，只是偶尔才有造假。”前 Met",
+   "collected": "2026-12-31",
+   "tkey": "3acae78d1099",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/619.htm",
+    "pageTitle": "公司该不该区分“研究员”与“工程师”？马斯克与杨立昆再掀论战 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:22+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "开发者注意：谷歌 Gemini 3.8 Flash、3.6 Flash API 明日起涨价 100%，输入输出全部恢复标准价",
+   "link": "https://www.ithome.com/1/050/618.htm",
+   "published": "Thu, 31 Dec 2026 11:39:34 GMT",
+   "summary": "IT之家 12 月 31 日消息，谷歌 Gemini API 部分 Flash 模型的付费价格将于 2027 年 1 月 1 日正式翻倍。 根据谷歌 AI Studio 官方定价页面，此前享受阶段性优惠价格的 Gemini 3.8 Flash 和 Gemini 3.6 Flash，标准档输入价格将从每百万词元 0.75 美元涨至 1.50 美元，输出价格（含思考）从 3.75 美元涨至 7.50 美元，涨幅均为 100%。 IT之家注：这次调整并非谷歌临时宣布涨价，相关模型早在上线时就已经标注了 2027 年 1 月 1 日起恢复标准价格。随着期限临近，这项此前写在定价页面中的安排开始受到开发者关注。此次 Flash 系列优惠期限结束，意味着依赖相关模型的开发者也将面临更高的 API 调用成本。 Gemini ",
+   "collected": "2026-12-31",
+   "tkey": "2ee43d03b875",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/618.htm",
+    "pageTitle": "开发者注意：谷歌 Gemini 3.8 Flash、3.6 Flash API 明日起涨价 100%，输入输出全部恢复标准价 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:22+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "单联瑜谈小米为何 25 亿元自建武汉家电工厂：为了品质，关键工序 100% 在线全检",
+   "link": "https://www.ithome.com/1/050/600.htm",
+   "published": "Thu, 31 Dec 2026 11:26:00 GMT",
+   "summary": "IT之家 12 月 31 日消息，小米集团大家电部总经理单联瑜今日发布 2026 年年度总结，其中回应了一个被反复问及的问题：小米为什么要投入 25 亿元自建家电工厂，他表示一个很重要的原因就是“品质”。 单联瑜举例称，为了确认空调室内机外壳有没有毛边、缺口或变形，小米让 12 颗高清摄像头从各个角度拍摄，再由 AI 逐一筛查。即使坏点只有 1 个像素大小，也能被检测出来。 据介绍，这套做法并不是孤立的抽检，而是武汉智能工厂整体质检体系的一部分：工厂已部署 12 万个数据采集点和 130 多套 AI 视觉检测设备，关键工序实现 100% 在线全检。 据武汉市经信局此前披露，该工厂平均每 2.75 平方米就有一个数据采集点，满产状态下每天产生 11 亿条数据，产品一次性合格率已提升至 99.98%。 IT之家注：",
+   "collected": "2026-12-31",
+   "tkey": "63a52a3f2816",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/600.htm",
+    "pageTitle": "单联瑜谈小米为何 25 亿元自建武汉家电工厂：为了品质，关键工序 100% 在线全检 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:23+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "比亚迪李慧称腾势 Z 研发难度堪比 C919 大飞机：没有多年造车积累根本不敢想",
+   "link": "https://www.ithome.com/1/050/599.htm",
+   "published": "Thu, 31 Dec 2026 11:14:52 GMT",
+   "summary": "IT之家 12 月 31 日消息，比亚迪腾势 Z 已于 12 月 29 日正式上市，官方指导价分别为 53.99 万元起。 发布会后，腾势汽车总经理李慧在接受九派新闻等媒体采访时，将这款车的研发难度与 C919 客机相提并论，直言“没有多年的深厚研发史来记录，是不敢去想象”。 据介绍，腾势 Z 整车研发耗时约七八年，如果把背后的技术平台和相关技术积累计算在内，时间跨度超过十年。 该车围绕赛道性能开发，比亚迪腾势团队自研了七项赛道级技术，涵盖易三方 Racing 整车智能控制、云辇-M Racing 车身控制、赛道级热管理系统以及第二代刀片电池与闪充等环节。 其中最受关注的是 RACING 赛道版的纽北成绩。12 月 17 日，腾势官方公布该车以量产交付规格在纽博格林北环赛道跑出 6 分 50 秒 964，成绩获",
+   "collected": "2026-12-31",
+   "tkey": "45b6f82ad672",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/599.htm",
+    "pageTitle": "比亚迪李慧称腾势 Z 研发难度堪比 C919 大飞机：没有多年造车积累根本不敢想 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:23+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "时创意推出 M.2 固态硬盘 C11000：DRAM-less 方案，11GB/s 顺序读取",
+   "link": "https://www.ithome.com/1/050/597.htm",
+   "published": "Thu, 31 Dec 2026 11:03:31 GMT",
+   "summary": "IT之家 12 月 31 日消息，存储模组企业时创意 (SCY) 今日表示其推出了客户端 M.2 固态硬盘 C11000。这一主流级产品采用 DRAM-less 架构，支持 PCIe Gen5 ×4 接口， 可提供至高 11GB/s 顺序读取性能 。 C11000 采用 M.2 2280 外形规格，厚度≤2.25mm，适配轻薄型设备。其提供 512GB / 1TB / 2TB 三种可选容量， 顺序写入至高可达 10GB/s ， 随机读写分别至高可达 1700K IOPS 与 1600K IOPS ，为各类消费级存储工作负载提供可靠性能。 其采用低功耗设计，主控支持动态写入加速算法，结合 ECC 与 4K LDPC 纠错。产品工作温度范围 0~+70℃，支持自适应热保护，具备 APST 自主功率状态转换及 SMA",
+   "collected": "2026-12-31",
+   "tkey": "011d6c54e78a",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/597.htm",
+    "pageTitle": "时创意推出 M.2 固态硬盘 C11000：DRAM-less 方案，11GB/s 顺序读取 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:23+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "国产 NAND 龙头长江存储科创板 IPO 因财报更新中止审核，需补充提交财务资料",
+   "link": "https://www.ithome.com/1/050/587.htm",
+   "published": "Thu, 31 Dec 2026 10:07:37 GMT",
+   "summary": "IT之家 12 月 31 日消息，上交所官网信息显示，长江存储控股股份有限公司科创板 IPO 审核状态由“已问询”变更为“中止”，原因为财务报告更新。 该公司 IPO 申请于 2026 年 8 月 21 日获受理，保荐机构为中信证券与中信建投证券，拟募资 330 亿元。 IT之家注：此次中止属于程序性安排，而非终止或撤回。长存控股招股书引用的经审计财务报表截止日为 2026 年 3 月 31 日。 根据《首次公开发行股票注册管理办法》第四十六条，招股说明书引用的财务报表在最近一期截止日后六个月内有效，特殊情况下可延长，但至多不超过三个月。 按此计算，3 月 31 日的报表最晚须在 12 月 31 日前完成更新，时间窗口恰好在本月底闭合。财务资料有效期届满需要补充提交，是注册制下审核流程的常规触发条件，与公司的经",
+   "collected": "2026-12-31",
+   "tkey": "42ed6e14eece",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/587.htm",
+    "pageTitle": "国产 NAND 龙头长江存储科创板 IPO 因财报更新中止审核，需补充提交财务资料 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:23+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "储能电池出货全球第二：亿纬锂能预计 2026 全年归母净利润超 60.36 亿元，同比预增 46~56%",
+   "link": "https://www.ithome.com/1/050/528.htm",
+   "published": "Thu, 31 Dec 2026 09:44:18 GMT",
+   "summary": "IT之家 12 月 31 日消息，亿纬锂能今日发布 2026 年全年业绩预告报告： 归母净利润 ：60.36 ~64.50 亿元，同比预增 46%~56% 扣非净利润 ：43.34~49.53 亿元，同比预增 40%~60% AI 解读 本次亿纬锂能 2026 年年度业绩预告实现归母净利润 60.36 亿元，同比增长 46%，整体盈利水平符合锂电池行业头部企业预期，盈利能力延续高增态势。 公司主营业务与业绩亮点 亿纬锂能是全球具备竞争力的全场景锂电池平台企业，业务覆盖消费电池、动力电池、储能电池等全领域，锂原电池销售额连续多年位居全球前列，储能电池出货量位居全球第二。 2026 年全年归母净利润预计区间为 60.36 亿元，同比增长 46%，盈利规模较 2025 年实现大幅提升。 扣非归母净利润预计区间为 43",
+   "collected": "2026-12-31",
+   "tkey": "1e117b015bab",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/528.htm",
+    "pageTitle": "储能电池出货全球第二：亿纬锂能预计 2026 全年归母净利润超 60.36 亿元，同比预增 46~56% - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:23+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "中消协测试 20 款助听器：半数样品关键参数标注不全",
+   "link": "https://www.ithome.com/1/050/543.htm",
+   "published": "Thu, 31 Dec 2026 09:48:20 GMT",
+   "summary": "IT之家 12 月 31 日消息，中国消费者协会官方今天（31 日）发文称，中国消费者协会开展了 20 款助听器商品比较试验。本次比较试验委托国家康复器械质量检验检测中心进行检测。 20 款样品在音质清晰度、内部噪音等测试中表现较好，杂音干扰小，声音保真度高，听起来自然；大部分样品在最大输出声压级 90 时，音量提升能力表现较好；在满挡声增益测试项目中，16 款样品对中小声音的放大能力上表现较理想，4 款样品数值不在允许偏差范围内，数值过高易引发反馈啸叫、声音刺耳失真，造成听觉疲劳，影响聆听舒适度，数值偏低说明助听器声音放大能力不足，无法满足消费者的使用需求；有 10 款样品说明书存在关键性能指标标称值不同程度缺失的问题。 IT之家注意到，中消协建议消费者在选购和佩戴助听器产品时可关注以下几方面： 1.明晰助听",
+   "collected": "2026-12-31",
+   "tkey": "953cb646a036",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/543.htm",
+    "pageTitle": "中消协测试 20 款助听器：半数样品关键参数标注不全 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:23+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "2026 年最后一次？OpenAI Tibo 暗讽 Anthropic Claude 事件，还要再为大家重置一次",
+   "link": "https://www.ithome.com/1/050/524.htm",
+   "published": "Thu, 31 Dec 2026 09:41:30 GMT",
+   "summary": "IT之家 12 月 31 日消息，在 Claude 负责人因“间谍软件”风波发文致歉后，OpenAI 平台部门负责人 Thibault Sottiaux（Tibo）直接逐句照抄，就 Codex 用量限额反复重置一事道歉，但字里行间都在炫耀。 他表示，OpenAI 本月产品发布节奏过密，以及缺乏透明度。据介绍，OpenAI 在 12 月几周内接连上线 GPT-6.3 Astra、原生音视频理解、Codex 持久模式、Skydive、GPT-Live-1.2 和 GPT-Ada，“确实有些操之过急”，OpenAI“本应更加透明”，似乎是在暗讽 Anthropic。 据称，他在宣布“年内最后一次重置”时，实际上已经排好了下一次重置，但最后依然还预告“明天见”。 公开报道显示，GPT-6.3 Astra 于 12 月 ",
+   "collected": "2026-12-31",
+   "tkey": "2ac5d2a3be63",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/524.htm",
+    "pageTitle": "2026 年最后一次？OpenAI Tibo 暗讽 Anthropic Claude 事件，还要再为大家重置一次 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:23+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "特斯拉北美推送 FSD v15.2.1 更新，重点优化车速与泊车体验",
+   "link": "https://www.ithome.com/1/050/521.htm",
+   "published": "Thu, 31 Dec 2026 09:36:21 GMT",
+   "summary": "IT之家 12 月 31 日消息，据 Tesla North 当地时间 2026 年 12 月 30 日报道， 特斯拉北美已开始推送 FSD（Supervised，监督版）v15.2.1 更新 ，此次升级对应软件版本号 2026.44.25.16，主要解决此前车主反映的车辆行驶过慢和泊车不顺畅的问题。 博主索耶・梅里特（Sawyer Merritt）于北美当地时间 12 月 30 日（周三）下午在 X 平台发文称：“特斯拉 FSD V15.2.1 现已开始推送，我的 Model Y 正在下载中。该版本带来了车速与泊车方面的改进。”其配图截图显示，该更新的软件版本号为 2026.44.25.16。 就在当地时间本周一晚间，特斯拉自动驾驶负责人段鹏飞（Phil Duan）曾提前透露 v15.2.1 模型已经定稿，并",
+   "collected": "2026-12-31",
+   "tkey": "37f6f4c512d6",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/521.htm",
+    "pageTitle": "特斯拉北美推送 FSD v15.2.1 更新，重点优化车速与泊车体验 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:23+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "发售近 30 年，玩家把 1997 年初代《GTA》改成了 3D 第三人称",
+   "link": "https://www.ithome.com/1/050/482.htm",
+   "published": "Thu, 31 Dec 2026 09:11:38 GMT",
+   "summary": "IT之家 12 月 31 日消息， 在发售近 30 年后，1997 年问世的初代《侠盗猎车手》（Grand Theft Auto，即《GTA 1》）迎来了一款由玩家自制的 3D 重制版本 ，让这款经典的俯视角作品得以用第三人称视角运行。 该项目由 Mod 开发者英达・索拉格拉西亚・阿里・蒂兰达（Indah Solagracia Arie Tiranda）展示。不同于自《GTA 3》起确立的第三人称镜头，1997 年发售的初代《GTA》采用的是经典的俯视视角。为实现此次 3D 化改造， 开发者对原版游戏进行了逆向工程，以重新构建其源代码 。 功能方面，该项目不仅新增了黄昏光照模式和《GTA 2》风格镜头，还基于此前针对二代游戏的类似项目，打造了完整的 3D 模式。 在画面素材与物理特性上，这个 3D 版本融入了《",
+   "collected": "2026-12-31",
+   "tkey": "b67b2a24181d",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/482.htm",
+    "pageTitle": "发售近 30 年，玩家把 1997 年初代《GTA》改成了 3D 第三人称 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:23+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "机器人送外卖上楼，骑手都发愁的 9000 户超大型小区打通配送“最后一百米”",
+   "link": "https://www.ithome.com/1/050/465.htm",
+   "published": "Thu, 31 Dec 2026 09:05:04 GMT",
+   "summary": "IT之家 12 月 31 日消息，面对占地广、楼栋分散的大型社区，快递、外卖如何更快送到居民家门口？据央视新闻今日报道，在四川成都， 一批配送机器人开始接手社区配送的“最后一百米” ，让末端配送更高效。 在成都市温江区的一个小区里，多台智能配送机器人正穿梭于楼栋之间。依靠自主导航、智能避障，以及与电梯、门禁系统联动，机器人可自主完成从小区入口到居民家门口的配送。 这个小区共有 50 栋住宅楼、约 9000 户住户，每天有近 1000 单外卖需要配送。由于楼栋分布分散，外卖骑手、快递员在找楼栋、等待电梯等环节往往要消耗大量时间。 外卖骑手朱正春：42 栋走到 17 栋，甚至 5 栋， 来回差不多半小时 ，单子多，根本送不过来。 为解决这一难题，今年 9 月开始，小区物业引入智能配送机器人。过去由骑手全程完成的配送",
+   "collected": "2026-12-31",
+   "tkey": "8fbc9577088d",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/465.htm",
+    "pageTitle": "机器人送外卖上楼，骑手都发愁的 9000 户超大型小区打通配送“最后一百米” - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:23+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "“我爸刷 AI 短剧刷魔怔了”：父亲把亲女儿当“心机女”、把女婿当“抢房贼”",
+   "link": "https://www.ithome.com/1/050/412.htm",
+   "published": "Thu, 31 Dec 2026 08:40:58 GMT",
+   "summary": "IT之家 12 月 31 日消息，广州日报本月报道，AI 短剧正越来越多地占据部分老年人的日常生活。有人每天观看四五个小时，有人刷到凌晨一两点。 还有人把剧中的婆媳矛盾、家产争夺和“逆袭”情节带入现实，与家人产生隔阂。 案例一：68 岁阿姨每天花四五个小时刷短剧 68 岁的徐姨几年前从北方来到南方，帮忙照看孙辈。随着孙辈长大，电视被占用，她转向手机，看短剧的时间从每天一两个小时增至四五个小时。 她曾向儿子展示一条 AI 短剧的宣传视频，暗示“婆婆被儿媳欺负”。儿子解释这是 AI 生成的，她却半信半疑。 案例二：父亲把女儿当成剧中的“心机女”，女婿是图谋房车的“假想敌” 博主张静（化名）的父亲退休后开始看短剧，至今约一年。前半年看的是真人短剧，后半年转向 AI 短剧。 渐渐地，他分不清剧情和生活。在他眼里，女儿成",
+   "collected": "2026-12-31",
+   "tkey": "77a3ff957886",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/412.htm",
+    "pageTitle": "“我爸刷 AI 短剧刷魔怔了”：父亲把亲女儿当“心机女”、把女婿当“抢房贼” - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:23+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "禾赛：激光雷达累计交付破 500 万台刷新行业纪录，每 8 秒下线一台",
+   "link": "https://www.ithome.com/1/050/409.htm",
+   "published": "Thu, 31 Dec 2026 08:40:03 GMT",
+   "summary": "IT之家 12 月 31 日消息，禾赛科技今日宣布，公司第 500 万台激光雷达正式量产下线并交付客户。 禾赛成为全球首个累计交付突破 500 万台的激光雷达企业 ，再次刷新行业纪录。 据介绍，禾赛科技自建高自动化产线核心工序自动化率达 100%， 每 8 秒下线一台激光雷达 ，禾赛激光雷达交付量已连续 9 年实现翻倍式增长。 IT之家获悉，目前禾赛已获来自 45 家主机厂超过 190 个车型的量产定点；ETX 超千线激光雷达已获 7 家车企量产定点，合计订单量超 100 万台。 相关阅读： 《 禾赛科技 2026 财年第三季度归母净利润 8079 万元，同比增长 13.7% 》",
+   "collected": "2026-12-31",
+   "tkey": "8ea8545badf2",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/409.htm",
+    "pageTitle": "禾赛：激光雷达累计交付破 500 万台刷新行业纪录，每 8 秒下线一台 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:23+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "《金融时报》：2027 年将成 AI 硬件之年，苹果、OpenAI 等竞逐智能手机替代赛道",
+   "link": "https://www.ithome.com/1/050/405.htm",
+   "published": "Thu, 31 Dec 2026 08:38:14 GMT",
+   "summary": "IT之家 12 月 31 日消息，英国《金融时报》今日发文称，2027 年全球市场将迎来一大批搭载 AI 技术的新设备，各大厂商希望借此让虚拟助手走出智能手机，融入人们日常生活的更多场景。 AI 硬件有望成为明年 1 月在美国拉斯维加斯举行的 CES 国际消费电子展的一大看点。备受期待的苹果智能眼镜和 OpenAI 首款消费电子设备预计也将在明年陆续亮相。 过去 20 年里，智能手机不断整合相机、音乐播放器、GPS 导航仪、游戏机乃至电视等独立设备的功能。如今，随着 iPhone 即将迈入第三个十年，智能手机市场趋于饱和，这一趋势正在发生逆转。 AI 技术为有意挑战苹果和谷歌移动市场主导地位的企业提供了新的机会。 Nothing 创始人兼 CEO 裴宇（Carl Pei）认为，硬件行业正在迎来复兴。几年前，业界",
+   "collected": "2026-12-31",
+   "tkey": "6514794c2116",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/405.htm",
+    "pageTitle": "《金融时报》：2027 年将成 AI 硬件之年，苹果、OpenAI 等竞逐智能手机替代赛道 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:24+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "品牌 Logo 暗藏玄机：苹果 iPhone 窃密软件 P7 新变种曝光，可窃取密码与微信消息",
+   "link": "https://www.ithome.com/1/050/404.htm",
+   "published": "Thu, 31 Dec 2026 08:36:27 GMT",
+   "summary": "IT之家 12 月 31 日消息，网络安全机构 iVerify 于当地时间 12 月 29 日发布报告，披露了一种名为 P7 的 iPhone 窃密软件。 该软件利用图像隐写技术，将命令与控制（C2）服务器地址藏在耐克、Facebook、Telegram 等品牌 Logo 的图片像素中，以逃避安全检测。 iVerify 根据 12 月下旬监测到的网络流量估算，相关攻击活动已波及全球 90 多个国家和地区的数千台 iPhone，涉及越南、墨西哥、菲律宾、埃及、法国、德国等地。 与将服务器地址直接写入代码的早期版本不同，新版 P7 可从公共云存储下载图片并读取其中隐藏的信息，攻击者无需更新恶意软件本身即可更换服务器，增加了安全封堵的难度。 研究人员发现，这些图片存放在亚马逊 AWS、阿里云、腾讯云的 25 个云存储",
+   "collected": "2026-12-31",
+   "tkey": "6cb80143e734",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/404.htm",
+    "pageTitle": "品牌 Logo 暗藏玄机：苹果 iPhone 窃密软件 P7 新变种曝光，可窃取密码与微信消息 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:23+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "Anthropic CEO 阿莫迪：2027 年将把安全放在首位，哪怕牺牲 AI 模型研发速度",
+   "link": "https://www.ithome.com/1/050/401.htm",
+   "published": "Thu, 31 Dec 2026 08:23:21 GMT",
+   "summary": "IT之家 12 月 31 日消息，Anthropic 联合创始人兼 CEO 达里奥・阿莫迪（Dario Amodei）于美国东部时间 12 月 30 日 18:32（北京时间 12 月 31 日 7:32）在 X 平台发文，宣布将安全列为公司新一年的首要任务，即使这意味着放缓 AI 模型的研发进度。 阿莫迪透露，过去几个月里，Anthropic 已将部分最优秀的模型能力研发人员调往安全部门，并已取得显著进展。公司计划于明年 1 月进一步加大对安全工作的投入。 他还证实， Anthropic 成功抵御了本周发生的网络攻击，但他坦言，其中也存在相当大的运气成分。 此次表态源于阿莫迪对美国作家凯尔西・派珀（Kelsey Piper）一则帖文的回应。后者认为，以目前 AI 企业的安全防护水平，开发更强大的 AI 几乎无",
+   "collected": "2026-12-31",
+   "tkey": "b20fde8235e1",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/401.htm",
+    "pageTitle": "Anthropic CEO 阿莫迪：2027 年将把安全放在首位，哪怕牺牲 AI 模型研发速度 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2026-12-31T12:46:24+00:00"
+   }
   }
  ],
  "sources": {
-  "Wired": {
-   "ok": 0
-  },
-  "The Verge · AI": {
-   "ok": 0
-  },
   "TechCrunch": {
    "ok": 0
   },
-  "Product Hunt": {
+  "Wired": {
    "ok": 0
   },
-  "DEV Community": {
-   "ok": 8
-  },
-  "ReadWrite": {
-   "ok": 0
-  },
-  "OpenAI News": {
+  "Ars Technica": {
    "ok": 0
   },
   "Sifted": {
    "ok": 0
   },
-  "Techmeme": {
-   "ok": 1
+  "The Verge · AI": {
+   "ok": 0
   },
-  "Ars Technica": {
+  "ReadWrite": {
+   "ok": 0
+  },
+  "Product Hunt": {
+   "ok": 0
+  },
+  "OpenAI News": {
+   "ok": 0
+  },
+  "DEV Community": {
+   "ok": 9
+  },
+  "Techmeme": {
+   "ok": 4
+  },
+  "Hacker News · Revenue": {
+   "ok": 0
+  },
+  "Hacker News · Freelance": {
+   "ok": 0
+  },
+  "Hacker News · Agent": {
    "ok": 0
   },
   "Hacker News · Startup": {
-   "ok": 0
-  },
-  "Hacker News · Revenue": {
    "ok": 0
   },
   "Hacker News · Show HN": {
    "ok": 0
   },
   "Hacker News · Claude": {
-   "ok": 2
-  },
-  "量子位": {
-   "ok": 1
-  },
-  "36氪": {
-   "ok": 4
-  },
-  "Hacker News · Agent": {
-   "ok": 1
-  },
-  "Hacker News · Freelance": {
    "ok": 0
   },
   "InfoQ 中国": {
    "ok": 1
   },
-  "IT之家": {
-   "ok": 27
+  "量子位": {
+   "ok": 0
   },
   "少数派": {
-   "ok": 1
-  },
-  "Solidot": {
    "ok": 0
   },
   "爱范儿": {
-   "ok": 1
+   "ok": 0
   },
   "雷锋网": {
    "ok": 0,
    "err": "HTTP Error 403: Forbidden"
   },
+  "36氪": {
+   "ok": 6
+  },
+  "Solidot": {
+   "ok": 0
+  },
   "OSCHINA": {
    "ok": 6
+  },
+  "IT之家": {
+   "ok": 19
   }
  },
  "errors": [

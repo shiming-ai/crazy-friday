@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>独立开发者可借摩尔线程新套件接单做本地模型迁移适配 · AI营情报</title>
+<meta name="description" content="不必先买显卡，用客户现有设备测试模型能否迁移。">
+<link rel="canonical" href="https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-09.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crazy Friday · AI营">
+<meta property="og:title" content="独立开发者可借摩尔线程新套件接单做本地模型迁移适配">
+<meta property="og:description" content="不必先买显卡，用客户现有设备测试模型能否迁移。">
+<meta property="og:url" content="https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-09.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../friday.svg">
+<link rel="alternate" type="application/rss+xml" title="AI营每日情报" href="../feed.xml">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8bf3c1;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
+.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em}
+.top .brand img{width:26px;height:24px}
+.top .back{font-size:13px;color:#a8c4b9;padding:8px 0}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:#84a89b;font-size:12.5px;letter-spacing:.02em}
+.crumb b{color:#8bf3c1;font-weight:600}
+h1{font-size:clamp(25px,4.4vw,36px);line-height:1.24;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:17px;line-height:1.65;color:#cfe0d8;margin:0 0 6px}
+.source{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;font-size:13px;color:#8bf3c1;word-break:break-all}
+.sec{margin-top:22px;padding-top:18px;border-top:1px solid #182520}
+.sec h2{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#79d7ae;margin:0 0 7px}
+.sec p{margin:0;font-size:16px;line-height:1.78;color:#d3e0d9}
+.sec.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sec.two>div+div{padding-left:18px;border-left:1px solid #182520}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.clean li{font-size:15.5px;line-height:1.65;color:#d3e0d9}
+ul.tools li b{color:#fff;font-weight:650}
+ul.tools code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8fd8b8;background:#0b1310;border:1px solid #1d2f28;padding:2px 6px;border-radius:6px;margin:0 4px;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid #22362e;border-radius:999px;background:#0b1310;color:#c1e3d5}
+ol.steps{margin:0;padding-left:21px}
+ol.steps li{font-size:16px;line-height:1.75;color:#d3e0d9;margin:6px 0;padding-left:3px}
+ol.steps li::marker{color:#7fd9b0;font-weight:700}
+.score{margin-top:24px;padding:14px 16px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;color:#93aba1;font-size:12.5px;line-height:1.65}
+.score b{color:#8bf3c1}
+.pager{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;min-width:0;display:block;padding:13px 15px;border:1px solid #1f302a;border-radius:14px;background:#0b1210;color:#d7e7df;font-size:13.5px;line-height:1.5}
+.pager a small{display:block;color:#7f9a8f;font-size:11.5px;margin-bottom:3px;letter-spacing:.04em}
+.pager a:hover{border-color:#356453;text-decoration:none}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;padding:18px;border:1px solid #1f3a30;border-radius:16px;background:linear-gradient(140deg,#0e1a16,#0a100e)}
+.cta b{display:block;font-size:16px;color:#f2faf6}
+.cta span{font-size:13px;color:#9bb5aa}
+.cta a{flex:none;padding:11px 15px;border-radius:11px;background:#8bf0be;color:#06130d;font-weight:700;font-size:14px}
+.cta a:hover{text-decoration:none;background:#a6ffd2}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:640px){
+  main{padding:20px 15px 44px}
+  .lead{font-size:16px}
+  .sec p,ol.steps li{font-size:15.5px}
+  .sec.two{grid-template-columns:1fr;gap:14px}
+  .sec.two>div+div{padding-left:0;border-left:0;border-top:1px solid #182520;padding-top:14px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "独立开发者可借摩尔线程新套件接单做本地模型迁移适配", "description": "不必先买显卡，用客户现有设备测试模型能否迁移。", "datePublished": "2026-12-31T20:49:18+08:00", "dateModified": "2026-12-31T20:49:18+08:00", "inLanguage": "zh-CN", "articleSection": "工具新品", "author": {"@type": "Organization", "name": "Crazy Friday · AI营"}, "publisher": {"@type": "Organization", "name": "Crazy Friday"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-09.html"}, "isPartOf": {"@type": "WebSite", "name": "Crazy Friday · AI营", "url": "https://shiming-ai.github.io/crazy-friday/"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><img src="../friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="../index.html?date=2026-12-31&amp;slot=pm#studio26">← 回到 AI 营情报</a>
+</header>
+<main>
+<article>
+  <div class="crumb"><span>12.31 晚报 19:30</span><span>·</span><b>工具新品</b><span>·</span><span>AI营评分 8.7</span></div>
+  <h1>独立开发者可借摩尔线程新套件接单做本地模型迁移适配</h1>
+  <p class="lead">不必先买显卡，用客户现有设备测试模型能否迁移。</p>
+  <div class="sec"><h2>发生了什么</h2><p>2026 年 12 月 29 日，摩尔线程在 MUSA 开发者大会上正式发布 MUSA 6 全栈软硬件一体化解决方案。据 IT之家报道，该套件支持 Windows 和 WSL，可连通 Windows、Linux、Android 等生态系统组合，并支持 Triton、TileLang 等算子开发工具。</p><a class="source" href="https://www.ithome.com/1/048/967.htm" target="_blank" rel="noopener noreferrer">IT之家 · Tue, 29 Dec 2026 · 查看原始来源 ↗</a></div>
+  <div class="sec"><h2>信息差与商业价值</h2><p>计算套件支持某个操作系统，不等于客户现有的模型、依赖和算子都能直接运行。个人开发者可以把迁移过程拆成兼容性检查、样例推理、问题定位和环境交付，先卖小额验证，再根据实际工作量报价迁移，避免一开始就承担完整项目风险。</p></div>
+  <div class="sec"><h2>目标客户与真实需求</h2><p>优先接触已有摩尔线程设备、准备在 Windows 环境部署本地模型的软件工作室和企业技术负责人。他们需要在投入开发人力前确认现有项目能否运行、哪些依赖需要替换，以及迁移是否值得继续。</p></div>
+  <div class="sec"><h2>工具与入口</h2><ul class="clean tools"><li><b>摩尔线程 MUSA 6</b> <code>搜索：摩尔线程 MUSA 6 开发者大会 2026</code> — 核对计算套件的获取方式、支持环境和客户设备适用范围。</li><li><b>WSL</b> <code>搜索：Windows WSL</code> — 在客户授权的 Windows 设备上准备独立测试环境，记录环境配置。</li><li><b>Triton / TileLang</b> <code>搜索：MUSA 6 Triton TileLang</code> — 核对客户项目使用的自定义算子及其适配条件，列出待验证项。</li></ul></div>
+  <div class="sec two"><div><h2>启动成本</h2><p>前期需求访谈和制作检查表可按新增现金支出 0 元启动；实测使用客户授权提供的设备，不自行采购显卡。套件获取条件及其他费用需另行核实。</p></div><div><h2>上手时间</h2><p>预计 2 小时完成检查表和服务样稿；实际适配周期在取得测试环境后评估。 · 专业</p></div></div>
+  <div class="sec"><h2>可测试的收费方式</h2><p>建议试报 499 元/项目，检查 1 个模型的运行环境与依赖，交付兼容性清单、测试记录和迁移建议；验证可行后，另报 2999 元起，交付可复现的部署脚本及操作文档。以上为试报价，不是已成交价格。</p></div>
+  <div class="sec"><h2>获客渠道</h2><ul class="chips"><li>OSCHINA：搜索「摩尔线程」「MUSA」「国产 GPU 适配」，向公开讨论模型迁移问题的开发者提供检查表样稿。</li><li>DEV Community：搜索「MUSA」「WSL」「Triton」，发布 Windows 本地推理迁移检查流程，征集有实际设备的试用客户。</li><li>微信公众号：搜索「摩尔线程 本地大模型部署」，通过相关技术服务商公开的商务联系方式洽谈适配分包。</li></ul></div>
+  <div class="sec"><h2>今天就能做</h2><ol class="steps"><li>整理一张迁移需求表，30 分钟内列出显卡型号、操作系统、模型、框架版本、依赖和预期输出。</li><li>核对 MUSA 6 的公开获取条件与支持范围，将尚未确认的项目标为待实测，不提前承诺兼容。</li><li>制作一份样例交付报告，区分环境可安装、模型可加载、推理可完成、输出符合预期等验收状态。</li><li>联系有摩尔线程设备的潜在客户，索取脱敏项目说明和最小推理样例，提出付费兼容性检查。</li><li>取得授权后在客户测试环境运行样例，记录实际结果和阻塞项，再决定是否承接完整迁移。</li></ol></div>
+  <div class="sec"><h2>风险与验证</h2><p>风险是新品发布不代表套件已可获取，也不代表所有设备、模型及第三方依赖均兼容。最小验证方法：今天先确认套件下载及设备支持条件，再找 1 位已有设备的客户运行最小推理样例；未跑通前只出售诊断服务，不承诺迁移成功或性能提升。</p></div>
+  <div class="sec"><h2>关键数据</h2><p>MUSA 6 宣称是国内首个支持 Windows 和 WSL 的 GPU 计算套件，支持跨框架虚拟指令集 MTX，以及 Triton、TileLang 等算子开发工具。</p></div>
+  <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
+  <div class="pager"><a href="2026-12-31-pm-10.html"><small>← 上一条</small>小团队可为具身智能集成商制作物流分拣场景验收数据包</a><a href="2026-12-31-pm-08.html"><small>下一条 →</small>小型技术团队围绕国产具身智能平台承接端侧部署评估</a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../subscribe.html?from=item&amp;ref=2026-12-31-pm-09">开通年度订阅 ¥299/年 →</a></div>
+</article>
+<footer>
+  <span>© Crazy Friday · AI 营每日商业情报</span>
+  <a href="../index.html?from=item&amp;ref=2026-12-31-pm-09#contact43">联系时铭 →</a>
+</footer>
+</main>
+</body>
+</html>

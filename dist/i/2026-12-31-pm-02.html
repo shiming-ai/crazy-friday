@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>技术顾问借鉴开源项目规则为软件团队定制智能编程规范 · AI营情报</title>
+<meta name="description" content="把团队开发规范写成智能体能读取的项目规则文件。">
+<link rel="canonical" href="https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-02.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crazy Friday · AI营">
+<meta property="og:title" content="技术顾问借鉴开源项目规则为软件团队定制智能编程规范">
+<meta property="og:description" content="把团队开发规范写成智能体能读取的项目规则文件。">
+<meta property="og:url" content="https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-02.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../friday.svg">
+<link rel="alternate" type="application/rss+xml" title="AI营每日情报" href="../feed.xml">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8bf3c1;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
+.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em}
+.top .brand img{width:26px;height:24px}
+.top .back{font-size:13px;color:#a8c4b9;padding:8px 0}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:#84a89b;font-size:12.5px;letter-spacing:.02em}
+.crumb b{color:#8bf3c1;font-weight:600}
+h1{font-size:clamp(25px,4.4vw,36px);line-height:1.24;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:17px;line-height:1.65;color:#cfe0d8;margin:0 0 6px}
+.source{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;font-size:13px;color:#8bf3c1;word-break:break-all}
+.sec{margin-top:22px;padding-top:18px;border-top:1px solid #182520}
+.sec h2{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#79d7ae;margin:0 0 7px}
+.sec p{margin:0;font-size:16px;line-height:1.78;color:#d3e0d9}
+.sec.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sec.two>div+div{padding-left:18px;border-left:1px solid #182520}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.clean li{font-size:15.5px;line-height:1.65;color:#d3e0d9}
+ul.tools li b{color:#fff;font-weight:650}
+ul.tools code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8fd8b8;background:#0b1310;border:1px solid #1d2f28;padding:2px 6px;border-radius:6px;margin:0 4px;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid #22362e;border-radius:999px;background:#0b1310;color:#c1e3d5}
+ol.steps{margin:0;padding-left:21px}
+ol.steps li{font-size:16px;line-height:1.75;color:#d3e0d9;margin:6px 0;padding-left:3px}
+ol.steps li::marker{color:#7fd9b0;font-weight:700}
+.score{margin-top:24px;padding:14px 16px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;color:#93aba1;font-size:12.5px;line-height:1.65}
+.score b{color:#8bf3c1}
+.pager{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;min-width:0;display:block;padding:13px 15px;border:1px solid #1f302a;border-radius:14px;background:#0b1210;color:#d7e7df;font-size:13.5px;line-height:1.5}
+.pager a small{display:block;color:#7f9a8f;font-size:11.5px;margin-bottom:3px;letter-spacing:.04em}
+.pager a:hover{border-color:#356453;text-decoration:none}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;padding:18px;border:1px solid #1f3a30;border-radius:16px;background:linear-gradient(140deg,#0e1a16,#0a100e)}
+.cta b{display:block;font-size:16px;color:#f2faf6}
+.cta span{font-size:13px;color:#9bb5aa}
+.cta a{flex:none;padding:11px 15px;border-radius:11px;background:#8bf0be;color:#06130d;font-weight:700;font-size:14px}
+.cta a:hover{text-decoration:none;background:#a6ffd2}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:640px){
+  main{padding:20px 15px 44px}
+  .lead{font-size:16px}
+  .sec p,ol.steps li{font-size:15.5px}
+  .sec.two{grid-template-columns:1fr;gap:14px}
+  .sec.two>div+div{padding-left:0;border-left:0;border-top:1px solid #182520;padding-top:14px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "技术顾问借鉴开源项目规则为软件团队定制智能编程规范", "description": "把团队开发规范写成智能体能读取的项目规则文件。", "datePublished": "2026-12-31T20:49:18+08:00", "dateModified": "2026-12-31T20:49:18+08:00", "inLanguage": "zh-CN", "articleSection": "玩法拆解", "author": {"@type": "Organization", "name": "Crazy Friday · AI营"}, "publisher": {"@type": "Organization", "name": "Crazy Friday"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-02.html"}, "isPartOf": {"@type": "WebSite", "name": "Crazy Friday · AI营", "url": "https://shiming-ai.github.io/crazy-friday/"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><img src="../friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="../index.html?date=2026-12-31&amp;slot=pm#studio26">← 回到 AI 营情报</a>
+</header>
+<main>
+<article>
+  <div class="crumb"><span>12.31 晚报 19:30</span><span>·</span><b>玩法拆解</b><span>·</span><span>AI营评分 9.0</span></div>
+  <h1>技术顾问借鉴开源项目规则为软件团队定制智能编程规范</h1>
+  <p class="lead">把团队开发规范写成智能体能读取的项目规则文件。</p>
+  <div class="sec"><h2>发生了什么</h2><p>12月29日，OSCHINA发布JeeSite V5.20.1更新信息。新版本新增面向AI开发环境的AGENTS.md前后端辅助开发规则，并优化智能体切换模型时的关联数据处理，将部分重复权限校验统一到服务层。</p><a class="source" href="https://www.oschina.net/news/504601" target="_blank" rel="noopener noreferrer">OSCHINA · Tue, 29 Dec 2026 · 查看原始来源 ↗</a></div>
+  <div class="sec"><h2>信息差与商业价值</h2><p>引入AI编程工具之后，团队仍需要明确项目目录、接口约定和修改边界。JeeSite此次更新提供了一个具体切入点：将原本依赖口头传达的开发规范整理成项目级规则文件，按代码仓库提供规则编写与效果验收服务。</p></div>
+  <div class="sec"><h2>目标客户与真实需求</h2><p>已经使用AI辅助编程的软件外包团队、企业内部研发组和技术负责人。他们需要减少生成代码与现有项目约定不一致造成的返工，并降低新成员理解项目规范的成本。</p></div>
+  <div class="sec"><h2>工具与入口</h2><ul class="clean tools"><li><b>JeeSite</b> <code>OSCHINA搜索：JeeSite V5.20.1</code> — 查阅此次更新涉及的前后端辅助开发规则，作为项目规范整理的参考。</li><li><b>AGENTS.md</b> <code>GitHub搜索：AGENTS.md</code> — 承载项目结构、编码约定、修改范围和提交前检查要求。</li></ul></div>
+  <div class="sec two"><div><h2>启动成本</h2><p>预计0元起，使用现有编辑器和客户已有的AI开发环境；新增模型调用费用另计。</p></div><div><h2>上手时间</h2><p>预计3小时完成首份规则样稿 · 进阶</p></div></div>
+  <div class="sec"><h2>可测试的收费方式</h2><p>测试报价：699元/代码仓库，交付前后端开发规则文件、项目约定清单及3个真实开发任务的对照验收记录。</p></div>
+  <div class="sec"><h2>获客渠道</h2><ul class="chips"><li>OSCHINA：搜索JeeSite、AI辅助开发相关讨论，发布项目规则文件的脱敏示例。</li><li>GitHub：搜索AGENTS.md和企业管理系统相关公开项目，通过允许交流的讨论区分享规则模板，邀请维护者试用。</li></ul></div>
+  <div class="sec"><h2>今天就能做</h2><ol class="steps"><li>列出一份项目规范问卷，用20分钟覆盖目录结构、命名方式、接口格式和禁止修改范围。</li><li>查阅JeeSite此次更新及可获取的规则内容，整理前端与后端规则的分类框架。</li><li>选择自有或获授权的代码仓库，编写首版AGENTS.md，明确每条规则的适用范围。</li><li>使用相同开发任务分别测试有无规则文件的输出，记录违反项目约定的位置。</li><li>制作脱敏对照样稿，向技术负责人提供按仓库收费的试单方案。</li></ol></div>
+  <div class="sec"><h2>风险与验证</h2><p>风险：不同AI开发环境对规则文件的读取方式可能不同，写入规则也不代表模型必然遵守。最小验证方法：先确认客户工具能否读取文件，再用3个相同任务对照测试；没有可观察改善就不扩大交付范围。</p></div>
+  <div class="sec"><h2>关键数据</h2><p>JeeSite V5.20.1新增AGENTS.md前后端辅助开发规则；切换模型时仅更新模型字段，不牵动工具、MCP、向量库等关联表。</p></div>
+  <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
+  <div class="pager"><a href="2026-12-31-pm-03.html"><small>← 上一条</small>内容工作室用开源编辑器为知识博主打包可迁移的图文资料</a><a href="2026-12-31-pm-01.html"><small>下一条 →</small>独立开发者用开源业务框架为小企业定制订单管理系统</a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../subscribe.html?from=item&amp;ref=2026-12-31-pm-02">开通年度订阅 ¥299/年 →</a></div>
+</article>
+<footer>
+  <span>© Crazy Friday · AI 营每日商业情报</span>
+  <a href="../index.html?from=item&amp;ref=2026-12-31-pm-02#contact43">联系时铭 →</a>
+</footer>
+</main>
+</body>
+</html>

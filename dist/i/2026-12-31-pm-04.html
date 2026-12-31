@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>云运维工程师用现成模块为智能应用团队搭建自动构建流水线 · AI营情报</title>
+<meta name="description" content="复用公开模块，把云端构建配置做成按仓库交付的服务。">
+<link rel="canonical" href="https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-04.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crazy Friday · AI营">
+<meta property="og:title" content="云运维工程师用现成模块为智能应用团队搭建自动构建流水线">
+<meta property="og:description" content="复用公开模块，把云端构建配置做成按仓库交付的服务。">
+<meta property="og:url" content="https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-04.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../friday.svg">
+<link rel="alternate" type="application/rss+xml" title="AI营每日情报" href="../feed.xml">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8bf3c1;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
+.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em}
+.top .brand img{width:26px;height:24px}
+.top .back{font-size:13px;color:#a8c4b9;padding:8px 0}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:#84a89b;font-size:12.5px;letter-spacing:.02em}
+.crumb b{color:#8bf3c1;font-weight:600}
+h1{font-size:clamp(25px,4.4vw,36px);line-height:1.24;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:17px;line-height:1.65;color:#cfe0d8;margin:0 0 6px}
+.source{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;font-size:13px;color:#8bf3c1;word-break:break-all}
+.sec{margin-top:22px;padding-top:18px;border-top:1px solid #182520}
+.sec h2{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#79d7ae;margin:0 0 7px}
+.sec p{margin:0;font-size:16px;line-height:1.78;color:#d3e0d9}
+.sec.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sec.two>div+div{padding-left:18px;border-left:1px solid #182520}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.clean li{font-size:15.5px;line-height:1.65;color:#d3e0d9}
+ul.tools li b{color:#fff;font-weight:650}
+ul.tools code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8fd8b8;background:#0b1310;border:1px solid #1d2f28;padding:2px 6px;border-radius:6px;margin:0 4px;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid #22362e;border-radius:999px;background:#0b1310;color:#c1e3d5}
+ol.steps{margin:0;padding-left:21px}
+ol.steps li{font-size:16px;line-height:1.75;color:#d3e0d9;margin:6px 0;padding-left:3px}
+ol.steps li::marker{color:#7fd9b0;font-weight:700}
+.score{margin-top:24px;padding:14px 16px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;color:#93aba1;font-size:12.5px;line-height:1.65}
+.score b{color:#8bf3c1}
+.pager{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;min-width:0;display:block;padding:13px 15px;border:1px solid #1f302a;border-radius:14px;background:#0b1210;color:#d7e7df;font-size:13.5px;line-height:1.5}
+.pager a small{display:block;color:#7f9a8f;font-size:11.5px;margin-bottom:3px;letter-spacing:.04em}
+.pager a:hover{border-color:#356453;text-decoration:none}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;padding:18px;border:1px solid #1f3a30;border-radius:16px;background:linear-gradient(140deg,#0e1a16,#0a100e)}
+.cta b{display:block;font-size:16px;color:#f2faf6}
+.cta span{font-size:13px;color:#9bb5aa}
+.cta a{flex:none;padding:11px 15px;border-radius:11px;background:#8bf0be;color:#06130d;font-weight:700;font-size:14px}
+.cta a:hover{text-decoration:none;background:#a6ffd2}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:640px){
+  main{padding:20px 15px 44px}
+  .lead{font-size:16px}
+  .sec p,ol.steps li{font-size:15.5px}
+  .sec.two{grid-template-columns:1fr;gap:14px}
+  .sec.two>div+div{padding-left:0;border-left:0;border-top:1px solid #182520;padding-top:14px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "云运维工程师用现成模块为智能应用团队搭建自动构建流水线", "description": "复用公开模块，把云端构建配置做成按仓库交付的服务。", "datePublished": "2026-12-31T20:49:18+08:00", "dateModified": "2026-12-31T20:49:18+08:00", "inLanguage": "zh-CN", "articleSection": "玩法拆解", "author": {"@type": "Organization", "name": "Crazy Friday · AI营"}, "publisher": {"@type": "Organization", "name": "Crazy Friday"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-04.html"}, "isPartOf": {"@type": "WebSite", "name": "Crazy Friday · AI营", "url": "https://shiming-ai.github.io/crazy-friday/"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><img src="../friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="../index.html?date=2026-12-31&amp;slot=pm#studio26">← 回到 AI 营情报</a>
+</header>
+<main>
+<article>
+  <div class="crumb"><span>12.31 晚报 19:30</span><span>·</span><b>玩法拆解</b><span>·</span><span>AI营评分 8.3</span></div>
+  <h1>云运维工程师用现成模块为智能应用团队搭建自动构建流水线</h1>
+  <p class="lead">复用公开模块，把云端构建配置做成按仓库交付的服务。</p>
+  <div class="sec"><h2>发生了什么</h2><p>12月28日，DEV Community发布使用Terraform在AWS CodeBuild上运行GitHub Actions的实践文章。作者提供了Terraform Registry上的模块及GitHub源码，并列出IAM角色、CodeStar连接和代码仓库映射等配置要求。</p><a class="source" href="https://dev.to/monfardinel/running-github-actions-on-aws-codebuild-with-terraform-170j" target="_blank" rel="noopener noreferrer">DEV Community · Mon, 28 Dec 2026 · 查看原始来源 ↗</a></div>
+  <div class="sec"><h2>信息差与商业价值</h2><p>公开模块已经覆盖部分基础设施配置工作，服务商可以把商业价值放在客户现有仓库的适配、构建流程验证和运维文档交付上。对需要反复构建AI应用的团队，可先从单仓库自动化试单，不必从头开发构建平台。</p></div>
+  <div class="sec"><h2>目标客户与真实需求</h2><p>已有AWS环境、使用GitHub维护AI应用的小型研发团队。希望将重复的构建工作自动化，但缺少专人维护云端构建配置，愿意为可复用、可验收的流水线和操作说明付费。</p></div>
+  <div class="sec"><h2>工具与入口</h2><ul class="clean tools"><li><b>Terraform Registry</b> <code>Terraform Registry搜索：monfardineL/gha-codebuild-runners/aws</code> — 查阅模块输入要求和使用说明，准备可复用的基础设施配置。</li><li><b>GitHub Actions</b> <code>GitHub搜索：GitHub Actions</code> — 定义客户代码仓库的自动构建工作流和验收任务。</li><li><b>AWS CodeBuild</b> <code>AWS控制台搜索：CodeBuild</code> — 在客户授权的云环境中运行构建任务并核对执行结果。</li><li><b>CodeStar</b> <code>AWS控制台搜索：CodeStar</code> — 由客户管理员确认并授权代码仓库连接。</li></ul></div>
+  <div class="sec two"><div><h2>启动成本</h2><p>预计0元完成配置样稿；实际云端构建按客户AWS账单计费，试运行前由客户确认预算。</p></div><div><h2>上手时间</h2><p>预计1天完成单仓库试点 · 专业</p></div></div>
+  <div class="sec"><h2>可测试的收费方式</h2><p>测试报价：1499元/仓库，交付Terraform配置、自动构建工作流、成功构建记录及操作说明；云资源费用由客户承担。</p></div>
+  <div class="sec"><h2>获客渠道</h2><ul class="chips"><li>DEV Community：搜索GitHub Actions、AWS CodeBuild、Terraform相关讨论，发布单仓库构建流程示例。</li><li>GitHub：搜索AI应用与GitHub Actions相关公开项目，在允许服务交流的讨论区展示构建自动化交付清单。</li></ul></div>
+  <div class="sec"><h2>今天就能做</h2><ol class="steps"><li>阅读文章和模块说明，用30分钟整理运行条件、客户需提供的信息与验收范围。</li><li>选择自有示例仓库，编写不含客户凭据的Terraform配置样稿和基础构建任务。</li><li>核对模块源码、许可、依赖及云资源清单，向客户说明可能产生的费用。</li><li>请客户管理员在获授权的测试环境中完成连接确认，再执行单仓库构建验证。</li><li>整理构建结果、配置变更记录和停止使用说明，作为后续仓库复制部署的交付模板。</li></ol></div>
+  <div class="sec"><h2>风险与验证</h2><p>风险：公开模块不一定适配客户现有云环境，运行也可能产生超出预期的云费用。最小验证方法：只在获授权的测试环境中选择一个非生产仓库，先确认资源计划和预算，再运行一次构建；账户授权由客户管理员完成。</p></div>
+  <div class="sec"><h2>关键数据</h2><p>文章公开了monfardineL/gha-codebuild-runners/aws模块及源码，配置涉及IAM角色ARN、CodeStar连接和代码仓库映射。</p></div>
+  <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
+  <div class="pager"><a href="2026-12-31-pm-05.html"><small>← 上一条</small>独立开发者用人工智能重写数据组件，切入性能优化外包</a><a href="2026-12-31-pm-03.html"><small>下一条 →</small>内容工作室用开源编辑器为知识博主打包可迁移的图文资料</a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../subscribe.html?from=item&amp;ref=2026-12-31-pm-04">开通年度订阅 ¥299/年 →</a></div>
+</article>
+<footer>
+  <span>© Crazy Friday · AI 营每日商业情报</span>
+  <a href="../index.html?from=item&amp;ref=2026-12-31-pm-04#contact43">联系时铭 →</a>
+</footer>
+</main>
+</body>
+</html>

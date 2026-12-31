@@ -1,0 +1,180 @@
+{
+ "runId": "20261231T124617Z-2026-12-31-pm",
+ "date": "2026-12-31",
+ "slot": "pm",
+ "trigger": "github-actions",
+ "startedAt": "2026-12-31T12:46:17+00:00",
+ "model": "gpt-6.3-astra",
+ "steps": [
+  {
+   "step": "collect",
+   "ok": true,
+   "seconds": 5.3,
+   "pool": 568,
+   "failedSources": 1
+  },
+  {
+   "step": "verify",
+   "ok": true,
+   "seconds": 33.4,
+   "reachable": 565
+  },
+  {
+   "step": "compose",
+   "ok": true,
+   "seconds": 142.7,
+   "items": 10,
+   "target": 10,
+   "shortfall": 0
+  },
+  {
+   "step": "build",
+   "ok": true,
+   "seconds": 0.1
+  },
+  {
+   "step": "proposals",
+   "ok": true,
+   "seconds": 24.7
+  },
+  {
+   "step": "acceptance",
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "step": "notify",
+   "ok": true,
+   "seconds": 0.2
+  }
+ ],
+ "status": "ok",
+ "clues": 475,
+ "items": [
+  {
+   "id": "pm-01",
+   "title": "独立开发者用开源业务框架为小企业定制订单管理系统",
+   "score": 9.1,
+   "cat": "工具新品",
+   "source": "OSCHINA",
+   "url": "https://www.oschina.net/news/504600"
+  },
+  {
+   "id": "pm-02",
+   "title": "技术顾问借鉴开源项目规则为软件团队定制智能编程规范",
+   "score": 9.0,
+   "cat": "玩法拆解",
+   "source": "OSCHINA",
+   "url": "https://www.oschina.net/news/504601"
+  },
+  {
+   "id": "pm-03",
+   "title": "内容工作室用开源编辑器为知识博主打包可迁移的图文资料",
+   "score": 8.5,
+   "cat": "工具新品",
+   "source": "OSCHINA",
+   "url": "https://www.oschina.net/news/504603"
+  },
+  {
+   "id": "pm-04",
+   "title": "云运维工程师用现成模块为智能应用团队搭建自动构建流水线",
+   "score": 8.3,
+   "cat": "玩法拆解",
+   "source": "DEV Community",
+   "url": "https://dev.to/monfardinel/running-github-actions-on-aws-codebuild-with-terraform-170j"
+  },
+  {
+   "id": "pm-05",
+   "title": "独立开发者用人工智能重写数据组件，切入性能优化外包",
+   "score": 8.7,
+   "cat": "玩法拆解",
+   "source": "Hacker News · Claude",
+   "url": "https://fclairamb.github.io/vortex-go/rust.html"
+  },
+  {
+   "id": "pm-06",
+   "title": "技术顾问把专家经验整理成训练样本，向研发团队收取交付费",
+   "score": 8.4,
+   "cat": "玩法拆解",
+   "source": "OSCHINA",
+   "url": "https://www.oschina.net/news/504607"
+  },
+  {
+   "id": "pm-07",
+   "title": "内容工作室为人工智能视频建立素材授权台账，按项目收费",
+   "score": 8.1,
+   "cat": "风险提示",
+   "source": "爱范儿",
+   "url": "https://www.ifanr.com/1705017?utm_source=rss&utm_medium=rss&utm_campaign"
+  },
+  {
+   "id": "pm-08",
+   "title": "小型技术团队围绕国产具身智能平台承接端侧部署评估",
+   "score": 7.6,
+   "cat": "工具新品",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/049/001.htm"
+  },
+  {
+   "id": "pm-09",
+   "title": "独立开发者可借摩尔线程新套件接单做本地模型迁移适配",
+   "score": 8.7,
+   "cat": "工具新品",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/048/967.htm"
+  },
+  {
+   "id": "pm-10",
+   "title": "小团队可为具身智能集成商制作物流分拣场景验收数据包",
+   "score": 8.1,
+   "cat": "需求信号",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/048/937.htm"
+  }
+ ],
+ "proposals": {
+  "ok": true,
+  "file": "data/db/proposals/2026-12-31-product-brief.md"
+ },
+ "publish": {
+  "ok": true,
+  "skipped": true
+ },
+ "acceptance": {
+  "local": [
+   {
+    "check": "archive_batch",
+    "ok": true,
+    "items": 10
+   },
+   {
+    "check": "archive_index",
+    "ok": true,
+    "count": 30
+   },
+   {
+    "check": "search_index",
+    "ok": true,
+    "indexed": 10
+   },
+   {
+    "check": "no_future_batch",
+    "ok": true,
+    "future": []
+   }
+  ],
+  "live": null,
+  "ok": true
+ },
+ "notify": {
+  "ok": true,
+  "key": "2026-12-31-pm",
+  "digest": "data/db/digest/2026-12-31-pm.md",
+  "sent": [
+   "ntfy"
+  ],
+  "failed": {}
+ },
+ "finishedAt": "2026-12-31T12:49:43+00:00",
+ "seconds": 206.3
+}

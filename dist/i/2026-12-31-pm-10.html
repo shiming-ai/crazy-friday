@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小团队可为具身智能集成商制作物流分拣场景验收数据包 · AI营情报</title>
+<meta name="description" content="不造机器人，从分拣流程拆解和异常样本整理切入。">
+<link rel="canonical" href="https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-10.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crazy Friday · AI营">
+<meta property="og:title" content="小团队可为具身智能集成商制作物流分拣场景验收数据包">
+<meta property="og:description" content="不造机器人，从分拣流程拆解和异常样本整理切入。">
+<meta property="og:url" content="https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-10.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../friday.svg">
+<link rel="alternate" type="application/rss+xml" title="AI营每日情报" href="../feed.xml">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8bf3c1;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
+.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em}
+.top .brand img{width:26px;height:24px}
+.top .back{font-size:13px;color:#a8c4b9;padding:8px 0}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:#84a89b;font-size:12.5px;letter-spacing:.02em}
+.crumb b{color:#8bf3c1;font-weight:600}
+h1{font-size:clamp(25px,4.4vw,36px);line-height:1.24;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:17px;line-height:1.65;color:#cfe0d8;margin:0 0 6px}
+.source{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;font-size:13px;color:#8bf3c1;word-break:break-all}
+.sec{margin-top:22px;padding-top:18px;border-top:1px solid #182520}
+.sec h2{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#79d7ae;margin:0 0 7px}
+.sec p{margin:0;font-size:16px;line-height:1.78;color:#d3e0d9}
+.sec.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sec.two>div+div{padding-left:18px;border-left:1px solid #182520}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.clean li{font-size:15.5px;line-height:1.65;color:#d3e0d9}
+ul.tools li b{color:#fff;font-weight:650}
+ul.tools code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8fd8b8;background:#0b1310;border:1px solid #1d2f28;padding:2px 6px;border-radius:6px;margin:0 4px;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid #22362e;border-radius:999px;background:#0b1310;color:#c1e3d5}
+ol.steps{margin:0;padding-left:21px}
+ol.steps li{font-size:16px;line-height:1.75;color:#d3e0d9;margin:6px 0;padding-left:3px}
+ol.steps li::marker{color:#7fd9b0;font-weight:700}
+.score{margin-top:24px;padding:14px 16px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;color:#93aba1;font-size:12.5px;line-height:1.65}
+.score b{color:#8bf3c1}
+.pager{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;min-width:0;display:block;padding:13px 15px;border:1px solid #1f302a;border-radius:14px;background:#0b1210;color:#d7e7df;font-size:13.5px;line-height:1.5}
+.pager a small{display:block;color:#7f9a8f;font-size:11.5px;margin-bottom:3px;letter-spacing:.04em}
+.pager a:hover{border-color:#356453;text-decoration:none}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;padding:18px;border:1px solid #1f3a30;border-radius:16px;background:linear-gradient(140deg,#0e1a16,#0a100e)}
+.cta b{display:block;font-size:16px;color:#f2faf6}
+.cta span{font-size:13px;color:#9bb5aa}
+.cta a{flex:none;padding:11px 15px;border-radius:11px;background:#8bf0be;color:#06130d;font-weight:700;font-size:14px}
+.cta a:hover{text-decoration:none;background:#a6ffd2}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:640px){
+  main{padding:20px 15px 44px}
+  .lead{font-size:16px}
+  .sec p,ol.steps li{font-size:15.5px}
+  .sec.two{grid-template-columns:1fr;gap:14px}
+  .sec.two>div+div{padding-left:0;border-left:0;border-top:1px solid #182520;padding-top:14px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "小团队可为具身智能集成商制作物流分拣场景验收数据包", "description": "不造机器人，从分拣流程拆解和异常样本整理切入。", "datePublished": "2026-12-31T20:49:18+08:00", "dateModified": "2026-12-31T20:49:18+08:00", "inLanguage": "zh-CN", "articleSection": "需求信号", "author": {"@type": "Organization", "name": "Crazy Friday · AI营"}, "publisher": {"@type": "Organization", "name": "Crazy Friday"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-10.html"}, "isPartOf": {"@type": "WebSite", "name": "Crazy Friday · AI营", "url": "https://shiming-ai.github.io/crazy-friday/"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><img src="../friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="../index.html?date=2026-12-31&amp;slot=pm#studio26">← 回到 AI 营情报</a>
+</header>
+<main>
+<article>
+  <div class="crumb"><span>12.31 晚报 19:30</span><span>·</span><b>需求信号</b><span>·</span><span>AI营评分 8.1</span></div>
+  <h1>小团队可为具身智能集成商制作物流分拣场景验收数据包</h1>
+  <p class="lead">不造机器人，从分拣流程拆解和异常样本整理切入。</p>
+  <div class="sec"><h2>发生了什么</h2><p>2026 年 12 月 29 日，蚂蚁灵波科技宣布完成 60 亿元 A 轮融资，资金主要用于具身原生基础模型研发和商业化落地。据 IT之家报道，公司正与机器人本体厂商、行业解决方案及二次开发集成商合作，推进工业上下料、线束整理、物流包裹分拣和生活服务等场景应用。</p><a class="source" href="https://www.ithome.com/1/048/937.htm" target="_blank" rel="noopener noreferrer">IT之家 · Tue, 29 Dec 2026 · 查看原始来源 ↗</a></div>
+  <div class="sec"><h2>信息差与商业价值</h2><p>融资新闻之外，更值得关注的是报道明确列出了落地场景和二次开发集成商。个人或小团队可以尝试承接其中不依赖机器人硬件的准备工作：把业务动作拆成可观察的步骤，整理正常与异常样本，制作供项目方确认的验收清单。客户是否愿意外包这部分工作，需要单独验证。</p></div>
+  <div class="sec"><h2>目标客户与真实需求</h2><p>面向承接物流分拣机器人项目的二次开发集成商、解决方案售前负责人和项目经理。重点寻找正在准备客户演示或验收、但尚未明确分拣成功标准和异常处理边界的团队，向其销售可直接用于项目评审的场景资料。</p></div>
+  <div class="sec"><h2>工具与入口</h2><ul class="clean tools"><li><b>IT之家</b> <code>搜索：蚂蚁灵波 物流包裹分拣 二次开发集成商</code> — 提取报道公开的合作方与落地场景，建立潜在客户名单。</li><li><b>微信公众号</b> <code>搜索：蚂蚁灵波科技、德马科技、数智启航、弈人科技</code> — 核对目标企业公开的业务介绍，寻找项目合作入口，不把报道中的合作关系当作采购意向。</li><li><b>电子表格</b> <code>本地办公软件内搜索：电子表格</code> — 建立动作步骤、输入条件、异常类型、预期结果、实际结果和验收结论字段。</li></ul></div>
+  <div class="sec two"><div><h2>启动成本</h2><p>已有电脑和办公软件的情况下，制作演示模板可按新增现金支出 0 元启动；正式项目所需素材由客户授权提供，现场采集和差旅另计。</p></div><div><h2>上手时间</h2><p>预计半天完成分拣场景样稿及首轮客户触达。 · 进阶</p></div></div>
+  <div class="sec"><h2>可测试的收费方式</h2><p>建议试报 799 元/场景，交付 1 份动作流程图、20 条验收用例及异常分类表；扩展版试报 2999 元/项目，含客户授权素材整理、100 条样本索引及 1 次验收标准评审。以上是拟测试的服务套餐，不代表已有订单。</p></div>
+  <div class="sec"><h2>获客渠道</h2><ul class="chips"><li>微信公众号：搜索「德马科技」「数智启航」「弈人科技」，通过公开商务入口向解决方案或项目交付负责人发送分拣验收样表。</li><li>OSCHINA：搜索「具身智能」「机器人视觉」「物流分拣」，发布场景验收模板，寻找承担机器人二次开发的技术团队。</li><li>微信公众号：搜索「物流自动化 系统集成 包裹分拣」，筛选公开展示过相关方案的企业，向售前团队提出小范围付费试单。</li></ul></div>
+  <div class="sec"><h2>今天就能做</h2><ol class="steps"><li>选定物流包裹分拣场景，30 分钟内画出识别、抓取、移动、放置和结果确认的示例流程。</li><li>建立验收表格，把包裹遮挡、摆放偏移、抓取失败等写成待客户确认的假设场景，明确标注为演示用例。</li><li>制作一页样稿，为每条用例填写输入条件、预期动作、失败表现及人工复核项，不虚构实测结果。</li><li>筛选报道提及的集成商及同类企业，通过公开商务入口发送样稿，询问其近期项目是否需要整理验收资料。</li><li>争取取得一小批授权脱敏素材，按客户现有验收规则完成试单，确认字段和分类后再扩大交付范围。</li></ol></div>
+  <div class="sec"><h2>风险与验证</h2><p>风险是融资规模不等于外包预算，集成商也可能已有内部验收体系；未经授权的现场素材还可能涉及商业机密。最小验证方法：今天向 5 家潜在客户发送不含真实业务数据的演示表，争取 1 家确认验收字段并接受付费试单；未取得书面授权前不采集现场资料，不将演示用例作为真实训练数据出售。</p></div>
+  <div class="sec"><h2>关键数据</h2><p>蚂蚁灵波完成 60 亿元 A 轮融资，超过 20 家产业和财务投资机构参投；公开披露的应用场景包括工业上下料、线束整理、物流包裹分拣和生活服务。</p></div>
+  <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
+  <div class="pager"><a href="2026-12-31-noon-01.html"><small>← 上一条</small>个人接单者可用智能相机市场数据切入大疆配件店内容代做</a><a href="2026-12-31-pm-09.html"><small>下一条 →</small>独立开发者可借摩尔线程新套件接单做本地模型迁移适配</a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../subscribe.html?from=item&amp;ref=2026-12-31-pm-10">开通年度订阅 ¥299/年 →</a></div>
+</article>
+<footer>
+  <span>© Crazy Friday · AI 营每日商业情报</span>
+  <a href="../index.html?from=item&amp;ref=2026-12-31-pm-10#contact43">联系时铭 →</a>
+</footer>
+</main>
+</body>
+</html>
