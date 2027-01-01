@@ -1,0 +1,171 @@
+{
+ "runId": "20270101T190508Z-2027-01-02-am",
+ "date": "2027-01-02",
+ "slot": "am",
+ "trigger": "github-actions",
+ "startedAt": "2027-01-01T19:05:08+00:00",
+ "model": "gpt-6.3-astra",
+ "steps": [
+  {
+   "step": "collect",
+   "ok": true,
+   "seconds": 5.6,
+   "pool": 683,
+   "failedSources": 1
+  },
+  {
+   "step": "verify",
+   "ok": true,
+   "seconds": 3.8,
+   "reachable": 679
+  },
+  {
+   "step": "compose",
+   "ok": true,
+   "seconds": 153.4,
+   "items": 10,
+   "target": 10,
+   "shortfall": 0
+  },
+  {
+   "step": "build",
+   "ok": true,
+   "seconds": 0.1
+  },
+  {
+   "step": "acceptance",
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "step": "notify",
+   "ok": true,
+   "seconds": 0.2
+  }
+ ],
+ "status": "ok",
+ "clues": 248,
+ "items": [
+  {
+   "id": "am-01",
+   "title": "独立开发者可为海外智能体团队提供工具调用准确率测试服务",
+   "score": 9.1,
+   "cat": "工具新品",
+   "source": "DEV Community",
+   "url": "https://dev.to/mudassirworks/gemini-tool-retrieval-test-selection-before-token-savings-2620"
+  },
+  {
+   "id": "am-02",
+   "title": "独立研究员可为海外人工智能投资者制作客户集中度核查报告",
+   "score": 8.8,
+   "cat": "风险提示",
+   "source": "Techmeme",
+   "url": "https://www.techmeme.com/261230/p22#a261230p22"
+  },
+  {
+   "id": "am-03",
+   "title": "云计算顾问可为海外人工智能团队设计算力供应商替代方案",
+   "score": 8.6,
+   "cat": "产业观察",
+   "source": "The Verge · AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+  },
+  {
+   "id": "am-04",
+   "title": "出海运营团队可为家用机器人品牌搭建预订用户沟通体系",
+   "score": 8.3,
+   "cat": "需求信号",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/050/017.htm"
+  },
+  {
+   "id": "am-05",
+   "title": "独立开发者可用本地智能体为海外软件团队搭建自动化工作流",
+   "score": 9.2,
+   "cat": "工具新品",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/050/050.htm"
+  },
+  {
+   "id": "am-06",
+   "title": "独立开发者可将视频字幕批量制成场景记忆卡卖给海外教师",
+   "score": 8.9,
+   "cat": "玩法拆解",
+   "source": "DEV Community",
+   "url": "https://dev.to/lalea/turning-video-subtitles-into-scene-anchored-flashcards-without-manual-clipping-4apb"
+  },
+  {
+   "id": "am-07",
+   "title": "个人卖家可用问卷生成原创生日歌曲切入海外礼物定制市场",
+   "score": 8.4,
+   "cat": "玩法拆解",
+   "source": "DEV Community",
+   "url": "https://dev.to/jay_songletter/how-i-built-a-personalized-birthday-song-pipeline-opening-soon-22m"
+  },
+  {
+   "id": "am-08",
+   "title": "技术小团队可为海外机器人企业提供三维训练数据质检服务",
+   "score": 8.1,
+   "cat": "产业观察",
+   "source": "36氪",
+   "url": "https://36kr.com/p/4134662244574726?f=rss"
+  },
+  {
+   "id": "am-09",
+   "title": "独立开发者可为英国企业提供大模型数据驻留升级审查服务",
+   "score": 8.7,
+   "cat": "平台规则",
+   "source": "DEV Community",
+   "url": "https://dev.to/ndcodes/the-newest-claude-is-on-aws-if-your-data-stays-in-the-uk-you-want-the-older-one-4cgc"
+  },
+  {
+   "id": "am-10",
+   "title": "个人视频剪辑师可用角色锁定技术接海外双人短视频制作订单",
+   "score": 8.2,
+   "cat": "玩法拆解",
+   "source": "DEV Community",
+   "url": "https://dev.to/samebutme/role-locked-casting-windowed-lip-sync-guards-and-non-destructive-share-exports-in-ai-meme-video-2886"
+  }
+ ],
+ "publish": {
+  "ok": true,
+  "skipped": true
+ },
+ "acceptance": {
+  "local": [
+   {
+    "check": "archive_batch",
+    "ok": true,
+    "items": 10
+   },
+   {
+    "check": "archive_index",
+    "ok": true,
+    "count": 10
+   },
+   {
+    "check": "search_index",
+    "ok": true,
+    "indexed": 10
+   },
+   {
+    "check": "no_future_batch",
+    "ok": true,
+    "future": []
+   }
+  ],
+  "live": null,
+  "ok": true
+ },
+ "notify": {
+  "ok": true,
+  "key": "2027-01-02-am",
+  "digest": "data/db/digest/2027-01-02-am.md",
+  "sent": [
+   "ntfy"
+  ],
+  "failed": {}
+ },
+ "finishedAt": "2027-01-01T19:07:52+00:00",
+ "seconds": 163.2
+}
