@@ -1,0 +1,171 @@
+{
+ "runId": "20270101T065733Z-2027-01-01-noon",
+ "date": "2027-01-01",
+ "slot": "noon",
+ "trigger": "github-actions",
+ "startedAt": "2027-01-01T06:57:33+00:00",
+ "model": "gpt-6.3-astra",
+ "steps": [
+  {
+   "step": "collect",
+   "ok": true,
+   "seconds": 3.9,
+   "pool": 628,
+   "failedSources": 1
+  },
+  {
+   "step": "verify",
+   "ok": true,
+   "seconds": 8.8,
+   "reachable": 625
+  },
+  {
+   "step": "compose",
+   "ok": true,
+   "seconds": 139.9,
+   "items": 10,
+   "target": 10,
+   "shortfall": 0
+  },
+  {
+   "step": "build",
+   "ok": true,
+   "seconds": 0.1
+  },
+  {
+   "step": "acceptance",
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "step": "notify",
+   "ok": true,
+   "seconds": 0.2
+  }
+ ],
+ "status": "ok",
+ "clues": 364,
+ "items": [
+  {
+   "id": "noon-01",
+   "title": "个人创作者用五天做出百分钟动画，可转接原创品牌短片订单",
+   "score": 9.1,
+   "cat": "玩法拆解",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/049/416.htm"
+  },
+  {
+   "id": "noon-02",
+   "title": "腾讯小元开放下载，个人服务商可试接小团队会议管理配置单",
+   "score": 8.8,
+   "cat": "工具新品",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/049/362.htm"
+  },
+  {
+   "id": "noon-03",
+   "title": "瑞莎双足机器人套件开放预售，打印工作室可试接机身结构件订单",
+   "score": 8.7,
+   "cat": "需求信号",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/049/419.htm"
+  },
+  {
+   "id": "noon-04",
+   "title": "华为折叠屏上线伴随式人工智能，数码服务商可接隐私设置指导单",
+   "score": 8.2,
+   "cat": "需求信号",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/049/417.htm"
+  },
+  {
+   "id": "noon-05",
+   "title": "个人接单者可用真实咨询记录给商家做智能客服知识库",
+   "score": 9.2,
+   "cat": "玩法拆解",
+   "source": "DEV Community",
+   "url": "https://dev.to/ai_agentix/your-ai-chatbot-is-only-as-good-as-the-one-page-behind-it-57ld"
+  },
+  {
+   "id": "noon-06",
+   "title": "数码服务商可借华为旧平板升级承接小艺功能配置与教学",
+   "score": 8.7,
+   "cat": "工具新品",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/049/437.htm"
+  },
+  {
+   "id": "noon-07",
+   "title": "数码内容团队可围绕魅族智能小方块发布承接预热选题包",
+   "score": 8.5,
+   "cat": "需求信号",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/049/433.htm"
+  },
+  {
+   "id": "noon-08",
+   "title": "独立视频策划师可借字节世界模型发布承接多视角分镜设计",
+   "score": 8.1,
+   "cat": "工具新品",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/049/429.htm"
+  },
+  {
+   "id": "noon-09",
+   "title": "个人开发者可接电商智能体订单数据口径梳理与验收单",
+   "score": 8.8,
+   "cat": "需求信号",
+   "source": "DEV Community",
+   "url": "https://dev.to/aws-builders/your-ai-agent-is-guessing-aws-context-gives-it-a-map-39bc"
+  },
+  {
+   "id": "noon-10",
+   "title": "独立运营者可为国内人工智能工具团队接连接器上架包装单",
+   "score": 8.2,
+   "cat": "玩法拆解",
+   "source": "DEV Community",
+   "url": "https://dev.to/secularlabsco/your-mcp-server-works-can-anyone-tell-its-yours-g2m"
+  }
+ ],
+ "publish": {
+  "ok": true,
+  "skipped": true
+ },
+ "acceptance": {
+  "local": [
+   {
+    "check": "archive_batch",
+    "ok": true,
+    "items": 10
+   },
+   {
+    "check": "archive_index",
+    "ok": true,
+    "count": 20
+   },
+   {
+    "check": "search_index",
+    "ok": true,
+    "indexed": 10
+   },
+   {
+    "check": "no_future_batch",
+    "ok": true,
+    "future": []
+   }
+  ],
+  "live": null,
+  "ok": true
+ },
+ "notify": {
+  "ok": true,
+  "key": "2027-01-01-noon",
+  "digest": "data/db/digest/2027-01-01-noon.md",
+  "sent": [
+   "ntfy"
+  ],
+  "failed": {}
+ },
+ "finishedAt": "2027-01-01T07:00:05+00:00",
+ "seconds": 152.8
+}
