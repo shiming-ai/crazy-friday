@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>设计师用脚本批量生成可导入绘画软件的品牌专属色板 · AI营情报</title>
+<meta name="description" content="把人工智能配色方案变成客户可直接导入的设计资产。">
+<link rel="canonical" href="https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-10.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crazy Friday · AI营">
+<meta property="og:title" content="设计师用脚本批量生成可导入绘画软件的品牌专属色板">
+<meta property="og:description" content="把人工智能配色方案变成客户可直接导入的设计资产。">
+<meta property="og:url" content="https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-10.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../friday.svg">
+<link rel="alternate" type="application/rss+xml" title="AI营每日情报" href="../feed.xml">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8bf3c1;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
+.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em}
+.top .brand img{width:26px;height:24px}
+.top .back{font-size:13px;color:#a8c4b9;padding:8px 0}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:#84a89b;font-size:12.5px;letter-spacing:.02em}
+.crumb b{color:#8bf3c1;font-weight:600}
+h1{font-size:clamp(25px,4.4vw,36px);line-height:1.24;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:17px;line-height:1.65;color:#cfe0d8;margin:0 0 6px}
+.source{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;font-size:13px;color:#8bf3c1;word-break:break-all}
+.sec{margin-top:22px;padding-top:18px;border-top:1px solid #182520}
+.sec h2{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#79d7ae;margin:0 0 7px}
+.sec p{margin:0;font-size:16px;line-height:1.78;color:#d3e0d9}
+.sec.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sec.two>div+div{padding-left:18px;border-left:1px solid #182520}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.clean li{font-size:15.5px;line-height:1.65;color:#d3e0d9}
+ul.tools li b{color:#fff;font-weight:650}
+ul.tools code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8fd8b8;background:#0b1310;border:1px solid #1d2f28;padding:2px 6px;border-radius:6px;margin:0 4px;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid #22362e;border-radius:999px;background:#0b1310;color:#c1e3d5}
+ol.steps{margin:0;padding-left:21px}
+ol.steps li{font-size:16px;line-height:1.75;color:#d3e0d9;margin:6px 0;padding-left:3px}
+ol.steps li::marker{color:#7fd9b0;font-weight:700}
+.score{margin-top:24px;padding:14px 16px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;color:#93aba1;font-size:12.5px;line-height:1.65}
+.score b{color:#8bf3c1}
+.pager{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;min-width:0;display:block;padding:13px 15px;border:1px solid #1f302a;border-radius:14px;background:#0b1210;color:#d7e7df;font-size:13.5px;line-height:1.5}
+.pager a small{display:block;color:#7f9a8f;font-size:11.5px;margin-bottom:3px;letter-spacing:.04em}
+.pager a:hover{border-color:#356453;text-decoration:none}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;padding:18px;border:1px solid #1f3a30;border-radius:16px;background:linear-gradient(140deg,#0e1a16,#0a100e)}
+.cta b{display:block;font-size:16px;color:#f2faf6}
+.cta span{font-size:13px;color:#9bb5aa}
+.cta a{flex:none;padding:11px 15px;border-radius:11px;background:#8bf0be;color:#06130d;font-weight:700;font-size:14px}
+.cta a:hover{text-decoration:none;background:#a6ffd2}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:640px){
+  main{padding:20px 15px 44px}
+  .lead{font-size:16px}
+  .sec p,ol.steps li{font-size:15.5px}
+  .sec.two{grid-template-columns:1fr;gap:14px}
+  .sec.two>div+div{padding-left:0;border-left:0;border-top:1px solid #182520;padding-top:14px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "设计师用脚本批量生成可导入绘画软件的品牌专属色板", "description": "把人工智能配色方案变成客户可直接导入的设计资产。", "datePublished": "2027-01-01T21:18:34+08:00", "dateModified": "2027-01-01T21:18:34+08:00", "inLanguage": "zh-CN", "articleSection": "玩法拆解", "author": {"@type": "Organization", "name": "Crazy Friday · AI营"}, "publisher": {"@type": "Organization", "name": "Crazy Friday"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-10.html"}, "isPartOf": {"@type": "WebSite", "name": "Crazy Friday · AI营", "url": "https://shiming-ai.github.io/crazy-friday/"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><img src="../friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="../index.html?date=2027-01-01&amp;slot=pm#studio26">← 回到 AI 营情报</a>
+</header>
+<main>
+<article>
+  <div class="crumb"><span>01.01 晚报 19:30</span><span>·</span><b>玩法拆解</b><span>·</span><span>AI营评分 7.9</span></div>
+  <h1>设计师用脚本批量生成可导入绘画软件的品牌专属色板</h1>
+  <p class="lead">把人工智能配色方案变成客户可直接导入的设计资产。</p>
+  <div class="sec"><h2>发生了什么</h2><p>2026年12月30日，DEV Community 作者发表文章，介绍如何用15行 Python 编写 Procreate 色板文件。作者表示未找到公开的文件格式规范，因此参考真实文件和其他人的开源代码制作了免费的十六进制颜色值转换器，并披露了色板文件的内部结构。</p><a class="source" href="https://dev.to/hueorchard/whats-inside-a-procreate-swatches-file-and-how-to-write-one-in-15-lines-of-python-24gn" target="_blank" rel="noopener noreferrer">DEV Community · Wed, 30 Dec 2026 · 查看原始来源 ↗</a></div>
+  <div class="sec"><h2>信息差与商业价值</h2><p>人工智能可以辅助整理配色方向，但颜色列表与设计师能够直接导入使用的文件之间还有一道转换工序。将配色整理、脚本转换、实际导入验证打包，可以面向品牌插画团队出售定制色板，也可以向同一客户提供不同主题的系列资产。</p></div>
+  <div class="sec"><h2>目标客户与真实需求</h2><p>使用Procreate接单的插画师、品牌视觉工作室和绘画课程创作者。优先寻找需要把既有品牌色分发给多名创作者，或需要为课程配套提供可导入色板的客户，减少逐个录入颜色和检查色值的工作。</p></div>
+  <div class="sec"><h2>工具与入口</h2><ul class="clean tools"><li><b>Python</b> <code>DEV Community站内搜索：Procreate .swatches 15 lines Python</code> — 参考文章披露的文件结构，将经过确认的颜色值批量转换为色板文件。</li><li><b>Procreate</b> <code>应用内搜索：色板、导入</code> — 使用已有设备或请客户协助进行实际导入测试，核对颜色和排列顺序。</li><li><b>人工智能助手</b> <code>已有人工智能助手内输入：品牌色板分类与配色命名</code> — 根据客户授权提供的品牌色值整理主题、颜色命名和使用说明，不擅自修改指定色值。</li></ul></div>
+  <div class="sec two"><div><h2>启动成本</h2><p>已有电脑和Procreate测试条件时，试制预算0元；没有测试设备时先找合作插画师验证，不为接单预购硬件。</p></div><div><h2>上手时间</h2><p>预计2—4小时完成首套色板及导入测试。 · 进阶</p></div></div>
+  <div class="sec"><h2>可测试的收费方式</h2><p>建议试价99元/套，交付1个可导入的.swatches文件、颜色预览图及色值清单；品牌定制版试价399元，交付5套主题色板和统一使用说明。</p></div>
+  <div class="sec"><h2>获客渠道</h2><ul class="chips"><li>小红书搜索“Procreate色卡”“插画配色教程”，发布从品牌色值到实际导入的过程演示，面向插画师接定制单。</li><li>闲鱼搜索“Procreate色板定制”“品牌色卡制作”，上架自制样品和明确的文件交付清单，测试不同套餐的咨询情况。</li></ul></div>
+  <div class="sec"><h2>今天就能做</h2><ol class="steps"><li>阅读来源文章，30分钟内整理色板文件结构和转换所需字段，准备一组自行设计的测试色值。</li><li>编写本地转换脚本，把颜色清单生成.swatches文件，保留原始色值供验收。</li><li>导入Procreate进行实际测试，逐项核对颜色、顺序及文件是否能够正常打开。</li><li>制作一张配色预览图和一段导入演示，标明客户需要提供的原始色值及最终交付格式。</li><li>发布单套定制报价，邀请有明确品牌色要求的插画师或课程创作者提供授权色值试单。</li></ol></div>
+  <div class="sec"><h2>风险与验证</h2><p>风险是文件格式缺少作者能找到的公开规范，生成文件可能存在兼容性问题；免费转换器也会压低单纯格式转换的付费意愿。最小验证方法：先完成一套真实导入测试，再向3名目标用户展示预览与导入过程，确认是否有人愿意为主题整理、批量制作和验收付费。商用前另行核对参考代码许可。</p></div>
+  <div class="sec"><h2>关键数据</h2><p>文章介绍用15行Python编写色板文件；Procreate的.swatches文件实质上是包含1个JSON文件的ZIP压缩包。</p></div>
+  <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
+  <div class="pager"><a href="2027-01-01-noon-01.html"><small>← 上一条</small>个人创作者用五天做出百分钟动画，可转接原创品牌短片订单</a><a href="2027-01-01-pm-09.html"><small>下一条 →</small>独立开发者用人工智能帮咖啡店算清成本与菜单定价</a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../subscribe.html?from=item&amp;ref=2027-01-01-pm-10">开通年度订阅 ¥299/年 →</a></div>
+</article>
+<footer>
+  <span>© Crazy Friday · AI 营每日商业情报</span>
+  <a href="../index.html?from=item&amp;ref=2027-01-01-pm-10#contact43">联系时铭 →</a>
+</footer>
+</main>
+</body>
+</html>

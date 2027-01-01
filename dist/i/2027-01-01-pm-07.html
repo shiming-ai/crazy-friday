@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>自动化顾问可为企业智能体项目设计权限清单与人工审批流程 · AI营情报</title>
+<meta name="description" content="先帮企业规定智能体能做什么，再谈接入更多业务系统。">
+<link rel="canonical" href="https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-07.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crazy Friday · AI营">
+<meta property="og:title" content="自动化顾问可为企业智能体项目设计权限清单与人工审批流程">
+<meta property="og:description" content="先帮企业规定智能体能做什么，再谈接入更多业务系统。">
+<meta property="og:url" content="https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-07.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../friday.svg">
+<link rel="alternate" type="application/rss+xml" title="AI营每日情报" href="../feed.xml">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8bf3c1;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
+.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em}
+.top .brand img{width:26px;height:24px}
+.top .back{font-size:13px;color:#a8c4b9;padding:8px 0}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:#84a89b;font-size:12.5px;letter-spacing:.02em}
+.crumb b{color:#8bf3c1;font-weight:600}
+h1{font-size:clamp(25px,4.4vw,36px);line-height:1.24;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:17px;line-height:1.65;color:#cfe0d8;margin:0 0 6px}
+.source{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;font-size:13px;color:#8bf3c1;word-break:break-all}
+.sec{margin-top:22px;padding-top:18px;border-top:1px solid #182520}
+.sec h2{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#79d7ae;margin:0 0 7px}
+.sec p{margin:0;font-size:16px;line-height:1.78;color:#d3e0d9}
+.sec.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sec.two>div+div{padding-left:18px;border-left:1px solid #182520}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.clean li{font-size:15.5px;line-height:1.65;color:#d3e0d9}
+ul.tools li b{color:#fff;font-weight:650}
+ul.tools code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8fd8b8;background:#0b1310;border:1px solid #1d2f28;padding:2px 6px;border-radius:6px;margin:0 4px;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid #22362e;border-radius:999px;background:#0b1310;color:#c1e3d5}
+ol.steps{margin:0;padding-left:21px}
+ol.steps li{font-size:16px;line-height:1.75;color:#d3e0d9;margin:6px 0;padding-left:3px}
+ol.steps li::marker{color:#7fd9b0;font-weight:700}
+.score{margin-top:24px;padding:14px 16px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;color:#93aba1;font-size:12.5px;line-height:1.65}
+.score b{color:#8bf3c1}
+.pager{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;min-width:0;display:block;padding:13px 15px;border:1px solid #1f302a;border-radius:14px;background:#0b1210;color:#d7e7df;font-size:13.5px;line-height:1.5}
+.pager a small{display:block;color:#7f9a8f;font-size:11.5px;margin-bottom:3px;letter-spacing:.04em}
+.pager a:hover{border-color:#356453;text-decoration:none}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;padding:18px;border:1px solid #1f3a30;border-radius:16px;background:linear-gradient(140deg,#0e1a16,#0a100e)}
+.cta b{display:block;font-size:16px;color:#f2faf6}
+.cta span{font-size:13px;color:#9bb5aa}
+.cta a{flex:none;padding:11px 15px;border-radius:11px;background:#8bf0be;color:#06130d;font-weight:700;font-size:14px}
+.cta a:hover{text-decoration:none;background:#a6ffd2}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:640px){
+  main{padding:20px 15px 44px}
+  .lead{font-size:16px}
+  .sec p,ol.steps li{font-size:15.5px}
+  .sec.two{grid-template-columns:1fr;gap:14px}
+  .sec.two>div+div{padding-left:0;border-left:0;border-top:1px solid #182520;padding-top:14px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "自动化顾问可为企业智能体项目设计权限清单与人工审批流程", "description": "先帮企业规定智能体能做什么，再谈接入更多业务系统。", "datePublished": "2027-01-01T21:18:34+08:00", "dateModified": "2027-01-01T21:18:34+08:00", "inLanguage": "zh-CN", "articleSection": "需求信号", "author": {"@type": "Organization", "name": "Crazy Friday · AI营"}, "publisher": {"@type": "Organization", "name": "Crazy Friday"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-07.html"}, "isPartOf": {"@type": "WebSite", "name": "Crazy Friday · AI营", "url": "https://shiming-ai.github.io/crazy-friday/"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><img src="../friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="../index.html?date=2027-01-01&amp;slot=pm#studio26">← 回到 AI 营情报</a>
+</header>
+<main>
+<article>
+  <div class="crumb"><span>01.01 晚报 19:30</span><span>·</span><b>需求信号</b><span>·</span><span>AI营评分 8.5</span></div>
+  <h1>自动化顾问可为企业智能体项目设计权限清单与人工审批流程</h1>
+  <p class="lead">先帮企业规定智能体能做什么，再谈接入更多业务系统。</p>
+  <div class="sec"><h2>发生了什么</h2><p>2026年12月29日，Techmeme收录CTech报道，Entrust同意收购开发企业人工智能智能体授权管理技术的PlainID。消息人士称交易金额约为2.5亿美元，PlainID此前已融资约1亿美元。</p><a class="source" href="https://www.techmeme.com/261229/p28#a261229p28" target="_blank" rel="noopener noreferrer">Techmeme · Tue, 29 Dec 2026 · 查看原始来源 ↗</a></div>
+  <div class="sec"><h2>信息差与商业价值</h2><p>智能体授权管理已经成为独立的企业技术业务。小团队不必开发完整授权平台，可以从业务梳理切入，把不同岗位允许智能体读取、修改和提交的事项整理成可供企业内部实施的审批规则。</p></div>
+  <div class="sec"><h2>目标客户与真实需求</h2><p>准备将智能体接入客户管理、订单处理或内部审批流程的企业负责人及自动化实施商。重点寻找已经有试用场景、但业务负责人尚未明确自动执行范围的项目。</p></div>
+  <div class="sec"><h2>工具与入口</h2><ul class="clean tools"><li><b>PlainID</b> <code>Techmeme搜索：PlainID AI agents</code> — 了解企业智能体授权管理的产品方向，作为需求访谈参考，不要求客户采购该产品。</li><li><b>业务流程自动化指南</b> <code>DEV Community搜索：A Practical Guide to Business Process Automation</code> — 区分可按规则执行的步骤与需要人员判断的步骤。</li></ul></div>
+  <div class="sec two"><div><h2>启动成本</h2><p>预计新增工具成本0元，首单以访谈、流程制图和规则文档为主，不采购企业软件。</p></div><div><h2>上手时间</h2><p>预计1天完成单个业务场景的方案初稿。 · 进阶</p></div></div>
+  <div class="sec"><h2>可测试的收费方式</h2><p>试报价1999元/业务流程，交付智能体权限矩阵、人工审批流程图、异常处理清单及一次业务评审；不含系统开发。</p></div>
+  <div class="sec"><h2>获客渠道</h2><ul class="chips"><li>DEV Community搜索business process automation、AI agents，向发布企业自动化案例的实施商展示权限矩阵样例。</li><li>Hacker News搜索AI agents authorization、enterprise automation，寻找正在讨论智能体落地的产品负责人。</li></ul></div>
+  <div class="sec"><h2>今天就能做</h2><ol class="steps"><li>选取订单处理作为演示场景，用30分钟列出查询、起草、提交和审批等业务动作。</li><li>标注每个动作对应的业务负责人、允许执行范围及需要人工确认的条件。</li><li>绘制正常执行、转人工和停止执行三类流程，制作一页演示稿。</li><li>邀请一家自动化实施团队用虚构业务记录走读流程，收集责任划分上的分歧。</li><li>根据走读结果整理正式交付目录，测试单流程1999元的咨询报价。</li></ol></div>
+  <div class="sec"><h2>风险与验证</h2><p>风险：大型收购不能证明小企业愿意单独购买权限咨询，文档也不能替代系统实际控制。最小验证方法：先向潜在客户提供一个场景的免费走读，确认其愿意为正式规则文档支付定金后再展开完整访谈。</p></div>
+  <div class="sec"><h2>关键数据</h2><p>据消息人士透露，收购金额约2.5亿美元；PlainID已融资约1亿美元，交易涉及约100名员工。</p></div>
+  <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
+  <div class="pager"><a href="2027-01-01-pm-08.html"><small>← 上一条</small>出海产品顾问可用隐私条款对照表承接人工智能训练告知梳理</a><a href="2027-01-01-pm-06.html"><small>下一条 →</small>小型技术工作室可用编译器验证服务交付人工智能代码修复报告</a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../subscribe.html?from=item&amp;ref=2027-01-01-pm-07">开通年度订阅 ¥299/年 →</a></div>
+</article>
+<footer>
+  <span>© Crazy Friday · AI 营每日商业情报</span>
+  <a href="../index.html?from=item&amp;ref=2027-01-01-pm-07#contact43">联系时铭 →</a>
+</footer>
+</main>
+</body>
+</html>

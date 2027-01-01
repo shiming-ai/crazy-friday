@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>个人开发者用手机端侧模型为外勤团队搭建离线问答助手 · AI营情报</title>
+<meta name="description" content="不用等待新版 Gemini 上线，现有端侧工具就能验证离线需求。">
+<link rel="canonical" href="https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-02.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crazy Friday · AI营">
+<meta property="og:title" content="个人开发者用手机端侧模型为外勤团队搭建离线问答助手">
+<meta property="og:description" content="不用等待新版 Gemini 上线，现有端侧工具就能验证离线需求。">
+<meta property="og:url" content="https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-02.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../friday.svg">
+<link rel="alternate" type="application/rss+xml" title="AI营每日情报" href="../feed.xml">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8bf3c1;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
+.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em}
+.top .brand img{width:26px;height:24px}
+.top .back{font-size:13px;color:#a8c4b9;padding:8px 0}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:#84a89b;font-size:12.5px;letter-spacing:.02em}
+.crumb b{color:#8bf3c1;font-weight:600}
+h1{font-size:clamp(25px,4.4vw,36px);line-height:1.24;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:17px;line-height:1.65;color:#cfe0d8;margin:0 0 6px}
+.source{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;font-size:13px;color:#8bf3c1;word-break:break-all}
+.sec{margin-top:22px;padding-top:18px;border-top:1px solid #182520}
+.sec h2{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#79d7ae;margin:0 0 7px}
+.sec p{margin:0;font-size:16px;line-height:1.78;color:#d3e0d9}
+.sec.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sec.two>div+div{padding-left:18px;border-left:1px solid #182520}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.clean li{font-size:15.5px;line-height:1.65;color:#d3e0d9}
+ul.tools li b{color:#fff;font-weight:650}
+ul.tools code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8fd8b8;background:#0b1310;border:1px solid #1d2f28;padding:2px 6px;border-radius:6px;margin:0 4px;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid #22362e;border-radius:999px;background:#0b1310;color:#c1e3d5}
+ol.steps{margin:0;padding-left:21px}
+ol.steps li{font-size:16px;line-height:1.75;color:#d3e0d9;margin:6px 0;padding-left:3px}
+ol.steps li::marker{color:#7fd9b0;font-weight:700}
+.score{margin-top:24px;padding:14px 16px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;color:#93aba1;font-size:12.5px;line-height:1.65}
+.score b{color:#8bf3c1}
+.pager{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;min-width:0;display:block;padding:13px 15px;border:1px solid #1f302a;border-radius:14px;background:#0b1210;color:#d7e7df;font-size:13.5px;line-height:1.5}
+.pager a small{display:block;color:#7f9a8f;font-size:11.5px;margin-bottom:3px;letter-spacing:.04em}
+.pager a:hover{border-color:#356453;text-decoration:none}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;padding:18px;border:1px solid #1f3a30;border-radius:16px;background:linear-gradient(140deg,#0e1a16,#0a100e)}
+.cta b{display:block;font-size:16px;color:#f2faf6}
+.cta span{font-size:13px;color:#9bb5aa}
+.cta a{flex:none;padding:11px 15px;border-radius:11px;background:#8bf0be;color:#06130d;font-weight:700;font-size:14px}
+.cta a:hover{text-decoration:none;background:#a6ffd2}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:640px){
+  main{padding:20px 15px 44px}
+  .lead{font-size:16px}
+  .sec p,ol.steps li{font-size:15.5px}
+  .sec.two{grid-template-columns:1fr;gap:14px}
+  .sec.two>div+div{padding-left:0;border-left:0;border-top:1px solid #182520;padding-top:14px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "个人开发者用手机端侧模型为外勤团队搭建离线问答助手", "description": "不用等待新版 Gemini 上线，现有端侧工具就能验证离线需求。", "datePublished": "2027-01-01T21:18:34+08:00", "dateModified": "2027-01-01T21:18:34+08:00", "inLanguage": "zh-CN", "articleSection": "工具新品", "author": {"@type": "Organization", "name": "Crazy Friday · AI营"}, "publisher": {"@type": "Organization", "name": "Crazy Friday"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-02.html"}, "isPartOf": {"@type": "WebSite", "name": "Crazy Friday · AI营", "url": "https://shiming-ai.github.io/crazy-friday/"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><img src="../friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="../index.html?date=2027-01-01&amp;slot=pm#studio26">← 回到 AI 营情报</a>
+</header>
+<main>
+<article>
+  <div class="crumb"><span>01.01 晚报 19:30</span><span>·</span><b>工具新品</b><span>·</span><span>AI营评分 9.0</span></div>
+  <h1>个人开发者用手机端侧模型为外勤团队搭建离线问答助手</h1>
+  <p class="lead">不用等待新版 Gemini 上线，现有端侧工具就能验证离线需求。</p>
+  <div class="sec"><h2>发生了什么</h2><p>2026年12月29日，IT之家援引 Android Authority 报道，Android 版 Google 应用的测试界面出现 Gemini 离线对话功能，Gemma 4 被列为可下载模型。谷歌此前已允许用户通过 AI Edge Gallery 在智能手机上本地运行 Gemma 4。</p><a class="source" href="https://www.ithome.com/1/049/410.htm" target="_blank" rel="noopener noreferrer">IT之家 · Tue, 29 Dec 2026 · 查看原始来源 ↗</a></div>
+  <div class="sec"><h2>信息差与商业价值</h2><p>值得提前验证的不是 Gemini 测试功能，而是手机本地模型能否承担固定业务问答。先将设备说明、操作流程整理成适合模型使用的短文本，再通过断网实测销售场景化配置和培训服务。</p></div>
+  <div class="sec"><h2>目标客户与真实需求</h2><p>经常进入地下车库、偏远工地或网络不稳定区域的设备安装商、巡检团队和售后服务商。他们需要在现场快速查阅操作说明，希望减少反复联系后台人员的次数。</p></div>
+  <div class="sec"><h2>工具与入口</h2><ul class="clean tools"><li><b>AI Edge Gallery</b> <code>Google 搜索 AI Edge Gallery</code> — 在兼容手机上运行本地模型，完成断网问答演示。</li><li><b>Gemma 4</b> <code>AI Edge Gallery 内搜索 Gemma 4</code> — 根据人工提供的业务说明生成回答，验证本地推理效果。</li><li><b>Gemini</b> <code>Google 应用内搜索 Gemini</code> — 跟踪离线对话功能的正式开放情况，不作为当前交付依赖。</li></ul></div>
+  <div class="sec two"><div><h2>启动成本</h2><p>已有兼容手机时预计0元起；不含新增设备、网络流量及定制应用开发费用。</p></div><div><h2>上手时间</h2><p>预计1天完成单机演示，取决于设备兼容性及模型下载情况。 · 进阶</p></div></div>
+  <div class="sec"><h2>可测试的收费方式</h2><p>试报价699元/场景，交付一台兼容手机的运行配置、20条业务问答模板、断网演示和一份使用说明，不包含独立应用开发。</p></div>
+  <div class="sec"><h2>获客渠道</h2><ul class="chips"><li>IT之家：搜索 Gemini 离线对话、Gemma 4，在相关讨论中展示实际断网演示并征集试用需求。</li><li>DEV Community：搜索 On-device AI、Offline AI、Android，联系正在开发外勤应用的开发者洽谈配套交付。</li></ul></div>
+  <div class="sec"><h2>今天就能做</h2><ol class="steps"><li>选择一个非安全关键的售后场景，30分钟内整理10条常见问题及标准答案。</li><li>检查现有安卓手机能否通过 AI Edge Gallery 下载并运行 Gemma 4。</li><li>编写包含业务说明及无法确定时要求人工确认的问答模板。</li><li>关闭网络逐条测试，记录回答准确性、等待时间和无法处理的问题。</li><li>录制现场断网问答视频，向目标客户提供使用其公开说明书制作的样板。</li></ol></div>
+  <div class="sec"><h2>风险与验证</h2><p>风险：Gemini 离线功能仍处于测试阶段，现有手机也未必能流畅运行模型，生成内容还可能出错。最小验证方法：先在客户同型号设备上完成10条断网问答，由客户逐条核对，确认可用后再收费，不承诺替代正式操作规程。</p></div>
+  <div class="sec"><h2>关键数据</h2><p>Google 应用17.88.13.sa.arm64版本出现相关测试界面；AI Edge Gallery 已支持在智能手机上本地运行 Gemma 4。</p></div>
+  <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
+  <div class="pager"><a href="2027-01-01-pm-03.html"><small>← 上一条</small>内容运营者实测免费人工智能工具为创作者定制发布流程</a><a href="2027-01-01-pm-01.html"><small>下一条 →</small>独立开发者用审批参数校验为智能体团队提供安全改造服务</a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../subscribe.html?from=item&amp;ref=2027-01-01-pm-02">开通年度订阅 ¥299/年 →</a></div>
+</article>
+<footer>
+  <span>© Crazy Friday · AI 营每日商业情报</span>
+  <a href="../index.html?from=item&amp;ref=2027-01-01-pm-02#contact43">联系时铭 →</a>
+</footer>
+</main>
+</body>
+</html>

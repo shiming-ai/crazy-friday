@@ -5,8 +5,108 @@
     <link>https://shiming-ai.github.io/crazy-friday/</link>
     <description>每天 08:00 / 12:30 / 19:30 三批、每批 10 条全球 AI 商业机会：具体事件、信息差、目标客户、工具入口、成本、收费方式、获客渠道、今天就能做与风险验证。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 15:00:05 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:18:34 +0800</lastBuildDate>
     <atom:link href="https://shiming-ai.github.io/crazy-friday/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>独立开发者用审批参数校验为智能体团队提供安全改造服务</title>
+      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-01.html</link>
+      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-01.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:18:34 +0800</pubDate>
+      <category>玩法拆解</category>
+      <description>审批通过不等于执行正确，给智能体补上执行前的最后一道检查。
+
+智能体工作流暂停后再恢复，如果模型根据对话重新生成工具参数，审批记录与实际执行内容就可能不一致。可以把这道检查独立封装成可复用组件，按工作流收取接入费，而不是重新开发整套智能体。</description>
+    </item>
+    <item>
+      <title>个人开发者用手机端侧模型为外勤团队搭建离线问答助手</title>
+      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-02.html</link>
+      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-02.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:18:34 +0800</pubDate>
+      <category>工具新品</category>
+      <description>不用等待新版 Gemini 上线，现有端侧工具就能验证离线需求。
+
+值得提前验证的不是 Gemini 测试功能，而是手机本地模型能否承担固定业务问答。先将设备说明、操作流程整理成适合模型使用的短文本，再通过断网实测销售场景化配置和培训服务。</description>
+    </item>
+    <item>
+      <title>内容运营者实测免费人工智能工具为创作者定制发布流程</title>
+      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-03.html</link>
+      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-03.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:18:34 +0800</pubDate>
+      <category>玩法拆解</category>
+      <description>免费生成不等于免费发布，替创作者提前跑通最后一步。
+
+工具推荐清单解决的是选择问题，创作者真正需要验证的是能否持续完成制作、导出和发布。可以按具体内容类型实测完整流程，交付替代方案、免费额度记录和操作模板，而不是销售一份容易过期的工具名单。</description>
+    </item>
+    <item>
+      <title>求职顾问用人工智能工作流为应届生制作可演示的作品集</title>
+      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-04.html</link>
+      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-04.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:18:34 +0800</pubDate>
+      <category>需求信号</category>
+      <description>把简历上的人工智能技能，变成招聘方能现场核验的工作成果。
+
+岗位收缩并不直接证明求职辅导需求增长，但提供了一个值得测试的切口：让应届生展示自己如何使用人工智能完成任务、核对结果并处理异常，而不是仅在简历中列出工具名称。交付物可以是本人能够复现的业务作品。</description>
+    </item>
+    <item>
+      <title>独立开发者可用模型账单核对服务帮编程团队管住调用费</title>
+      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-05.html</link>
+      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-05.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:18:34 +0800</pubDate>
+      <category>玩法拆解</category>
+      <description>把模型选择、套餐扣费和超额规则做成可验收的服务。
+
+购买编程模型套餐和确认每次请求的实际扣费路径是两件事。可以把零散的配置检查变成一份可交付的费用核对报告，帮助客户在批量运行编程任务前确认成本边界。</description>
+    </item>
+    <item>
+      <title>小型技术工作室可用编译器验证服务交付人工智能代码修复报告</title>
+      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-06.html</link>
+      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-06.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:18:34 +0800</pubDate>
+      <category>玩法拆解</category>
+      <description>不卖模型生成的修改说明，卖有实际验证记录的交付结果。
+
+模型对修改结果的文字描述不能替代工程验证。可把客户现有的人工智能编程流程补上一层独立验收，按次交付构建结果、既有测试结果及需要人工确认的项目，而不是按生成代码量收费。</description>
+    </item>
+    <item>
+      <title>自动化顾问可为企业智能体项目设计权限清单与人工审批流程</title>
+      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-07.html</link>
+      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-07.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:18:34 +0800</pubDate>
+      <category>需求信号</category>
+      <description>先帮企业规定智能体能做什么，再谈接入更多业务系统。
+
+智能体授权管理已经成为独立的企业技术业务。小团队不必开发完整授权平台，可以从业务梳理切入，把不同岗位允许智能体读取、修改和提交的事项整理成可供企业内部实施的审批规则。</description>
+    </item>
+    <item>
+      <title>出海产品顾问可用隐私条款对照表承接人工智能训练告知梳理</title>
+      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-08.html</link>
+      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-08.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:18:34 +0800</pubDate>
+      <category>风险提示</category>
+      <description>把训练用途、数据来源和用户通知时间放进同一张核对表。
+
+产品团队需要核对的不只是隐私政策有没有提到人工智能，还包括实际数据用途、政策版本和用户通知时间能否相互对应。可以将这些事项做成新功能上线前的文档核对服务，交由客户法务最终判断。</description>
+    </item>
+    <item>
+      <title>独立开发者用人工智能帮咖啡店算清成本与菜单定价</title>
+      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-09.html</link>
+      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-09.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:18:34 +0800</pubDate>
+      <category>玩法拆解</category>
+      <description>从一家咖啡店的成本表切入，试卖菜单利润诊断服务。
+
+收银系统记录交易，不意味着店主能随时判断每款饮品是否赚钱。可以先不开发完整软件，而是把采购价格、配方用量和菜单售价整理成可更新的利润表，再用人工智能辅助解释成本变化，按诊断和定期更新收费。</description>
+    </item>
+    <item>
+      <title>设计师用脚本批量生成可导入绘画软件的品牌专属色板</title>
+      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-10.html</link>
+      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-01-pm-10.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:18:34 +0800</pubDate>
+      <category>玩法拆解</category>
+      <description>把人工智能配色方案变成客户可直接导入的设计资产。
+
+人工智能可以辅助整理配色方向，但颜色列表与设计师能够直接导入使用的文件之间还有一道转换工序。将配色整理、脚本转换、实际导入验证打包，可以面向品牌插画团队出售定制色板，也可以向同一客户提供不同主题的系列资产。</description>
+    </item>
     <item>
       <title>个人创作者用五天做出百分钟动画，可转接原创品牌短片订单</title>
       <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-01-noon-01.html</link>
@@ -206,106 +306,6 @@
       <description>把完工后的邀评、提醒和停止规则做成可交付的自动化服务。
 
 这项服务的卖点不是代写好评，而是把订单状态、触达时间、提醒次数和停止条件串成可检查的流程。可向海外商家出售一次性配置与按月维护服务，降低人工跟进负担，避免把自动化做成反复催评。</description>
-    </item>
-    <item>
-      <title>独立开发者用开源业务框架为小企业定制订单管理系统</title>
-      <link>https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-01.html</link>
-      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-01.html</guid>
-      <pubDate>Thu, 31 Dec 2026 20:49:18 +0800</pubDate>
-      <category>工具新品</category>
-      <description>用业务字段定义生成接口，把重复开发变成定制交付。
-
-企业定制开发可以尝试把收费重点从编写基础接口转向梳理业务规则。选择字段相对固定的订单、客户或库存管理场景，把业务定义做成可复用模板，再按客户实际流程调整，有机会减少重复开发工作。</description>
-    </item>
-    <item>
-      <title>技术顾问借鉴开源项目规则为软件团队定制智能编程规范</title>
-      <link>https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-02.html</link>
-      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-02.html</guid>
-      <pubDate>Thu, 31 Dec 2026 20:49:18 +0800</pubDate>
-      <category>玩法拆解</category>
-      <description>把团队开发规范写成智能体能读取的项目规则文件。
-
-引入AI编程工具之后，团队仍需要明确项目目录、接口约定和修改边界。JeeSite此次更新提供了一个具体切入点：将原本依赖口头传达的开发规范整理成项目级规则文件，按代码仓库提供规则编写与效果验收服务。</description>
-    </item>
-    <item>
-      <title>内容工作室用开源编辑器为知识博主打包可迁移的图文资料</title>
-      <link>https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-03.html</link>
-      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-03.html</guid>
-      <pubDate>Thu, 31 Dec 2026 20:49:18 +0800</pubDate>
-      <category>工具新品</category>
-      <description>把AI生成的文稿和配图整理成可移交的图文资料包。
-
-AI辅助写作之后，图文资料的整理、图片归档和跨设备交付仍可单独形成服务。与单纯代写相比，可以按资料包收费，把客户已有文稿、截图和配图整理成可继续编辑的交付物，重点解决资料移交后的使用问题。</description>
-    </item>
-    <item>
-      <title>云运维工程师用现成模块为智能应用团队搭建自动构建流水线</title>
-      <link>https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-04.html</link>
-      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-04.html</guid>
-      <pubDate>Thu, 31 Dec 2026 20:49:18 +0800</pubDate>
-      <category>玩法拆解</category>
-      <description>复用公开模块，把云端构建配置做成按仓库交付的服务。
-
-公开模块已经覆盖部分基础设施配置工作，服务商可以把商业价值放在客户现有仓库的适配、构建流程验证和运维文档交付上。对需要反复构建AI应用的团队，可先从单仓库自动化试单，不必从头开发构建平台。</description>
-    </item>
-    <item>
-      <title>独立开发者用人工智能重写数据组件，切入性能优化外包</title>
-      <link>https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-05.html</link>
-      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-05.html</guid>
-      <pubDate>Thu, 31 Dec 2026 20:49:18 +0800</pubDate>
-      <category>玩法拆解</category>
-      <description>把人工智能写代码的能力，变成可验收的性能优化服务。
-
-比起按代码行数出售人工智能编程服务，更值得测试的是按性能问题收费。客户可以拿自己的数据验证结果，开发者则可以把测试脚本、结果对照和代码修改打包交付，同类项目还能复用测试流程。</description>
-    </item>
-    <item>
-      <title>技术顾问把专家经验整理成训练样本，向研发团队收取交付费</title>
-      <link>https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-06.html</link>
-      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-06.html</guid>
-      <pubDate>Thu, 31 Dec 2026 20:49:18 +0800</pubDate>
-      <category>玩法拆解</category>
-      <description>不必自己训练大模型，先卖专家经验整理和验收服务。
-
-这条线索提供了一个可拆分的服务方向：在模型训练之前，先把专家如何判断、如何修正错误、什么结果算合格整理出来。小团队可以只承接样本整理和评测标准设计，不承担模型训练及算力投入。</description>
-    </item>
-    <item>
-      <title>内容工作室为人工智能视频建立素材授权台账，按项目收费</title>
-      <link>https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-07.html</link>
-      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-07.html</guid>
-      <pubDate>Thu, 31 Dec 2026 20:49:18 +0800</pubDate>
-      <category>风险提示</category>
-      <description>从作品下架线索切入，卖发布前的素材来源核对服务。
-
-不能仅凭下架消息认定具体侵权原因，但可以测试一个独立需求：帮助人工智能内容团队在交付之前整理素材来源、使用许可与待确认事项。收费对象是可追溯的项目资料，而非无法保证的过审结果。</description>
-    </item>
-    <item>
-      <title>小型技术团队围绕国产具身智能平台承接端侧部署评估</title>
-      <link>https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-08.html</link>
-      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-08.html</guid>
-      <pubDate>Thu, 31 Dec 2026 20:49:18 +0800</pubDate>
-      <category>工具新品</category>
-      <description>先卖部署可行性评估，再决定是否投入硬件适配。
-
-平台发布不代表所有客户都可以直接迁移。小型技术团队可以先承接部署前评估，把客户现有模型、运行环境、硬件条件和验证要求整理成适配清单，待确认平台访问权限和设备条件后，再决定是否承接实际部署。</description>
-    </item>
-    <item>
-      <title>独立开发者可借摩尔线程新套件接单做本地模型迁移适配</title>
-      <link>https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-09.html</link>
-      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-09.html</guid>
-      <pubDate>Thu, 31 Dec 2026 20:49:18 +0800</pubDate>
-      <category>工具新品</category>
-      <description>不必先买显卡，用客户现有设备测试模型能否迁移。
-
-计算套件支持某个操作系统，不等于客户现有的模型、依赖和算子都能直接运行。个人开发者可以把迁移过程拆成兼容性检查、样例推理、问题定位和环境交付，先卖小额验证，再根据实际工作量报价迁移，避免一开始就承担完整项目风险。</description>
-    </item>
-    <item>
-      <title>小团队可为具身智能集成商制作物流分拣场景验收数据包</title>
-      <link>https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-10.html</link>
-      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2026-12-31-pm-10.html</guid>
-      <pubDate>Thu, 31 Dec 2026 20:49:18 +0800</pubDate>
-      <category>需求信号</category>
-      <description>不造机器人，从分拣流程拆解和异常样本整理切入。
-
-融资新闻之外，更值得关注的是报道明确列出了落地场景和二次开发集成商。个人或小团队可以尝试承接其中不依赖机器人硬件的准备工作：把业务动作拆成可观察的步骤，整理正常与异常样本，制作供项目方确认的验收清单。客户是否愿意外包这部分工作，需要单独验证。</description>
     </item>
   </channel>
 </rss>

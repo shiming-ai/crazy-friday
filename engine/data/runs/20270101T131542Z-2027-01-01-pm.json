@@ -1,0 +1,180 @@
+{
+ "runId": "20270101T131542Z-2027-01-01-pm",
+ "date": "2027-01-01",
+ "slot": "pm",
+ "trigger": "github-actions",
+ "startedAt": "2027-01-01T13:15:42+00:00",
+ "model": "gpt-6.3-astra",
+ "steps": [
+  {
+   "step": "collect",
+   "ok": true,
+   "seconds": 6.7,
+   "pool": 661,
+   "failedSources": 1
+  },
+  {
+   "step": "verify",
+   "ok": true,
+   "seconds": 34.2,
+   "reachable": 657
+  },
+  {
+   "step": "compose",
+   "ok": true,
+   "seconds": 131.6,
+   "items": 10,
+   "target": 10,
+   "shortfall": 0
+  },
+  {
+   "step": "build",
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "step": "proposals",
+   "ok": true,
+   "seconds": 25.0
+  },
+  {
+   "step": "acceptance",
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "step": "notify",
+   "ok": true,
+   "seconds": 0.2
+  }
+ ],
+ "status": "ok",
+ "clues": 396,
+ "items": [
+  {
+   "id": "pm-01",
+   "title": "独立开发者用审批参数校验为智能体团队提供安全改造服务",
+   "score": 9.2,
+   "cat": "玩法拆解",
+   "source": "DEV Community",
+   "url": "https://dev.to/freelaptops/your-ai-agent-changed-an-approved-request-catch-it-with-python-568l"
+  },
+  {
+   "id": "pm-02",
+   "title": "个人开发者用手机端侧模型为外勤团队搭建离线问答助手",
+   "score": 9.0,
+   "cat": "工具新品",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/049/410.htm"
+  },
+  {
+   "id": "pm-03",
+   "title": "内容运营者实测免费人工智能工具为创作者定制发布流程",
+   "score": 8.8,
+   "cat": "玩法拆解",
+   "source": "DEV Community",
+   "url": "https://dev.to/byteforgehq/i-run-my-channels-on-free-ai-tools-here-is-exactly-where-free-runs-out-1baf"
+  },
+  {
+   "id": "pm-04",
+   "title": "求职顾问用人工智能工作流为应届生制作可演示的作品集",
+   "score": 8.1,
+   "cat": "需求信号",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/049/359.htm"
+  },
+  {
+   "id": "pm-05",
+   "title": "独立开发者可用模型账单核对服务帮编程团队管住调用费",
+   "score": 9.1,
+   "cat": "玩法拆解",
+   "source": "DEV Community",
+   "url": "https://dev.to/manthan_labs/did-my-opencode-request-use-my-manthan-plan-or-wallet-240"
+  },
+  {
+   "id": "pm-06",
+   "title": "小型技术工作室可用编译器验证服务交付人工智能代码修复报告",
+   "score": 8.7,
+   "cat": "玩法拆解",
+   "source": "DEV Community",
+   "url": "https://dev.to/divyakush/i-let-an-llm-fix-security-bugs-but-only-when-the-compiler-agrees-20g2"
+  },
+  {
+   "id": "pm-07",
+   "title": "自动化顾问可为企业智能体项目设计权限清单与人工审批流程",
+   "score": 8.5,
+   "cat": "需求信号",
+   "source": "Techmeme",
+   "url": "https://www.techmeme.com/261229/p28#a261229p28"
+  },
+  {
+   "id": "pm-08",
+   "title": "出海产品顾问可用隐私条款对照表承接人工智能训练告知梳理",
+   "score": 8.2,
+   "cat": "风险提示",
+   "source": "The Verge · AI",
+   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+  },
+  {
+   "id": "pm-09",
+   "title": "独立开发者用人工智能帮咖啡店算清成本与菜单定价",
+   "score": 8.8,
+   "cat": "玩法拆解",
+   "source": "Hacker News · Startup",
+   "url": "https://inzuapp.com/en"
+  },
+  {
+   "id": "pm-10",
+   "title": "设计师用脚本批量生成可导入绘画软件的品牌专属色板",
+   "score": 7.9,
+   "cat": "玩法拆解",
+   "source": "DEV Community",
+   "url": "https://dev.to/hueorchard/whats-inside-a-procreate-swatches-file-and-how-to-write-one-in-15-lines-of-python-24gn"
+  }
+ ],
+ "proposals": {
+  "ok": true,
+  "file": "data/db/proposals/2027-01-01-product-brief.md"
+ },
+ "publish": {
+  "ok": true,
+  "skipped": true
+ },
+ "acceptance": {
+  "local": [
+   {
+    "check": "archive_batch",
+    "ok": true,
+    "items": 10
+   },
+   {
+    "check": "archive_index",
+    "ok": true,
+    "count": 30
+   },
+   {
+    "check": "search_index",
+    "ok": true,
+    "indexed": 10
+   },
+   {
+    "check": "no_future_batch",
+    "ok": true,
+    "future": []
+   }
+  ],
+  "live": null,
+  "ok": true
+ },
+ "notify": {
+  "ok": true,
+  "key": "2027-01-01-pm",
+  "digest": "data/db/digest/2027-01-01-pm.md",
+  "sent": [
+   "ntfy"
+  ],
+  "failed": {}
+ },
+ "finishedAt": "2027-01-01T13:19:00+00:00",
+ "seconds": 197.9
+}
