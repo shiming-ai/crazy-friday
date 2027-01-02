@@ -1,0 +1,171 @@
+{
+ "runId": "20270102T173501Z-2027-01-03-am",
+ "date": "2027-01-03",
+ "slot": "am",
+ "trigger": "github-actions",
+ "startedAt": "2027-01-02T17:35:01+00:00",
+ "model": "gpt-6.3-astra",
+ "steps": [
+  {
+   "step": "collect",
+   "ok": true,
+   "seconds": 4.8,
+   "pool": 765,
+   "failedSources": 1
+  },
+  {
+   "step": "verify",
+   "ok": true,
+   "seconds": 8.3,
+   "reachable": 761
+  },
+  {
+   "step": "compose",
+   "ok": true,
+   "seconds": 122.9,
+   "items": 10,
+   "target": 10,
+   "shortfall": 0
+  },
+  {
+   "step": "build",
+   "ok": true,
+   "seconds": 0.1
+  },
+  {
+   "step": "acceptance",
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "step": "notify",
+   "ok": true,
+   "seconds": 0.2
+  }
+ ],
+ "status": "ok",
+ "clues": 197,
+ "items": [
+  {
+   "id": "am-01",
+   "title": "独立开发者可用智能体技能市场按次采购服务再打包卖给海外客户",
+   "score": 9.1,
+   "cat": "工具新品",
+   "source": "Hacker News · Agent",
+   "url": "https://agenthire.cc"
+  },
+  {
+   "id": "am-02",
+   "title": "自动化服务商可为海外客户增设线索断流监控并收取月费",
+   "score": 9.0,
+   "cat": "需求信号",
+   "source": "DEV Community",
+   "url": "https://dev.to/pulseguard/perche-lerror-trigger-di-n8n-non-si-attiva-quando-un-webhook-smette-di-funzionare-in-silenzio-182i"
+  },
+  {
+   "id": "am-03",
+   "title": "华工科技高端光模块海外销售激增小团队可接英文技术资料订单",
+   "score": 8.8,
+   "cat": "收入案例",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/050/652.htm"
+  },
+  {
+   "id": "am-04",
+   "title": "美国政府取得空管智能企业认股权投研团队可卖采购与股权简报",
+   "score": 8.4,
+   "cat": "产业观察",
+   "source": "Techmeme",
+   "url": "https://www.techmeme.com/261231/p17#a261231p17"
+  },
+  {
+   "id": "am-05",
+   "title": "海外仓邮件自动录单有漏洞，开发者可接订单纠错改造单",
+   "score": 9.2,
+   "cat": "玩法拆解",
+   "source": "DEV Community",
+   "url": "https://dev.to/goalfyapp/why-email-to-sheet-parsers-break-on-a-14-minute-quantity-correction-and-a-missing-dock-1dl4"
+  },
+  {
+   "id": "am-06",
+   "title": "全年近一百九十家新独角兽，出海团队可卖定制融资客群名单",
+   "score": 8.8,
+   "cat": "产业观察",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+  },
+  {
+   "id": "am-07",
+   "title": "海外开发团队切换多个编程智能体，个人可接跨设备部署单",
+   "score": 8.3,
+   "cat": "需求信号",
+   "source": "Hacker News · Claude",
+   "url": "https://github.com/viditvidit/helios-ade"
+  },
+  {
+   "id": "am-08",
+   "title": "海外单据识别团队可用原图留存方案承接照片纠偏改造单",
+   "score": 8.5,
+   "cat": "玩法拆解",
+   "source": "DEV Community",
+   "url": "https://dev.to/rhysfalconer159/rotate-uploaded-photos-for-ocr-a-user-media-upload-workflow-that-retains-source-files-5394"
+  },
+  {
+   "id": "am-09",
+   "title": "开发者用低成本模型基准测试服务降低选型试错成本",
+   "score": 7.8,
+   "cat": "工具新品",
+   "source": "DEV Community",
+   "url": "https://dev.to/xin_liu/free-ai-apis-worth-trying-for-side-projects-in-2027-and-their-real-limits-3gb0"
+  },
+  {
+   "id": "am-10",
+   "title": "企业为模型安全监测找独立审查团队带来合规服务需求",
+   "score": 7.2,
+   "cat": "风险提示",
+   "source": "Techmeme",
+   "url": "https://www.techmeme.com/261231/p25#a261231p25"
+  }
+ ],
+ "publish": {
+  "ok": true,
+  "skipped": true
+ },
+ "acceptance": {
+  "local": [
+   {
+    "check": "archive_batch",
+    "ok": true,
+    "items": 10
+   },
+   {
+    "check": "archive_index",
+    "ok": true,
+    "count": 10
+   },
+   {
+    "check": "search_index",
+    "ok": true,
+    "indexed": 10
+   },
+   {
+    "check": "no_future_batch",
+    "ok": true,
+    "future": []
+   }
+  ],
+  "live": null,
+  "ok": true
+ },
+ "notify": {
+  "ok": true,
+  "key": "2027-01-03-am",
+  "digest": "data/db/digest/2027-01-03-am.md",
+  "sent": [
+   "ntfy"
+  ],
+  "failed": {}
+ },
+ "finishedAt": "2027-01-02T17:37:18+00:00",
+ "seconds": 136.3
+}

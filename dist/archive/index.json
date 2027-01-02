@@ -1,6 +1,14 @@
 {
- "updatedAt": "2027-01-02T11:52:01+00:00",
+ "updatedAt": "2027-01-02T17:37:17+00:00",
  "dates": [
+  {
+   "date": "2027-01-03",
+   "count": 10,
+   "batches": [
+    "am"
+   ],
+   "backfilled": false
+  },
   {
    "date": "2027-01-02",
    "count": 30,
@@ -62,6 +70,6 @@
    "backfilled": true
   }
  ],
- "days": 6,
- "items": 180
+ "days": 7,
+ "items": 190
 }

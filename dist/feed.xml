@@ -5,8 +5,108 @@
     <link>https://shiming-ai.github.io/crazy-friday/</link>
     <description>每天 08:00 / 12:30 / 19:30 三批、每批 10 条全球 AI 商业机会：具体事件、信息差、目标客户、工具入口、成本、收费方式、获客渠道、今天就能做与风险验证。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 02 Jan 2027 19:52:01 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 03 Jan 2027 01:37:17 +0800</lastBuildDate>
     <atom:link href="https://shiming-ai.github.io/crazy-friday/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>独立开发者可用智能体技能市场按次采购服务再打包卖给海外客户</title>
+      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-03-am-01.html</link>
+      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-03-am-01.html</guid>
+      <pubDate>Sun, 03 Jan 2027 01:37:17 +0800</pubDate>
+      <category>工具新品</category>
+      <description>已有按次购买的技能市场，可以先接订单再采购能力。
+
+不必先开发完整的智能体产品。可以把翻译、摘要和数据清洗组合成面向特定行业的交付服务，客户购买的是经过人工验收的结果，而不是底层接口调用次数。</description>
+    </item>
+    <item>
+      <title>自动化服务商可为海外客户增设线索断流监控并收取月费</title>
+      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-03-am-02.html</link>
+      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-03-am-02.html</guid>
+      <pubDate>Sun, 03 Jan 2027 01:37:17 +0800</pubDate>
+      <category>需求信号</category>
+      <description>工作流没有报错，不代表客户的销售线索仍在正常进入。
+
+常规自动化交付关注执行失败，却可能遗漏根本没有执行的情况。可以单独销售线索到达监控服务，用最近一次成功接收时间、预期营业时段和测试记录补足这个盲区，形成独立于搭建费的维护收入。</description>
+    </item>
+    <item>
+      <title>华工科技高端光模块海外销售激增小团队可接英文技术资料订单</title>
+      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-03-am-03.html</link>
+      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-03-am-03.html</guid>
+      <pubDate>Sun, 03 Jan 2027 01:37:17 +0800</pubDate>
+      <category>收入案例</category>
+      <description>算力硬件已有海外销售增长，可从技术资料交付切入。
+
+硬件出口增长是已经出现的收入信号，但不意味着必须投入硬件生产。小团队可以从出口供应商的英文参数表、询盘答复和产品选型资料入手，用AI完成初稿，再由人工逐项核对技术参数，按产品系列收费。</description>
+    </item>
+    <item>
+      <title>美国政府取得空管智能企业认股权投研团队可卖采购与股权简报</title>
+      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-03-am-04.html</link>
+      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-03-am-04.html</guid>
+      <pubDate>Sun, 03 Jan 2027 01:37:17 +0800</pubDate>
+      <category>产业观察</category>
+      <description>政府既是付费客户又可能成为股东，值得拆开研究。
+
+只看融资估值会遗漏政府采购关系，只看合同金额又容易把订单误当成已实现收入。可以将采购合同、估值时间点和潜在股权安排拆成独立字段，向关注海外AI企业的投资人与创业团队出售可追溯的交易研究简报。</description>
+    </item>
+    <item>
+      <title>海外仓邮件自动录单有漏洞，开发者可接订单纠错改造单</title>
+      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-03-am-05.html</link>
+      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-03-am-05.html</guid>
+      <pubDate>Sun, 03 Jan 2027 01:37:17 +0800</pubDate>
+      <category>玩法拆解</category>
+      <description>比自动录单更值得收费的，是识别改单和缺失字段。
+
+普通自动化演示只展示如何把邮件写进表格，实际交付还要解决同一订单多次修改、字段缺失和人工确认。可以保留客户原有表格，单独出售异常处理模块，不必开发完整仓储系统。</description>
+    </item>
+    <item>
+      <title>全年近一百九十家新独角兽，出海团队可卖定制融资客群名单</title>
+      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-03-am-06.html</link>
+      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-03-am-06.html</guid>
+      <pubDate>Sun, 03 Jan 2027 01:37:17 +0800</pubDate>
+      <category>产业观察</category>
+      <description>把公开资本名单加工成销售团队能直接使用的客户表。
+
+公开榜单回答了哪些企业成为独角兽，却没有直接回答某家出海服务商应该联系谁。按客户产品适配度重新分类，再提供可核对的业务描述和个性化接洽建议，可以测试销售研究服务的付费需求。</description>
+    </item>
+    <item>
+      <title>海外开发团队切换多个编程智能体，个人可接跨设备部署单</title>
+      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-03-am-07.html</link>
+      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-03-am-07.html</guid>
+      <pubDate>Sun, 03 Jan 2027 01:37:17 +0800</pubDate>
+      <category>需求信号</category>
+      <description>把反复切换工具和搬运上下文的麻烦做成部署服务。
+
+开发者不一定需要另一个编程模型，可能更需要让已有工具协同工作。可以先卖工作流梳理、兼容性验证和部署培训，而不是投入时间开发新的智能体平台。</description>
+    </item>
+    <item>
+      <title>海外单据识别团队可用原图留存方案承接照片纠偏改造单</title>
+      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-03-am-08.html</link>
+      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-03-am-08.html</guid>
+      <pubDate>Sun, 03 Jan 2027 01:37:17 +0800</pubDate>
+      <category>玩法拆解</category>
+      <description>原图不动、只处理副本，让识别错误能够回溯。
+
+仅出售文字识别容易陷入工具价格比较。将方向检查、原图留存、识别副本和失败复核打包，可以把交付目标变成客户能够验收的单据处理流程。</description>
+    </item>
+    <item>
+      <title>开发者用低成本模型基准测试服务降低选型试错成本</title>
+      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-03-am-09.html</link>
+      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-03-am-09.html</guid>
+      <pubDate>Sun, 03 Jan 2027 01:37:17 +0800</pubDate>
+      <category>工具新品</category>
+      <description>免费 API 入口多但各有条件，可把模型选型与迁移准备做成付费服务。
+
+免费额度并不等于稳定可用；小团队可能缺少逐项核对限制、设计可替换接口的时间，可提供按项目交付的 API 选型与迁移方案。</description>
+    </item>
+    <item>
+      <title>企业为模型安全监测找独立审查团队带来合规服务需求</title>
+      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-03-am-10.html</link>
+      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-03-am-10.html</guid>
+      <pubDate>Sun, 03 Jan 2027 01:37:17 +0800</pubDate>
+      <category>风险提示</category>
+      <description>头部 AI 公司已聘独立机构监测安全，可向中小团队提供轻量审查交付。
+
+安全监测开始出现外部审查与内部责任分工；资源有限的 AI 产品团队可能需要可留档的基础检查材料，但线索没有证明中小企业已有采购需求，需先验证。</description>
+    </item>
     <item>
       <title>独立开发者可用本地编程模型给小团队做部署与适配服务</title>
       <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-02-pm-01.html</link>
@@ -206,106 +306,6 @@
       <description>把开发工具升级拆成可单独验收的小额技术服务。
 
 新品发布本身不是订单。可测试的商业切口是为已有组件库的团队提供小范围升级验证，而不是直接推销整套技术改造。先选代表性组件验证新版本兼容性和智能体使用方式，再让客户依据实际结果决定是否扩大迁移范围。</description>
-    </item>
-    <item>
-      <title>独立开发者可为海外智能体团队提供工具调用准确率测试服务</title>
-      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-02-am-01.html</link>
-      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-02-am-01.html</guid>
-      <pubDate>Sat, 02 Jan 2027 03:07:51 +0800</pubDate>
-      <category>工具新品</category>
-      <description>模型调用工具省下了成本，选错工具却可能让业务流程失效。
-
-工具检索改变了模型获取工具信息的方式。对于工具目录庞大的智能体项目，开发者可以把工具选择测试独立包装成服务，交付错误调用清单、描述修改方案和前后对照结果，而不是单纯出售提示词。</description>
-    </item>
-    <item>
-      <title>独立研究员可为海外人工智能投资者制作客户集中度核查报告</title>
-      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-02-am-02.html</link>
-      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-02-am-02.html</guid>
-      <pubDate>Sat, 02 Jan 2027 03:07:51 +0800</pubDate>
-      <category>风险提示</category>
-      <description>大客户身份披露存在缺口，可核查的证据整理本身就有价值。
-
-客户收入占比与客户真实身份是两个不同的问题。小团队可以将公开披露文件中的客户占比、交易关系和未披露事项分开整理，出售带原始证据的研究底稿，而不是猜测匿名客户是谁。</description>
-    </item>
-    <item>
-      <title>云计算顾问可为海外人工智能团队设计算力供应商替代方案</title>
-      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-02-am-03.html</link>
-      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-02-am-03.html</guid>
-      <pubDate>Sat, 02 Jan 2027 03:07:51 +0800</pubDate>
-      <category>产业观察</category>
-      <description>算力采购不能只比较租金，还要算清更换供应商的代价。
-
-资本支持与算力供应的稳定性不能直接画等号。对依赖外部算力的团队，可以出售独立的迁移准备服务：盘点现有环境、计算替换成本、设计备用部署方案。客户购买的是出现供应变化时的选择权，而不是对某家云厂商经营状况的预测。</description>
-    </item>
-    <item>
-      <title>出海运营团队可为家用机器人品牌搭建预订用户沟通体系</title>
-      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-02-am-04.html</link>
-      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-02-am-04.html</guid>
-      <pubDate>Sat, 02 Jan 2027 03:07:51 +0800</pubDate>
-      <category>需求信号</category>
-      <description>预订热度不等于实际交付，漫长等待期也需要专门运营。
-
-高价人工智能硬件从开放预订到实际交付之间，存在需要长期解释的产品状态、交付范围和订阅条件。小团队不必参与硬件制造，可以向出海机器人品牌销售英文预订页面、进度通知模板和客服知识库，帮助品牌清晰区分预订、试用与正式交付。</description>
-    </item>
-    <item>
-      <title>独立开发者可用本地智能体为海外软件团队搭建自动化工作流</title>
-      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-02-am-05.html</link>
-      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-02-am-05.html</guid>
-      <pubDate>Sat, 02 Jan 2027 03:07:51 +0800</pubDate>
-      <category>工具新品</category>
-      <description>不用先上传项目代码，就能切入企业内部自动化服务。
-
-可以把智能体配置做成按业务流程收费的实施服务，而不是出售通用提示词。针对已有开发环境、又不希望上传整个代码仓库的海外小团队，提供任务拆解、角色配置、文档生成和人工验收流程，交付客户能够重复使用的工作流。</description>
-    </item>
-    <item>
-      <title>独立开发者可将视频字幕批量制成场景记忆卡卖给海外教师</title>
-      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-02-am-06.html</link>
-      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-02-am-06.html</guid>
-      <pubDate>Sat, 02 Jan 2027 03:07:51 +0800</pubDate>
-      <category>玩法拆解</category>
-      <description>把逐句截图、剪音频的重复劳动打包成收费服务。
-
-可收费的环节不是单纯提取字幕，而是把例句、原始场景、发音和词形组合成可直接导入的学习资料。与其先开发完整学习应用，不如用自动化处理加人工校对，为拥有原创课程的教师提供配套卡组制作服务。</description>
-    </item>
-    <item>
-      <title>个人卖家可用问卷生成原创生日歌曲切入海外礼物定制市场</title>
-      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-02-am-07.html</link>
-      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-02-am-07.html</guid>
-      <pubDate>Sat, 02 Jan 2027 03:07:51 +0800</pubDate>
-      <category>玩法拆解</category>
-      <description>先验证消费者愿不愿为私人故事付费，再开发生成系统。
-
-值得借鉴的是把私人回忆结构化收集，再制作成礼物的流程。可以先人工整理问卷、辅助创作原创歌词并提供试听确认，把故事准确性和情感表达作为收费重点，不必一开始就建设全自动音乐平台。该案例尚不能证明市场销量。</description>
-    </item>
-    <item>
-      <title>技术小团队可为海外机器人企业提供三维训练数据质检服务</title>
-      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-02-am-08.html</link>
-      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-02-am-08.html</guid>
-      <pubDate>Sat, 02 Jan 2027 03:07:51 +0800</pubDate>
-      <category>产业观察</category>
-      <description>空间相机进入硅谷供应链，可先卖数据验收而非硬件。
-
-硬件进入海外AI企业供应链，提示可以关注相机采购之后的数据处理环节。小团队不必先承担硬件采购及库存成本，可向已有采集设备的客户试卖数据完整性检查、时间对齐检查和异常帧清单，按数据批次交付验收报告。</description>
-    </item>
-    <item>
-      <title>独立开发者可为英国企业提供大模型数据驻留升级审查服务</title>
-      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-02-am-09.html</link>
-      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-02-am-09.html</guid>
-      <pubDate>Sat, 02 Jan 2027 03:07:51 +0800</pubDate>
-      <category>平台规则</category>
-      <description>新版模型未必满足英国数据驻留要求，升级前审查可单独收费。
-
-模型已经上线与模型支持指定区域内处理是两件事。对于有英国境内处理要求的企业，升级决策不能只看模型能力，还要逐项确认处理区域。个人开发者可以把这项核对工作做成固定报价的英文审查服务，出售版本选择依据和升级检查清单，而不是承接整个云架构改造项目。</description>
-    </item>
-    <item>
-      <title>个人视频剪辑师可用角色锁定技术接海外双人短视频制作订单</title>
-      <link>https://shiming-ai.github.io/crazy-friday/i/2027-01-02-am-10.html</link>
-      <guid isPermaLink="true">https://shiming-ai.github.io/crazy-friday/i/2027-01-02-am-10.html</guid>
-      <pubDate>Sat, 02 Jan 2027 03:07:51 +0800</pubDate>
-      <category>玩法拆解</category>
-      <description>把双人视频容易串脸、错位的制作难点变成收费交付项。
-
-双人短视频的制作难点不是简单替换两张照片，而是人物移动或交换位置后仍能保持角色对应，并让口型变化只发生在应当说话的人身上。可以把角色分配、分段检查和返修打包出售，以可验收的成片质量区别于只交付一次生成结果的服务。</description>
     </item>
   </channel>
 </rss>
