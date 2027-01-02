@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>独立工程师可为企业大模型项目承接国产算力迁移验证服务 · AI营情报</title>
+<meta name="description" content="从一条真实业务任务入手，先卖迁移验证再谈全面适配。">
+<link rel="canonical" href="https://shiming-ai.github.io/crazy-friday/i/2027-01-02-noon-08.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crazy Friday · AI营">
+<meta property="og:title" content="独立工程师可为企业大模型项目承接国产算力迁移验证服务">
+<meta property="og:description" content="从一条真实业务任务入手，先卖迁移验证再谈全面适配。">
+<meta property="og:url" content="https://shiming-ai.github.io/crazy-friday/i/2027-01-02-noon-08.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../friday.svg">
+<link rel="alternate" type="application/rss+xml" title="AI营每日情报" href="../feed.xml">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8bf3c1;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
+.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em}
+.top .brand img{width:26px;height:24px}
+.top .back{font-size:13px;color:#a8c4b9;padding:8px 0}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:#84a89b;font-size:12.5px;letter-spacing:.02em}
+.crumb b{color:#8bf3c1;font-weight:600}
+h1{font-size:clamp(25px,4.4vw,36px);line-height:1.24;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:17px;line-height:1.65;color:#cfe0d8;margin:0 0 6px}
+.source{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;font-size:13px;color:#8bf3c1;word-break:break-all}
+.sec{margin-top:22px;padding-top:18px;border-top:1px solid #182520}
+.sec h2{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#79d7ae;margin:0 0 7px}
+.sec p{margin:0;font-size:16px;line-height:1.78;color:#d3e0d9}
+.sec.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sec.two>div+div{padding-left:18px;border-left:1px solid #182520}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.clean li{font-size:15.5px;line-height:1.65;color:#d3e0d9}
+ul.tools li b{color:#fff;font-weight:650}
+ul.tools code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8fd8b8;background:#0b1310;border:1px solid #1d2f28;padding:2px 6px;border-radius:6px;margin:0 4px;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid #22362e;border-radius:999px;background:#0b1310;color:#c1e3d5}
+ol.steps{margin:0;padding-left:21px}
+ol.steps li{font-size:16px;line-height:1.75;color:#d3e0d9;margin:6px 0;padding-left:3px}
+ol.steps li::marker{color:#7fd9b0;font-weight:700}
+.score{margin-top:24px;padding:14px 16px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;color:#93aba1;font-size:12.5px;line-height:1.65}
+.score b{color:#8bf3c1}
+.pager{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;min-width:0;display:block;padding:13px 15px;border:1px solid #1f302a;border-radius:14px;background:#0b1210;color:#d7e7df;font-size:13.5px;line-height:1.5}
+.pager a small{display:block;color:#7f9a8f;font-size:11.5px;margin-bottom:3px;letter-spacing:.04em}
+.pager a:hover{border-color:#356453;text-decoration:none}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;padding:18px;border:1px solid #1f3a30;border-radius:16px;background:linear-gradient(140deg,#0e1a16,#0a100e)}
+.cta b{display:block;font-size:16px;color:#f2faf6}
+.cta span{font-size:13px;color:#9bb5aa}
+.cta a{flex:none;padding:11px 15px;border-radius:11px;background:#8bf0be;color:#06130d;font-weight:700;font-size:14px}
+.cta a:hover{text-decoration:none;background:#a6ffd2}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:640px){
+  main{padding:20px 15px 44px}
+  .lead{font-size:16px}
+  .sec p,ol.steps li{font-size:15.5px}
+  .sec.two{grid-template-columns:1fr;gap:14px}
+  .sec.two>div+div{padding-left:0;border-left:0;border-top:1px solid #182520;padding-top:14px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "独立工程师可为企业大模型项目承接国产算力迁移验证服务", "description": "从一条真实业务任务入手，先卖迁移验证再谈全面适配。", "datePublished": "2027-01-02T14:25:30+08:00", "dateModified": "2027-01-02T14:25:30+08:00", "inLanguage": "zh-CN", "articleSection": "需求信号", "author": {"@type": "Organization", "name": "Crazy Friday · AI营"}, "publisher": {"@type": "Organization", "name": "Crazy Friday"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://shiming-ai.github.io/crazy-friday/i/2027-01-02-noon-08.html"}, "isPartOf": {"@type": "WebSite", "name": "Crazy Friday · AI营", "url": "https://shiming-ai.github.io/crazy-friday/"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><img src="../friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="../index.html?date=2027-01-02&amp;slot=noon#studio26">← 回到 AI 营情报</a>
+</header>
+<main>
+<article>
+  <div class="crumb"><span>01.02 午报 12:30</span><span>·</span><b>需求信号</b><span>·</span><span>AI营评分 8.0</span></div>
+  <h1>独立工程师可为企业大模型项目承接国产算力迁移验证服务</h1>
+  <p class="lead">从一条真实业务任务入手，先卖迁移验证再谈全面适配。</p>
+  <div class="sec"><h2>发生了什么</h2><p>12月30日，IT之家援引玉渊潭天报道，智谱等国产大模型企业正在推进国产芯片适配，并在实际模型开发中取得成效。报道还提到，DeepSeek、Kimi、MiniMax等大模型厂商已与华为昇腾达成合作。</p><a class="source" href="https://www.ithome.com/1/050/053.htm" target="_blank" rel="noopener noreferrer">IT之家 · Wed, 30 Dec 2026 · 查看原始来源 ↗</a></div>
+  <div class="sec"><h2>信息差与商业价值</h2><p>模型厂商推进芯片适配，并不能直接证明某个企业应用迁移后仍符合业务要求。独立工程师可以站在应用交付方一侧，使用客户自己的任务样本，验证输出质量、运行时间及异常情况，按测试结果交付，而不是承诺整套迁移成功。</p></div>
+  <div class="sec"><h2>目标客户与真实需求</h2><p>正在评估国产算力的企业知识库开发商、大模型应用外包团队及系统集成商。其潜在痛点是项目报价前无法确定现有应用能否迁移、哪些环节需要改造，愿意为缩小交付范围的不确定性付费。</p></div>
+  <div class="sec"><h2>工具与入口</h2><ul class="clean tools"><li><b>华为昇腾</b> <code>平台内搜索：昇腾 大模型适配</code> — 核对客户目标算力环境和公开适配资料，在客户授权的测试环境中执行验证。</li><li><b>DeepSeek</b> <code>平台内搜索：DeepSeek 昇腾 适配</code> — 在客户实际使用该模型的前提下，选定待验证的业务任务和输出对照标准。</li><li><b>智谱</b> <code>平台内搜索：智谱 国产芯片适配</code> — 跟踪公开适配进展，区分厂商已披露的信息与客户项目仍需实测的部分。</li></ul></div>
+  <div class="sec two"><div><h2>启动成本</h2><p>前期访谈和测试方案设计预算0元；实际验证由客户提供现有及目标测试环境，新增算力费用另计。</p></div><div><h2>上手时间</h2><p>预计1天完成首版验证方案 · 专业</p></div></div>
+  <div class="sec"><h2>可测试的收费方式</h2><p>测试报价1999元/项目，限定一个模型和一类业务任务，交付20条脱敏样本的测试记录、环境差异表、异常清单及迁移建议，不含正式生产迁移。</p></div>
+  <div class="sec"><h2>获客渠道</h2><ul class="chips"><li>抖音站内搜索“企业知识库部署”“国产算力适配”，向提供企业AI交付服务的团队发送验证报告目录。</li><li>京东站内搜索“大模型私有化部署”“AI服务器”，联系提供企业级部署服务的商家，洽谈售前验证分包。</li></ul></div>
+  <div class="sec"><h2>今天就能做</h2><ol class="steps"><li>选定企业知识库问答作为示范任务，用30分钟列出输入样本、预期结果、运行时间和异常记录字段。</li><li>制作一份不含虚构测试结果的空白报告，明确原环境与目标环境需要分别记录的项目。</li><li>联系5家大模型应用服务商，询问近期是否有国产算力迁移询价及可授权的测试环境。</li><li>取得客户同意后选取脱敏样本，先做小规模对照验证，再确认完整测试范围和收费。</li></ol></div>
+  <div class="sec"><h2>风险与验证</h2><p>风险是厂商合作消息不能替代具体模型版本和硬件环境的兼容性证明，且客户可能无法提供目标设备。最小验证方法是先确认一组实际环境配置和3条脱敏任务，完成一次对照测试后再承接整批验证。</p></div>
+  <div class="sec"><h2>关键数据</h2><p>报道提到智谱建设的1GW级算力数据中心全部采用国产AI芯片；胡延平分享的行业数据预计，国产AI芯片市场份额将由上年的约六成升至80%以上。</p></div>
+  <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
+  <div class="pager"><a href="2027-01-02-noon-09.html"><small>← 上一条</small>外卖运营接单者可用人工智能帮淘宝闪购商家核算补贴利润</a><a href="2027-01-02-noon-07.html"><small>下一条 →</small>数码内容创作者可用鸿蒙新功能为手机门店制作智能操作教程</a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../subscribe.html?from=item&amp;ref=2027-01-02-noon-08">开通年度订阅 ¥299/年 →</a></div>
+</article>
+<footer>
+  <span>© Crazy Friday · AI 营每日商业情报</span>
+  <a href="../index.html?from=item&amp;ref=2027-01-02-noon-08#contact43">联系时铭 →</a>
+</footer>
+</main>
+</body>
+</html>

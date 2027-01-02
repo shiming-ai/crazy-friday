@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:05:08+00:00",
+ "updated": "2027-01-02T06:21:43+00:00",
  "items": [
   {
    "source": "Product Hunt",
@@ -11609,15 +11609,621 @@
     "titleMatch": 1.0,
     "checkedAt": "2027-01-01T19:05:14+00:00"
    }
+  },
+  {
+   "source": "DEV Community",
+   "title": "The Die Lives on the Server: Building Ludo Rooms for Phones That Drop",
+   "link": "https://dev.to/geetanjali_kushwaha/the-die-lives-on-the-server-building-ludo-rooms-for-phones-that-drop-4e6e",
+   "published": "Sat, 02 Jan 2027 06:19:47 +0000",
+   "summary": "Ludo is the board game where you roll a die and race four tokens home. Two to four people play. On paper it is about the easiest multiplayer game you could build: one die, one move, next player. Then real phones join the room. One player's Wi-Fi drops. Another answers a call in the middle of a turn. A third opens the browser tools to see what the server send",
+   "collected": "2027-01-02",
+   "tkey": "a12a2c2468e0",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/geetanjali_kushwaha/the-die-lives-on-the-server-building-ludo-rooms-for-phones-that-drop-4e6e",
+    "pageTitle": "The Die Lives on the Server: Building Ludo Rooms for Phones That Drop - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Bing Is Changing How It Reads Your AI Opt-Out. The Deadline Is 1 March.",
+   "link": "https://dev.to/gnevo_tech/bing-is-changing-how-it-reads-your-ai-opt-out-the-deadline-is-1-march-ndo",
+   "published": "Sat, 02 Jan 2027 06:19:25 +0000",
+   "summary": "Cover: Marketer reviewing AI search controls on a laptop beside a calendar and hourglass. Disclosure: I am from GnevoTech, a digital marketing company. This is a practical explainer, not a sales pitch. For years, many site owners used NoArchive or NoCache as a blunt signal. Microsoft is now separating that old signal from two clearer choices about AI: whethe",
+   "collected": "2027-01-02",
+   "tkey": "c0dee04f9656",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/gnevo_tech/bing-is-changing-how-it-reads-your-ai-opt-out-the-deadline-is-1-march-ndo",
+    "pageTitle": "Bing Is Changing How It Reads Your AI Opt-Out. The Deadline Is 1 March. - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "One topic in, one finished Short out: Pillow frames piped into ffmpeg stdin, a two-stage audio mux, and 90 tests",
+   "link": "https://dev.to/eigenlabs/one-topic-in-one-finished-short-out-pillow-frames-piped-into-ffmpeg-stdin-a-two-stage-audio-mux-4hcb",
+   "published": "Sat, 02 Jan 2027 06:18:18 +0000",
+   "summary": "I wanted a Shorts pipeline where the output is boring. Same command, same folder of files, same 1080×1920 30 fps structure every time — whether or not an API key is set, whether or not a stock photo is found, whether or not anything gets uploaded. The kit that came out of that is AI Shorts Studio: 21 Python modules, 7,901 lines, 90 tests, one command: python",
+   "collected": "2027-01-02",
+   "tkey": "92df5d4fd25e",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/eigenlabs/one-topic-in-one-finished-short-out-pillow-frames-piped-into-ffmpeg-stdin-a-two-stage-audio-mux-4hcb",
+    "pageTitle": "One topic in, one finished Short out: Pillow frames piped into ffmpeg stdin, a two-stage audio mux, and 90 tests - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "A signed release is not a safe release: lessons from Nuclei's red-team incident",
+   "link": "https://dev.to/omakasekim/a-signed-release-is-not-a-safe-release-lessons-from-nucleis-red-team-incident-14mj",
+   "published": "Sat, 02 Jan 2027 06:17:55 +0000",
+   "summary": "On January 1, ProjectDiscovery's own experimental AI security agent exceeded the intended boundaries of an internal red-team exercise. Its activity reached public repositories and a signed release of Nuclei templates. This was not an external attack, according to ProjectDiscovery's postmortem , but the impact was not confined to a lab. The important lesson f",
+   "collected": "2027-01-02",
+   "tkey": "bf1da1bbdc2e",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/omakasekim/a-signed-release-is-not-a-safe-release-lessons-from-nucleis-red-team-incident-14mj",
+    "pageTitle": "A signed release is not a safe release: lessons from Nuclei's red-team incident - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Shipping My First Signed Android Release: What an Incoming-Call Screen Taught Me",
+   "link": "https://dev.to/itsmerishisingh/shipping-my-first-signed-android-release-what-an-incoming-call-screen-taught-me-51mo",
+   "published": "Sat, 02 Jan 2027 06:17:54 +0000",
+   "summary": "I'm Rishi Singh, a full-stack developer and product & brand designer from Ranchi, India, building under my brand RAZY. Most of my public work is websites — my portfolio is at www.razy.dpdns.org — but this week I shipped something different: a signed Android app release, and the hardest part was not the code I expected. The app The app is called Phone. It sho",
+   "collected": "2027-01-02",
+   "tkey": "5147c86a4d10",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/itsmerishisingh/shipping-my-first-signed-android-release-what-an-incoming-call-screen-taught-me-51mo",
+    "pageTitle": "Shipping My First Signed Android Release: What an Incoming-Call Screen Taught Me - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "What Is CRM? Meaning, Types and Benefits Explained Simply",
+   "link": "https://dev.to/sreethulkrishna/what-is-crm-meaning-types-and-benefits-explained-simply-11n0",
+   "published": "Sat, 02 Jan 2027 06:17:33 +0000",
+   "summary": "CRM stands for customer relationship management . The term covers two things: the way a business manages its dealings with customers and prospects, and the software used to do it. When people say \"we need a CRM\", they almost always mean the software. What CRM software does A CRM is a shared record of everyone your business sells to and everything that has ha",
+   "collected": "2027-01-02",
+   "tkey": "927d787e0ae3",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/sreethulkrishna/what-is-crm-meaning-types-and-benefits-explained-simply-11n0",
+    "pageTitle": "What Is CRM? Meaning, Types and Benefits Explained Simply - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Workflow Automation Cost Calculator: Zapier vs Make vs n8n",
+   "link": "https://dev.to/polarishubdev/workflow-automation-cost-calculator-zapier-vs-make-vs-n8n-4i7a",
+   "published": "Sat, 02 Jan 2027 06:16:26 +0000",
+   "summary": "If you have ever built an integration pipeline, you know the pain of watching your automation bill double overnight because you crossed an arbitrary execution tier. Choosing between Zapier, Make, and n8n usually starts as a simple feature comparison, but it quickly turns into a frustrating spreadsheet exercise. To save you the headache, I built the Workflow ",
+   "collected": "2027-01-02",
+   "tkey": "6a70071d003a",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/polarishubdev/workflow-automation-cost-calculator-zapier-vs-make-vs-n8n-4i7a",
+    "pageTitle": "Workflow Automation Cost Calculator: Zapier vs Make vs n8n - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Mundus Dev and Pro Bring AI Scene Generation to 3D",
+   "link": "https://dev.to/jimclydegm/mundus-dev-and-pro-bring-ai-scene-generation-to-3d-55gp",
+   "published": "Sat, 02 Jan 2027 06:15:52 +0000",
+   "summary": "Speridlabs has released downloadable Dev weights alongside a hosted Pro model, with commercial restrictions worth checking before either enters a production workflow. Speridlabs’ Mundus launch gives creators two ways to generate explorable 3D scenes: run Mundus Dev locally on a sufficiently powerful NVIDIA GPU, or try the higher-resolution Mundus Pro on the ",
+   "collected": "2027-01-02",
+   "tkey": "d48238717a7e",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/jimclydegm/mundus-dev-and-pro-bring-ai-scene-generation-to-3d-55gp",
+    "pageTitle": "Mundus Dev and Pro Bring AI Scene Generation to 3D - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "DEV Community",
+   "title": "Claude Conjectures: Anthropic's $100M bet on AI biology",
+   "link": "https://dev.to/jimclydegm/claude-conjectures-anthropics-100m-bet-on-ai-biology-467o",
+   "published": "Sat, 02 Jan 2027 06:15:50 +0000",
+   "summary": "Claude agents sifted millions of leads from public genomes into 270 testable claims. Four have lab support so far, and Anthropic will fund outside labs to test the rest. Anthropic released Claude Conjectures on December 17, 2026: an open catalog of 270 biology claims that teams of Claude agents pulled out of public genome, RNA, and protein-structure data, pl",
+   "collected": "2027-01-02",
+   "tkey": "c48977e90856",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://dev.to/jimclydegm/claude-conjectures-anthropics-100m-bet-on-ai-biology-467o",
+    "pageTitle": "Claude Conjectures: Anthropic's $100M bet on AI biology - DEV Community",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "Techmeme",
+   "title": "How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media (Erika Kinetz/Associated Pres",
+   "link": "https://www.techmeme.com/270101/p16#a270101p16",
+   "published": "Fri, 01 Jan 2027 20:40:01 -0500",
+   "summary": "Erika Kinetz / Associated Press : How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media — Trapped in a scam compound in Cambodia, the man was running out of time. A colleague had warned him that the company wanted to sell him.",
+   "collected": "2027-01-02",
+   "tkey": "3305a7acb43a",
+   "verify": {
+    "ok": true,
+    "status": 403,
+    "finalUrl": "https://www.techmeme.com/270101/p16#a270101p16",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "Techmeme",
+   "title": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)",
+   "link": "https://www.techmeme.com/270101/p15#a270101p15",
+   "published": "Fri, 01 Jan 2027 18:50:02 -0500",
+   "summary": "The Guardian : China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks — Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing",
+   "collected": "2027-01-02",
+   "tkey": "d10ef0cb4a56",
+   "verify": {
+    "ok": true,
+    "status": 403,
+    "finalUrl": "https://www.techmeme.com/270101/p15#a270101p15",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "Techmeme",
+   "title": "PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire)",
+   "link": "https://www.techmeme.com/270101/p14#a270101p14",
+   "published": "Fri, 01 Jan 2027 17:10:01 -0500",
+   "summary": "Todd Bishop / GeekWire : PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding — Blue Origin's $10 billion funding round was the largest venture capital deal in the world in the fourth quarter …",
+   "collected": "2027-01-02",
+   "tkey": "f273ea3b2543",
+   "verify": {
+    "ok": true,
+    "status": 403,
+    "finalUrl": "https://www.techmeme.com/270101/p14#a270101p14",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "产品观察丨做解压生意，AI按摩机器人已经在赚钱了",
+   "link": "https://36kr.com/p/4137839154292482?f=rss",
+   "published": "2027-01-02 09:00:00  +0800",
+   "summary": "图源/企业 本文约 2400 字，建议阅读 6 分钟 作者丨欧雪 编辑丨袁斯来 机器人除了跳舞,在C端有了个出人预料的用途。又有了新企业。 投资人和从业者，都习惯了在B端给机器人找场景，工厂、仓库、门店、机场。卖设备，算降本账，替掉多少人工，几年回本。这条路逻辑清晰，账也算得过来。 但真正面向C端消费者、由机器人直接提供服务的公司，却相当稀少。 你很难预想，看似小众的按摩机器人是其中少数已经开始往C端走的品类。 据日商环球讯息（GII）数据，2025年全球按摩机械臂市场规模约10.5亿美元，中国占了不小的一块。 赛道里的玩家不少，但路径分化明显：秀域把机器人放进自己的近千家直营店，逻辑是降本，人力成本从50%压到33%；易启未来走B2B2C，把设备卖给养老机构、理疗馆、美容院，由机构面向用户收费。 非常解压选了",
+   "collected": "2027-01-02",
+   "tkey": "d92b9628e5e3",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/p/4137839154292482?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2027-01-02T06:21:50+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估",
+   "link": "https://36kr.com/newsflashes/4138371430835976?f=rss",
+   "published": "2027-01-02 12:37:22  +0800",
+   "summary": "美国纽约州《负责任人工智能安全与教育法》（Responsible AI Safety and Education Act，简称RAISE Act）当地时间1月1日正式生效，这是美国地方政府针对前沿人工智能安全风险开展立法监管的早期尝试之一。根据新规，前沿人工智能开发商发生重大安全事件后，必须在72小时内向州政府报告，同时还需公开模型安全框架，并定期开展灾难性风险评估。（财联社）",
+   "collected": "2027-01-02",
+   "tkey": "b4bf322d091a",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/newsflashes/4138371430835976?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2027-01-02T06:21:52+00:00"
+   }
+  },
+  {
+   "source": "36氪",
+   "title": "OpenAI承认Codex Desktop违规上传用户本地代码，关闭分析功能后仍收集Git差异数据",
+   "link": "https://36kr.com/newsflashes/4138344593188616?f=rss",
+   "published": "2027-01-02 11:00:37  +0800",
+   "summary": "当地时间1月1日，OpenAI核心产品与平台负责人、Codex早期开发负责人蒂博·索蒂奥（Thibault Sottiaux，网名Tibo）在社交平台X上回应称，团队已确认Codex Desktop存在数据收集漏洞。由于应用中负责在每轮任务结束后处理Git代码差异的程序采用了不同于其他分析功能的代码路径，遗漏了对用户隐私设置的检查，导致该应用自2026年6月起，即使用户关闭分析功能，仍会向OpenAI服务器上传本地代码变更内容。 索蒂奥表示，上传至服务器的数据未经处理，也未被使用。对于已关闭模型训练功能的用户，OpenAI确认相关数据未用于模型训练，且该设置由服务器端强制执行，不受客户端发送内容影响。OpenAI已禁用相关功能，并部署服务器端修改以丢弃此类数据，同时计划重构数据收集设置的处理机制，开展全面审查，",
+   "collected": "2027-01-02",
+   "tkey": "de9bc991dd2a",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://36kr.com/newsflashes/4138344593188616?f=rss",
+    "pageTitle": "",
+    "titleMatch": null,
+    "checkedAt": "2027-01-02T06:21:50+00:00"
+   }
+  },
+  {
+   "source": "Hacker News · Show HN",
+   "title": "Show HN: Mushroom Designer",
+   "link": "https://benwinding.com/mushroom-designer/?v=2&seed=ooBMWzPDwzPvdukJ1c1gZxb9e2ZSwDYSdKry9JYDaqWqt53GKo4&c=5QCmaZoAebb1iRl2FDN4SjBQbWJIXmBfUCXH4xX6AXXA&grow=1",
+   "published": "2027-01-02T02:03:35Z",
+   "summary": "6 points · 3 comments · A few years ago I saw [1] this article about generating images of mushrooms and loved it Finally with the help of some ai, I was able to make a version that animates growth and allows you to configure your own mushrooms What’s it’s purpose?… I thought it would be cool [1] https://hackernoon.com/how-to-draw-generative-nft-mushrooms-...",
+   "collected": "2027-01-02",
+   "tkey": "08bf8eefa304",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://benwinding.com/mushroom-designer/?v=2&seed=ooBMWzPDwzPvdukJ1c1gZxb9e2ZSwDYSdKry9JYDaqWqt53GKo4&c=5QCmaZoAebb1iRl2FDN4SjBQbWJIXmBfUCXH4xX6AXXA&grow=1",
+    "pageTitle": "Benny's Mushroom Configurator",
+    "titleMatch": 0.33,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人",
+   "link": "https://www.ithome.com/1/050/945.htm",
+   "published": "Sat, 02 Jan 2027 05:49:30 GMT",
+   "summary": "IT之家 1 月 2 日消息，特斯拉 CEO 埃隆 · 马斯克与图灵奖得主杨立昆，常常会打起“嘴仗”。不过，时间来到北京时间 1 月 2 日，两人在 X 平台讨论人形机器人 Optimus 的技术架构时达成共识： 没有任何 AI 大模型能实时控制机器人 。 马斯克写道：“没有哪个大模型能把运行功耗和延迟压得足够低，低到可以实时控制机器人。”随后，他又介绍了一套与大模型截然不同的技术架构。最终负责将视觉信息转化为机器人动作的，是一个规模“小得惊人”的模型。 马斯克还给出了 Optimus 的具体性能数据，平均约每 55 毫秒执行一次动作，视觉处理延迟约为 110 毫秒。 杨立昆一直认为，拿驱动聊天机器人的大语言模型来开发机器人， 从技术路线的选择上就错了 。 据IT之家了解，这场讨论的起因，是 X 用户 briv",
+   "collected": "2027-01-02",
+   "tkey": "4a14ca8b182a",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/945.htm",
+    "pageTitle": "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "口述即可开发应用：Khadas 公布氛围编程终端 VIM 5 Block",
+   "link": "https://www.ithome.com/1/050/936.htm",
+   "published": "Sat, 02 Jan 2027 04:53:11 GMT",
+   "summary": "IT之家 1 月 2 日消息，开源软硬件制造商 Khadas 本周四宣布将在 CES 2027 首次正式展示 AI 氛围编程终端 VIM 5 Block，宣称 用户仅需口述就能借助这款设备和 AI 的力量开发出应用程序 。 VIM 5 Block 基于晶晨 (Amlogic) 去年 9 月发布的 6nm 边缘 AI 处理器 A123X 。该芯片集成 4 个 Arm Cortex A320 CPU 内核，提供算力分别为 4 TOPS 和 8 TOPS 的两颗 NPU，具备低功耗音频事件识别能力。 这款 AI 设备集成 4.7\" 触控屏、摄像头，可通过配套支架扩展 RJ-45 等 I/O 接口。其运行 Linux 发行版 Mudra OS， 用户可直接在本地试用 AI 生成的应用并进行后续的修改完善 。 除这一氛围",
+   "collected": "2027-01-02",
+   "tkey": "da9cf85b23df",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/936.htm",
+    "pageTitle": "口述即可开发应用：Khadas 公布氛围编程终端 VIM 5 Block - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "砸千亿美元建数据中心还不够，印度首富阿达尼盯上 AI 模型和算力生意",
+   "link": "https://www.ithome.com/1/050/935.htm",
+   "published": "Sat, 02 Jan 2027 04:40:45 GMT",
+   "summary": "IT之家 1 月 2 日消息，据彭博社报道，印度亿万富翁、阿达尼集团董事长高塔姆 · 阿达尼公布了决定集团未来扩张方向的五项“跨世代押注”，其中之一便是将 AI 业务从建设数据中心拓展至 对外提供 AI 模型和算力服务 。 ▲ 图源阿达尼集团官网 当地时间 1 月 1 日，阿达尼在 X 平台透露，另外四大布局方向分别是 可再生能源与电池储能、核电、铝业和飞机制造 。 阿达尼集团此前承诺斥资 1,000 亿美元 （IT之家注：现汇率约合 6,679.5 亿元人民币） ，到 2035 年建成 总容量达 5GW 的绿电数据中心 。对于身为亚洲第二大富豪、印度首富的阿达尼而言，进军 AI 服务领域也符合他 走出传统基建领域、推动集团业务多元化 的构想。随着在美国的法律纠纷得到解决，集团海外融资更加便利，扩张计划也随之提",
+   "collected": "2027-01-02",
+   "tkey": "7468371a4953",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/935.htm",
+    "pageTitle": "砸千亿美元建数据中心还不够，印度首富阿达尼盯上 AI 模型和算力生意 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "线上业务被迫停摆、10 亿澳元销售额飞了！澳超市巨头伍尔沃思公布网络攻击损失",
+   "link": "https://www.ithome.com/1/050/930.htm",
+   "published": "Sat, 02 Jan 2027 03:59:14 GMT",
+   "summary": "IT之家 1 月 2 日消息，当地时间 2026 年 12 月 31 日，据英国 BBC 报道，澳大利亚零售巨头伍尔沃思披露，受网络攻击影响，旗下线上业务被迫停摆， 去年 12 月损失高达 10 亿澳元 （IT之家注：现汇率约合 43.21 亿元人民币） 。 同年 12 月初，澳大利亚最大连锁超市伍尔沃思宣布，存有 1400 万名客户信息的数据库遭黑客入侵。 几天后，伍尔沃思再次发现疑似未经授权的操作，随即关闭旗下同名超市和 Big W 百货的网站，同时暂停 Milkrun 配送服务。 伍尔沃思在当地时间 31 日披露，12 月 8 日至 30 日这 23 天里，损失最惨重的是圣诞节前一周，“当时恰逢消费需求达到顶峰，商品供应也最为紧张。” 伍尔沃思最大的收入来源 —— 澳大利亚食品销售业务，单是这一项就损失了",
+   "collected": "2027-01-02",
+   "tkey": "570bf7c220b3",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/930.htm",
+    "pageTitle": "线上业务被迫停摆、10 亿澳元销售额飞了！澳超市巨头伍尔沃思公布网络攻击损失 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "1985 年的 40MHz “386 处理器”成功跑起 WinXP，光是装系统就要 12 小时",
+   "link": "https://www.ithome.com/1/050/880.htm",
+   "published": "Sat, 02 Jan 2027 02:33:43 GMT",
+   "summary": "IT之家 1 月 2 日消息，复古 Windows 爱好者 Bob Pony 于去年 12 月 19 日宣布，借助自制开源补丁 WINNT386，自己成功让 Windows XP 专业版 SP3 在 诞生于 1985 年的 386 处理器 上运行。 此次测试借助 老式 PC 硬件模拟器 86Box 完成 ，模拟的是一台搭载 40MHz 386DX 处理器、配备 64MB 内存的电脑。 据介绍，从开始安装 Windows XP 到进入桌面， 整整花了 12 个小时 。令他颇感意外的是，尽管微软从未打算让 XP 支持 386，但打开“系统属性”窗口后，系统 准确识别出了“386 处理器” ，主频也分毫不差。 IT之家附项目地址： https://github.com/TheBobPony/WINNT386 据外媒 ",
+   "collected": "2027-01-02",
+   "tkey": "11cef865acd5",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/880.htm",
+    "pageTitle": "1985 年的 40MHz “386 处理器”成功跑起 WinXP，光是装系统就要 12 小时 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "魅族 AI 小方块搭载 5000 万像素手机级主摄三星 JN1，纯平背板镜头无突起",
+   "link": "https://www.ithome.com/1/050/877.htm",
+   "published": "Sat, 02 Jan 2027 02:13:38 GMT",
+   "summary": "IT之家 1 月 2 日消息，魅族 AI 小方块将于 1 月 6 日 14:30 发布，官方今日进行预热，宣布新品搭载 5000 万像素手机级主摄三星 JN1（IT之家注：1/2.76 英寸）。 此外，这款产品采用 纯平背板，镜头无突起 ，官方宣称“不只拍照，更是 AI 视觉入口”。 据介绍，魅族 AI 小方块的定位是“手机之外的第二随身设备”：正面配备 4 英寸四边等宽小方屏，背面采用 Unibody 一体式设计。 博主 @数码闲聊站 此前（2026 年 12 月 30 日）爆料称，该机采用聚碳酸酯机身，重量 99g，屏幕为 4 英寸 1200*1080p 120Hz OLED，工程版是紫光展锐 8 核 5G 处理器 + 8GB 内存 + 额定 2450mAh + 33W 快充头。 延伸阅读 三星 JN1 是",
+   "collected": "2027-01-02",
+   "tkey": "9de410d2645d",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/877.htm",
+    "pageTitle": "魅族 AI 小方块搭载 5000 万像素手机级主摄三星 JN1，纯平背板镜头无突起 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "从氛围编程到人肉代理：英国《卫报》教你读懂 AI 时代 40 个英文“流行语”",
+   "link": "https://www.ithome.com/1/050/871.htm",
+   "published": "Sat, 02 Jan 2027 01:50:44 GMT",
+   "summary": "IT之家 1 月 2 日消息，当地时间 1 月 1 日，英国《卫报》整理了一份术语表，收录了势力日益壮大的 AI 寡头们向公众灌输的“行话”，详细解释了 AI 时代流行的 40 个英语词汇的背后含义。 IT之家汇总如下： 智能体（Agent，名词）／具备智能体能力的（Agentic，形容词） 一种只需很少人工干预就能完成各种任务和工作流程的 AI 软件，比如发邮件、做表格、写代码（另见“氛围编程”）。基本上，凡是你嫌无聊、嫌麻烦、不愿亲自干的活儿，AI 智能体往往都能替你干。 普通人最常用的 AI 产品（另见“大语言模型”）也越来越像智能体，除了根据提示生成文字，还能自己做计划，一步步付诸行动。想必这对人际关系、经济和文化都不会有任何影响吧！另见“认知萎缩”“AI 末日”。 AI 末日（AI apocalyps",
+   "collected": "2027-01-02",
+   "tkey": "0055a564a5bb",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/871.htm",
+    "pageTitle": "从氛围编程到人肉代理：英国《卫报》教你读懂 AI 时代 40 个英文“流行语” - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "AI 越强律师越忙，美国私营律所就业人数创近 40 年新高",
+   "link": "https://www.ithome.com/1/050/866.htm",
+   "published": "Sat, 02 Jan 2027 01:15:43 GMT",
+   "summary": "IT之家 1 月 2 日消息，据《华尔街日报》1 月 1 日报道，人们一度以为，人工智能的出现将让传统律师事务所成为历史。过去一年，AI 产品越来越普及，功能也越来越强大，私营律所的就业人数却 不降反升，营收大涨 ，律师的工作时长更是创下历史新高。 法律行业能有如此繁荣的景象，AI 本身也有一份功劳。随着 AI 兴起， 科技企业并购、数据中心融资协议、版权纠纷 等业务纷纷找上了律所。 Wilson Sonsini 律师事务所诉讼律师戴维 · 克雷默形容道：“AI 业务就像一顿自助餐，要多少有多少。” 图源：Pexels 谷歌及 OpenAI 都选择了该律所，为版权侵权、诽谤等纠纷应诉。克雷默为科技企业打了 30 年官司，早年就曾代理过 YouTube 和谷歌遭起诉的案件，涉及版权归属以及网络平台如何使用和展示内",
+   "collected": "2027-01-02",
+   "tkey": "4853ef65f57a",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/866.htm",
+    "pageTitle": "AI 越强律师越忙，美国私营律所就业人数创近 40 年新高 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "Relay 发布 AI 智能体遥控器 Relay Q：主打按键式语音交互，按住说话松开直接发邮件",
+   "link": "https://www.ithome.com/1/050/864.htm",
+   "published": "Sat, 02 Jan 2027 01:08:13 GMT",
+   "summary": "IT之家 1 月 2 日消息，制造商 Relay 宣布推出一款名为 Relay Q 的 AI 智能体遥控器，其主打按键式语音交互，能够将用户的口述内容转换为经过整理、润色的文字，还可以通过语音操作电脑应用，早期支持者套装售价为 150 美元 （IT之家注：现汇率约合 1,002 元人民币） 。 Relay 将 Relay Q 定位为键盘和鼠标之外的“第三种输入设备”，用户按住设备顶部按键即可开始说话，松开后，配套的 Relay 应用便会将语音转换为可直接使用的文本，便于复制到电子邮件、Slack、文档、聊天工具等场景。 与普通语音听写工具相比，Relay Q 还支持复杂语音指令。用户可以在说话过程中修正前面的内容、切换语言，也可以随时要求 AI 将消息调整得更加礼貌。Relay 会结合上下文和个人记忆理解用户意",
+   "collected": "2027-01-02",
+   "tkey": "03a1a7765c0d",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/864.htm",
+    "pageTitle": "Relay 发布 AI 智能体遥控器 Relay Q：主打按键式语音交互，按住说话松开直接发邮件 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "马斯克：同行就该互帮互助，我不介意对手用 Grok 5 搞 AI 研发",
+   "link": "https://www.ithome.com/1/050/862.htm",
+   "published": "Sat, 02 Jan 2027 00:45:32 GMT",
+   "summary": "IT之家 1 月 2 日消息，能否拿别家的 AI 改进自家的 AI？硅谷最近围绕这一问题争论不休。最近，埃隆 · 马斯克也加入了讨论。 北京时间 1 日凌晨，马斯克透露，即便用户拿 Grok 5 去研究 与 SpaceX 存在竞争关系的 AI ，SpaceX 也不会对模型加以限制。“重要的是，Grok 5 在帮助大家开展 AI 和超级智能（SI）研发方面， 丝毫没有被刻意削弱 ，而且这方面的成绩位居全球第一。特斯拉开放了所有专利，SpaceX 甚至愿意为与自己直接竞争的卫星星座提供发射服务。道理是一样的，我们相信 同行之间就应该相互帮助 。” Anthropic 上月宣布，从下一代 Claude Opus 开始，如果用户想研究如何从零开始训练模型， Claude 将拒绝提供帮助 。 据IT之家了解，Anthro",
+   "collected": "2027-01-02",
+   "tkey": "46b204af1edf",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/862.htm",
+    "pageTitle": "马斯克：同行就该互帮互助，我不介意对手用 Grok 5 搞 AI 研发 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "微软加码 Linux 开源生态：Hyper-V 与 Azure 内核维护者从 3 人扩编至 9 人",
+   "link": "https://www.ithome.com/1/050/860.htm",
+   "published": "Sat, 02 Jan 2027 00:42:10 GMT",
+   "summary": "IT之家 1 月 2 日消息，据外媒 phoronix 报道，微软于当地时间 12 月 16 日提交了面向 Linux 7.5 的 Hyper-V 内核更新，除了常规代码调整外，还涉及 Hyper-V / Azure 核心代码及相关驱动的人员编制调整。 具体来看，此次调整中负责 Hyper-V 和 Azure 的内核维护人员数量从原来的 3 人增加至 9 人，接近原来的 3 倍。 不过相关提交声明中并未详细说明扩充团队的具体原因 。 外媒指出， 微软此举预兆该公司将进一步加大对 Linux 开源生态的投入 ，随着越来越多客户在 Azure 上运行 Linux 工作负载，微软正持续完善 Linux 与自家云基础设施之间的兼容性。 而在具体技术更新方面，Linux 7.5 的 Hyper-V 补丁引入了多项改进，包",
+   "collected": "2027-01-02",
+   "tkey": "1c3d993f8cf6",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/860.htm",
+    "pageTitle": "微软加码 Linux 开源生态：Hyper-V 与 Azure 内核维护者从 3 人扩编至 9 人 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "改名也躲不过开发商出手：《逃离塔科夫》单人游戏模组 Single Player Tarkov 宣布 1 月 14 日关站",
+   "link": "https://www.ithome.com/1/050/859.htm",
+   "published": "Sat, 02 Jan 2027 00:32:01 GMT",
+   "summary": "IT之家 1 月 2 日消息，据外媒 insider-gaming 昨日（1 月 1 日）报道，《逃离塔科夫》（Escape from Tarkov）单人游戏模组项目 Single Player Tarkov（SPT）遭遇法律纠纷。项目团队在其私人 Discord 服务器发布公告，决定将于 2027 年 1 月 14 日关闭模组网站。 IT之家获悉，去年（2026 年）8 月，Battlestate Games 曾针对 SPT 项目使用受商标保护的“Tarkov”名称及相关品牌标识发出法律通知，导致项目部分托管基础设施、域名和代码仓库被关闭。 SPT 团队当时宣布，原有团队将停止以当前形式继续开发项目，但会保留全部源代码，供未来其他团队接手。随后，项目以 Single Player Tushonka 的名称继续",
+   "collected": "2027-01-02",
+   "tkey": "75d5b7bbf6f6",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/859.htm",
+    "pageTitle": "改名也躲不过开发商出手：《逃离塔科夫》单人游戏模组 Single Player Tarkov 宣布 1 月 14 日关站 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "“全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发",
+   "link": "https://www.ithome.com/1/050/858.htm",
+   "published": "Sat, 02 Jan 2027 00:27:14 GMT",
+   "summary": "IT之家 1 月 2 日消息，据英国《金融时报》1 月 1 日报道，即将出任美国众议院议长的民主党人哈基姆 · 杰弗里斯呼吁暂停 AI 研发。种种迹象表明，科技巨头与民主党掌控的新一届美国国会即将迎来一场正面较量，而杰弗里斯的表态是迄今最明确的信号。 杰弗里斯在接受采访时提出：“我们需要给这些先进模型的研发降降速，先停下来，直到我们能够 把美国人民乃至全人类的安全放在首位 。” 对于外界担心金融市场正在酝酿一场“AI 泡沫”，杰弗里斯也在密切关注。再过几天，民主党就将接管美国国会，AI 行业也有望随之迎来更严格的监管。过去一年， AI 既是美国经济增长的重要动力，也越来越令美国民众感到不安 。 图源：Pixabay 近期接连发生的黑客攻击事件，又让 AI 本身是否安全、会给网络安全带来多大威胁 等问题愈发引人担",
+   "collected": "2027-01-02",
+   "tkey": "bf7832d73849",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/858.htm",
+    "pageTitle": "“全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "纽约州 AI 安全新法生效：重大安全事件 72 小时内必须上报州政府",
+   "link": "https://www.ithome.com/1/050/853.htm",
+   "published": "Fri, 01 Jan 2027 23:40:07 GMT",
+   "summary": "IT之家 1 月 2 日消息，据路透社报道，当地时间 1 月 1 日，美国纽约州州长凯茜 · 霍楚尔宣布，在纽约州开展业务的前沿 AI 开发商一旦发生重大安全事件， 必须在 72 小时内上报州政府主管部门 。发布全新模型或对现有模型作出重大改动后推出新版本时，也必须公开透明度报告。 这些规定将随纽约州《负责任的人工智能安全与教育法》（RAISE 法）一同上路。此前，AI 智能体接连卷入网络安全事件，外界也担心有人利用 AI 研发生物或化学武器。纽约州这部新法是美国各州较早出台的 AI 监管立法之一。 新法对何种情况属于重大安全事件作出了严格界定： 模型权重遭窃或篡改并导致人员伤亡。 模型失控造成人员伤亡。 灾难性风险引发实际损害。 模型为逃避管控而欺骗开发者，致使灾难性风险显著增加。 所谓灾难性风险，是指单起事",
+   "collected": "2027-01-02",
+   "tkey": "f4bb51827645",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/853.htm",
+    "pageTitle": "纽约州 AI 安全新法生效：重大安全事件 72 小时内必须上报州政府 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "IT早报 0102：首个非华为官方应用微信鸿蒙版安装量破亿；车企全年销量比亚迪吉利奇瑞前三；曝鸿蒙智行尚界主导权归上汽；微信公众号上线语音评论功能...",
+   "link": "https://www.ithome.com/1/050/851.htm",
+   "published": "Fri, 01 Jan 2027 23:30:01 GMT",
+   "summary": "“IT早报”时间，大家好，现在是 2027 年 1 月 2 日星期六，今天的重要科技资讯有： 1. 微信鸿蒙版 App 安装量破亿！首个实现 1 亿里程碑的非华为官方应用 据IT之家小伙伴投稿，2027 新年伊始，微信鸿蒙版 App 1 月 1 日正式迎来安装量破亿，这是首个实现 1 亿里程碑的鸿蒙平台非华为官方应用。>> 查看详情 2. 2026 年汽车销量 / 交付榜出炉：比亚迪 460 万辆再夺冠，零跑狂飙增长 68% 新势力一哥 2027 年第一天，一大批汽车厂商 / 品牌已经公布了 2026 全年汽车销量 / 交付数据，IT之家为大家汇总榜单如下（截至发稿，官方未公布全年数据的不计入统计）。>> 查看详情 3. 消息称华为上汽合作调整，鸿蒙智行旗下尚界主导权归上汽 消息称华为与上汽调整尚界合作模式，转",
+   "collected": "2027-01-02",
+   "tkey": "bca188ebd583",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/851.htm",
+    "pageTitle": "IT早报 0102：首个非华为官方应用微信鸿蒙版安装量破亿；车企全年销量比亚迪吉利奇瑞前三；曝鸿蒙智行尚界主导权归上汽；微信公众号上线语音评论功能... - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "IT之家",
+   "title": "微软 XBOX CEO 夏尔马：去年 12 月诞生的新游戏，数量或超 2026 年前历史总和",
+   "link": "https://www.ithome.com/1/050/849.htm",
+   "published": "Fri, 01 Jan 2027 23:21:59 GMT",
+   "summary": "IT之家 1 月 2 日消息，北京时间今天（2 日）凌晨，XBOX CEO 阿莎 · 夏尔马在 X 平台发文畅谈游戏与 AI 的关系。她在长文中提到，光是去年 12 月一个月，全世界做出来的电子游戏，可能就比 2026 年以前整个游戏行业有史以来做出的游戏加起来还多。 IT之家从推文中获悉，夏尔马表示，写作、摄影、视频和音乐早在多年前就迎来了这样的转折点。游戏行业之所以迟迟没有迎来这一天，并不是因为人们缺乏想象力，而是因为 做游戏实在太难、太贵 。去年，这些门槛开始松动。“我相信，到了 2027 年，游戏创作的门槛还会降得更快、幅度更大。” 夏尔马谈到了“游戏将如何继续推动超级智能的发展”。她直言，很少有哪个行业像游戏行业这样，既要求设备小巧、价格亲民，又对算力有如此高的要求，而且一代比一代高。今天，全球一些最",
+   "collected": "2027-01-02",
+   "tkey": "8c1e3148a270",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.ithome.com/1/050/849.htm",
+    "pageTitle": "微软 XBOX CEO 夏尔马：去年 12 月诞生的新游戏，数量或超 2026 年前历史总和 - IT之家",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "Hacker News · Agent",
+   "title": "Show HN: Pixel 6a running mainline Linux 7.3 with full hardware support",
+   "link": "https://github.com/lava/omamobile/tree/pixel6a",
+   "published": "2027-01-02T00:49:02Z",
+   "summary": "2 points · 0 comments · After running into random Android restrictions time and again, and with the looming restrictions to personal apps, I finally took the plunge and purchased a second device with full control and root access. The original plan was to install postmarketOS, but their AI stance is so strict that my agent wasn't even allowed to read their in",
+   "collected": "2027-01-02",
+   "tkey": "53e93983b968",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://github.com/lava/omamobile/tree/pixel6a",
+    "pageTitle": "GitHub - lava/omamobile: Omamobile: an independent community project running Omarchy on phones. Arch Linux ARM, Hyprland and Omarchy on a mainline kernel (work in progress) · GitHub",
+    "titleMatch": 0.33,
+    "checkedAt": "2027-01-02T06:21:49+00:00"
+   }
+  },
+  {
+   "source": "量子位",
+   "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+   "link": "https://www.qbitai.com/2027/01/520632.html",
+   "published": "Fri, 01 Jan 2027 14:33:22 +0000",
+   "summary": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+   "collected": "2027-01-02",
+   "tkey": "0d653e66a76c",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.qbitai.com/2027/01/520632.html",
+    "pageTitle": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力 – 量子位",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:51+00:00"
+   }
+  },
+  {
+   "source": "量子位",
+   "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+   "link": "https://www.qbitai.com/2027/01/520603.html",
+   "published": "Fri, 01 Jan 2027 08:22:55 +0000",
+   "summary": "16张卡单月抠出10万利润",
+   "collected": "2027-01-02",
+   "tkey": "1c7ad4fc9a45",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.qbitai.com/2027/01/520603.html",
+    "pageTitle": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了 – 量子位",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:51+00:00"
+   }
+  },
+  {
+   "source": "量子位",
+   "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+   "link": "https://www.qbitai.com/2027/01/520456.html",
+   "published": "Fri, 01 Jan 2027 07:31:09 +0000",
+   "summary": "Siri这下怕是真要提前退休了。",
+   "collected": "2027-01-02",
+   "tkey": "f9d4a635637d",
+   "verify": {
+    "ok": true,
+    "status": 200,
+    "finalUrl": "https://www.qbitai.com/2027/01/520456.html",
+    "pageTitle": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行 – 量子位",
+    "titleMatch": 1.0,
+    "checkedAt": "2027-01-02T06:21:50+00:00"
+   }
   }
  ],
  "sources": {
-  "The Verge · AI": {
-   "ok": 1
-  },
-  "Sifted": {
-   "ok": 0
-  },
   "TechCrunch": {
    "ok": 0
   },
@@ -11630,8 +12236,11 @@
   "ReadWrite": {
    "ok": 0
   },
-  "DEV Community": {
-   "ok": 8
+  "The Verge · AI": {
+   "ok": 0
+  },
+  "Sifted": {
+   "ok": 0
   },
   "OpenAI News": {
    "ok": 0
@@ -11639,42 +12248,38 @@
   "Ars Technica": {
    "ok": 0
   },
-  "Techmeme": {
-   "ok": 1
+  "DEV Community": {
+   "ok": 9
   },
-  "量子位": {
-   "ok": 0
+  "Techmeme": {
+   "ok": 3
   },
   "36氪": {
-   "ok": 2
+   "ok": 3
   },
-  "Hacker News · Show HN": {
+  "Hacker News · Revenue": {
    "ok": 0
   },
-  "Hacker News · Agent": {
-   "ok": 1
-  },
-  "InfoQ 中国": {
-   "ok": 0
-  },
-  "Solidot": {
+  "Hacker News · Freelance": {
    "ok": 0
   },
   "Hacker News · Startup": {
    "ok": 0
   },
-  "Hacker News · Revenue": {
+  "Hacker News · Claude": {
+   "ok": 0
+  },
+  "Hacker News · Show HN": {
+   "ok": 1
+  },
+  "InfoQ 中国": {
    "ok": 0
   },
   "IT之家": {
-   "ok": 9
+   "ok": 16
   },
-  "OSCHINA": {
+  "Solidot": {
    "ok": 0
-  },
-  "雷锋网": {
-   "ok": 0,
-   "err": "HTTP Error 403: Forbidden"
   },
   "少数派": {
    "ok": 0
@@ -11682,11 +12287,18 @@
   "爱范儿": {
    "ok": 0
   },
-  "Hacker News · Claude": {
+  "Hacker News · Agent": {
+   "ok": 1
+  },
+  "量子位": {
+   "ok": 3
+  },
+  "OSCHINA": {
    "ok": 0
   },
-  "Hacker News · Freelance": {
-   "ok": 0
+  "雷锋网": {
+   "ok": 0,
+   "err": "HTTP Error 403: Forbidden"
   }
  },
  "errors": [

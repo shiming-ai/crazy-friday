@@ -1,0 +1,171 @@
+{
+ "runId": "20270102T062143Z-2027-01-02-noon",
+ "date": "2027-01-02",
+ "slot": "noon",
+ "trigger": "github-actions",
+ "startedAt": "2027-01-02T06:21:43+00:00",
+ "model": "gpt-6.3-astra",
+ "steps": [
+  {
+   "step": "collect",
+   "ok": true,
+   "seconds": 5.7,
+   "pool": 719,
+   "failedSources": 1
+  },
+  {
+   "step": "verify",
+   "ok": true,
+   "seconds": 3.7,
+   "reachable": 715
+  },
+  {
+   "step": "compose",
+   "ok": true,
+   "seconds": 218.0,
+   "items": 10,
+   "target": 10,
+   "shortfall": 0
+  },
+  {
+   "step": "build",
+   "ok": true,
+   "seconds": 0.1
+  },
+  {
+   "step": "acceptance",
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "step": "notify",
+   "ok": true,
+   "seconds": 0.2
+  }
+ ],
+ "status": "ok",
+ "clues": 284,
+ "items": [
+  {
+   "id": "noon-01",
+   "title": "个人技术服务商可接飞牛智能家居跨平台语音控制配置单",
+   "score": 9.1,
+   "cat": "需求信号",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/050/033.htm"
+  },
+  {
+   "id": "noon-02",
+   "title": "本地代运营团队可用人工智能接外卖商户补贴活动核对单",
+   "score": 8.9,
+   "cat": "平台规则",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/050/013.htm"
+  },
+  {
+   "id": "noon-03",
+   "title": "武汉数码商家可外包人工智能消费券导购问答与客服配置",
+   "score": 8.8,
+   "cat": "需求信号",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/050/032.htm"
+  },
+  {
+   "id": "noon-04",
+   "title": "独立编辑可为科技自媒体提供人工智能热点发布前核验服务",
+   "score": 8.5,
+   "cat": "风险提示",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/050/058.htm"
+  },
+  {
+   "id": "noon-05",
+   "title": "电商运营可用大模型批量排查手机国补旧文案接商家整改单",
+   "score": 9.2,
+   "cat": "平台规则",
+   "source": "36氪",
+   "url": "https://36kr.com/p/4135387000366600?f=rss"
+  },
+  {
+   "id": "noon-06",
+   "title": "视频技术服务商可为创作工作室承接国产视频模型本地部署单",
+   "score": 8.5,
+   "cat": "工具新品",
+   "source": "量子位",
+   "url": "https://www.qbitai.com/2026/12/520260.html"
+  },
+  {
+   "id": "noon-07",
+   "title": "数码内容创作者可用鸿蒙新功能为手机门店制作智能操作教程",
+   "score": 8.1,
+   "cat": "玩法拆解",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/050/057.htm"
+  },
+  {
+   "id": "noon-08",
+   "title": "独立工程师可为企业大模型项目承接国产算力迁移验证服务",
+   "score": 8.0,
+   "cat": "需求信号",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/050/053.htm"
+  },
+  {
+   "id": "noon-09",
+   "title": "外卖运营接单者可用人工智能帮淘宝闪购商家核算补贴利润",
+   "score": 8.3,
+   "cat": "平台规则",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/050/018.htm"
+  },
+  {
+   "id": "noon-10",
+   "title": "前端自由职业者可借智能体新功能承接企业组件库升级订单",
+   "score": 7.8,
+   "cat": "工具新品",
+   "source": "InfoQ 中国",
+   "url": "https://www.infoq.cn/article/Sa38hhtJwuwAYudziL4m?utm_source=rss&utm_medium=article"
+  }
+ ],
+ "publish": {
+  "ok": true,
+  "skipped": true
+ },
+ "acceptance": {
+  "local": [
+   {
+    "check": "archive_batch",
+    "ok": true,
+    "items": 10
+   },
+   {
+    "check": "archive_index",
+    "ok": true,
+    "count": 20
+   },
+   {
+    "check": "search_index",
+    "ok": true,
+    "indexed": 10
+   },
+   {
+    "check": "no_future_batch",
+    "ok": true,
+    "future": []
+   }
+  ],
+  "live": null,
+  "ok": true
+ },
+ "notify": {
+  "ok": true,
+  "key": "2027-01-02-noon",
+  "digest": "data/db/digest/2027-01-02-noon.md",
+  "sent": [
+   "ntfy"
+  ],
+  "failed": {}
+ },
+ "finishedAt": "2027-01-02T06:25:30+00:00",
+ "seconds": 227.6
+}
