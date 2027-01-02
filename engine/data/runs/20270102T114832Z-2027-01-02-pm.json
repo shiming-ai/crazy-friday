@@ -1,0 +1,180 @@
+{
+ "runId": "20270102T114832Z-2027-01-02-pm",
+ "date": "2027-01-02",
+ "slot": "pm",
+ "trigger": "github-actions",
+ "startedAt": "2027-01-02T11:48:32+00:00",
+ "model": "gpt-6.3-astra",
+ "steps": [
+  {
+   "step": "collect",
+   "ok": true,
+   "seconds": 6.4,
+   "pool": 748,
+   "failedSources": 1
+  },
+  {
+   "step": "verify",
+   "ok": true,
+   "seconds": 8.1,
+   "reachable": 744
+  },
+  {
+   "step": "compose",
+   "ok": true,
+   "seconds": 194.6,
+   "items": 10,
+   "target": 10,
+   "shortfall": 0
+  },
+  {
+   "step": "build",
+   "ok": true,
+   "seconds": 0.1
+  },
+  {
+   "step": "proposals",
+   "ok": true,
+   "seconds": 32.4
+  },
+  {
+   "step": "acceptance",
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "step": "notify",
+   "ok": true,
+   "seconds": 0.3
+  }
+ ],
+ "status": "ok",
+ "clues": 313,
+ "items": [
+  {
+   "id": "pm-01",
+   "title": "独立开发者可用本地编程模型给小团队做部署与适配服务",
+   "score": 9.1,
+   "cat": "工具新品",
+   "source": "Hacker News · Claude",
+   "url": "https://github.com/maralski/dory2-metal"
+  },
+  {
+   "id": "pm-02",
+   "title": "地图开发者可用免绑卡原型工具给旅游商家制作智能导览样板",
+   "score": 8.9,
+   "cat": "玩法拆解",
+   "source": "DEV Community",
+   "url": "https://dev.to/pulsar-k/why-google-3d-maps-melted-my-shibuya-app-below-80m-maps-demo-key-vs-street-view-vs-open-citygml-1187"
+  },
+  {
+   "id": "pm-03",
+   "title": "技术顾问可围绕人工智能许可限制为研发团队做依赖清查",
+   "score": 8.5,
+   "cat": "风险提示",
+   "source": "Hacker News · Claude",
+   "url": "https://thenewstack.io/no-claude-license-mitnc/"
+  },
+  {
+   "id": "pm-04",
+   "title": "独立开发者可用编程智能体为小企业定制轻量客户管理工具",
+   "score": 8.2,
+   "cat": "需求信号",
+   "source": "Hacker News · Agent",
+   "url": "https://darklight1.substack.com/p/the-peoples-web-clawing-back-the"
+  },
+  {
+   "id": "pm-05",
+   "title": "独立开发者用电信开源大模型接单企业长文档智能体改造",
+   "score": 9.0,
+   "cat": "工具新品",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/050/221.htm"
+  },
+  {
+   "id": "pm-06",
+   "title": "办公自动化顾问用腾讯智能办公工具卖部门工作流改造包",
+   "score": 8.7,
+   "cat": "玩法拆解",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/050/232.htm"
+  },
+  {
+   "id": "pm-07",
+   "title": "图形开发者用开源神经渲染工具接跨显卡画质适配订单",
+   "score": 8.5,
+   "cat": "工具新品",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/050/225.htm"
+  },
+  {
+   "id": "pm-08",
+   "title": "开源项目顾问帮智能体团队梳理模型使用限制与依赖清单",
+   "score": 7.6,
+   "cat": "风险提示",
+   "source": "Hacker News · Claude",
+   "url": "https://aiweekly.co/alerts/chinese-firms-adopt-no-claude-license-to-lock-out-anthropic"
+  },
+  {
+   "id": "pm-09",
+   "title": "个人借腾讯模型限免窗口，为电商商家搭建客服话术工作流",
+   "score": 9.0,
+   "cat": "玩法拆解",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/050/193.htm"
+  },
+  {
+   "id": "pm-10",
+   "title": "独立开发者借智能体下载客户端，试卖开放数据分发接入服务",
+   "score": 7.1,
+   "cat": "工具新品",
+   "source": "Hacker News · Agent",
+   "url": "https://torrentfreak.com/frostwire-launches-bittorrent-client-for-ai-agents/"
+  }
+ ],
+ "proposals": {
+  "ok": true,
+  "file": "data/db/proposals/2027-01-02-product-brief.md"
+ },
+ "publish": {
+  "ok": true,
+  "skipped": true
+ },
+ "acceptance": {
+  "local": [
+   {
+    "check": "archive_batch",
+    "ok": true,
+    "items": 10
+   },
+   {
+    "check": "archive_index",
+    "ok": true,
+    "count": 30
+   },
+   {
+    "check": "search_index",
+    "ok": true,
+    "indexed": 10
+   },
+   {
+    "check": "no_future_batch",
+    "ok": true,
+    "future": []
+   }
+  ],
+  "live": null,
+  "ok": true
+ },
+ "notify": {
+  "ok": true,
+  "key": "2027-01-02-pm",
+  "digest": "data/db/digest/2027-01-02-pm.md",
+  "sent": [
+   "ntfy"
+  ],
+  "failed": {}
+ },
+ "finishedAt": "2027-01-02T11:52:34+00:00",
+ "seconds": 241.9
+}

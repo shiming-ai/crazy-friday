@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>独立开发者用电信开源大模型接单企业长文档智能体改造 · AI营情报</title>
+<meta name="description" content="拿客户现有文档做验证，先卖可验收的智能体原型。">
+<link rel="canonical" href="https://shiming-ai.github.io/crazy-friday/i/2027-01-02-pm-05.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crazy Friday · AI营">
+<meta property="og:title" content="独立开发者用电信开源大模型接单企业长文档智能体改造">
+<meta property="og:description" content="拿客户现有文档做验证，先卖可验收的智能体原型。">
+<meta property="og:url" content="https://shiming-ai.github.io/crazy-friday/i/2027-01-02-pm-05.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../friday.svg">
+<link rel="alternate" type="application/rss+xml" title="AI营每日情报" href="../feed.xml">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8bf3c1;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
+.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em}
+.top .brand img{width:26px;height:24px}
+.top .back{font-size:13px;color:#a8c4b9;padding:8px 0}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:#84a89b;font-size:12.5px;letter-spacing:.02em}
+.crumb b{color:#8bf3c1;font-weight:600}
+h1{font-size:clamp(25px,4.4vw,36px);line-height:1.24;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:17px;line-height:1.65;color:#cfe0d8;margin:0 0 6px}
+.source{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;font-size:13px;color:#8bf3c1;word-break:break-all}
+.sec{margin-top:22px;padding-top:18px;border-top:1px solid #182520}
+.sec h2{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#79d7ae;margin:0 0 7px}
+.sec p{margin:0;font-size:16px;line-height:1.78;color:#d3e0d9}
+.sec.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sec.two>div+div{padding-left:18px;border-left:1px solid #182520}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.clean li{font-size:15.5px;line-height:1.65;color:#d3e0d9}
+ul.tools li b{color:#fff;font-weight:650}
+ul.tools code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8fd8b8;background:#0b1310;border:1px solid #1d2f28;padding:2px 6px;border-radius:6px;margin:0 4px;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid #22362e;border-radius:999px;background:#0b1310;color:#c1e3d5}
+ol.steps{margin:0;padding-left:21px}
+ol.steps li{font-size:16px;line-height:1.75;color:#d3e0d9;margin:6px 0;padding-left:3px}
+ol.steps li::marker{color:#7fd9b0;font-weight:700}
+.score{margin-top:24px;padding:14px 16px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;color:#93aba1;font-size:12.5px;line-height:1.65}
+.score b{color:#8bf3c1}
+.pager{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;min-width:0;display:block;padding:13px 15px;border:1px solid #1f302a;border-radius:14px;background:#0b1210;color:#d7e7df;font-size:13.5px;line-height:1.5}
+.pager a small{display:block;color:#7f9a8f;font-size:11.5px;margin-bottom:3px;letter-spacing:.04em}
+.pager a:hover{border-color:#356453;text-decoration:none}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;padding:18px;border:1px solid #1f3a30;border-radius:16px;background:linear-gradient(140deg,#0e1a16,#0a100e)}
+.cta b{display:block;font-size:16px;color:#f2faf6}
+.cta span{font-size:13px;color:#9bb5aa}
+.cta a{flex:none;padding:11px 15px;border-radius:11px;background:#8bf0be;color:#06130d;font-weight:700;font-size:14px}
+.cta a:hover{text-decoration:none;background:#a6ffd2}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:640px){
+  main{padding:20px 15px 44px}
+  .lead{font-size:16px}
+  .sec p,ol.steps li{font-size:15.5px}
+  .sec.two{grid-template-columns:1fr;gap:14px}
+  .sec.two>div+div{padding-left:0;border-left:0;border-top:1px solid #182520;padding-top:14px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "独立开发者用电信开源大模型接单企业长文档智能体改造", "description": "拿客户现有文档做验证，先卖可验收的智能体原型。", "datePublished": "2027-01-02T19:52:01+08:00", "dateModified": "2027-01-02T19:52:01+08:00", "inLanguage": "zh-CN", "articleSection": "工具新品", "author": {"@type": "Organization", "name": "Crazy Friday · AI营"}, "publisher": {"@type": "Organization", "name": "Crazy Friday"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://shiming-ai.github.io/crazy-friday/i/2027-01-02-pm-05.html"}, "isPartOf": {"@type": "WebSite", "name": "Crazy Friday · AI营", "url": "https://shiming-ai.github.io/crazy-friday/"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><img src="../friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="../index.html?date=2027-01-02&amp;slot=pm#studio26">← 回到 AI 营情报</a>
+</header>
+<main>
+<article>
+  <div class="crumb"><span>01.02 晚报 19:30</span><span>·</span><b>工具新品</b><span>·</span><span>AI营评分 9.0</span></div>
+  <h1>独立开发者用电信开源大模型接单企业长文档智能体改造</h1>
+  <p class="lead">拿客户现有文档做验证，先卖可验收的智能体原型。</p>
+  <div class="sec"><h2>发生了什么</h2><p>2026年12月30日，中国电信人工智能科技（北京）有限公司星辰AGI实验室开源星辰语义大模型Xing4.1-Flash。该模型使用国产算力与训练框架训练，主打智能体与编程场景，原生支持100万词元上下文。</p><a class="source" href="https://www.ithome.com/1/050/221.htm" target="_blank" rel="noopener noreferrer">IT之家 · Thu, 31 Dec 2026 · 查看原始来源 ↗</a></div>
+  <div class="sec"><h2>信息差与商业价值</h2><p>长上下文模型的商业切入口不一定是部署模型本身。可以把企业散落的制度、操作手册和业务问题整理成测试集，再交付能回答问题、标明出处的智能体原型。先验证业务效果，再决定是否投入部署费用。</p></div>
+  <div class="sec"><h2>目标客户与真实需求</h2><p>拥有大量产品手册的设备经销商、售后服务团队和企业培训负责人。他们需要从多份资料中查找操作依据，可以为缩短查询流程、减少人工翻阅而付费。</p></div>
+  <div class="sec"><h2>工具与入口</h2><ul class="clean tools"><li><b>Xing4.1-Flash</b> <code>站内搜索：星辰 AGI 实验室 Xing4.1-Flash</code> — 核对模型获取方式、许可和推理条件，验证长文档问答与出处定位。</li><li><b>MindSpore</b> <code>站内搜索：MindSpore Xing4.1-Flash</code> — 查阅国产训练框架相关资料，评估客户现有技术环境的适配需求。</li></ul></div>
+  <div class="sec two"><div><h2>启动成本</h2><p>前期整理测试集预算0元；模型推理与部署费用待核实，正式测试优先使用客户已有算力。</p></div><div><h2>上手时间</h2><p>预计半天完成需求梳理与测试集，模型验证时间取决于可用推理环境。 · 进阶</p></div></div>
+  <div class="sec"><h2>可测试的收费方式</h2><p>试报价1999元/次，交付一套30题业务测试集、长文档问答原型及逐题验收报告；算力和正式部署另计。</p></div>
+  <div class="sec"><h2>获客渠道</h2><ul class="chips"><li>LinkedIn 搜索售后服务经理、技术支持负责人，发送产品手册问答样例。</li><li>DEV Community 搜索 AI Agents、LLM，发布长文档问答验收模板，承接技术团队的验证需求。</li></ul></div>
+  <div class="sec"><h2>今天就能做</h2><ol class="steps"><li>选取一份获授权的产品手册，30分钟内整理出10个需要跨章节查找的问题。</li><li>标注每道题的标准答案、原文章节和无法回答时的处理规则。</li><li>核对Xing4.1-Flash的许可、获取方式及可用推理环境，确认成本后再运行测试。</li><li>制作包含回答、出处、错误类型的对照表，向目标客户展示并邀请付费试点。</li></ol></div>
+  <div class="sec"><h2>风险与验证</h2><p>风险：开源不等于低成本部署，长上下文也不保证回答准确。最小验证方法：先确认推理资源与商业使用条件，再用10道有标准答案的问题试跑；无法取得合适环境时，只承接测试集整理，不承诺模型上线。</p></div>
+  <div class="sec"><h2>关键数据</h2><p>总参数2850亿，单次激活170亿，原生支持100万词元上下文；使用8192张昇腾910C芯片训练。</p></div>
+  <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
+  <div class="pager"><a href="2027-01-02-pm-06.html"><small>← 上一条</small>办公自动化顾问用腾讯智能办公工具卖部门工作流改造包</a><a href="2027-01-02-pm-04.html"><small>下一条 →</small>独立开发者可用编程智能体为小企业定制轻量客户管理工具</a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../subscribe.html?from=item&amp;ref=2027-01-02-pm-05">开通年度订阅 ¥299/年 →</a></div>
+</article>
+<footer>
+  <span>© Crazy Friday · AI 营每日商业情报</span>
+  <a href="../index.html?from=item&amp;ref=2027-01-02-pm-05#contact43">联系时铭 →</a>
+</footer>
+</main>
+</body>
+</html>

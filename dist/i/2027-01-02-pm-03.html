@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>技术顾问可围绕人工智能许可限制为研发团队做依赖清查 · AI营情报</title>
+<meta name="description" content="把代码许可与团队实际使用的编程工具逐项对照。">
+<link rel="canonical" href="https://shiming-ai.github.io/crazy-friday/i/2027-01-02-pm-03.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crazy Friday · AI营">
+<meta property="og:title" content="技术顾问可围绕人工智能许可限制为研发团队做依赖清查">
+<meta property="og:description" content="把代码许可与团队实际使用的编程工具逐项对照。">
+<meta property="og:url" content="https://shiming-ai.github.io/crazy-friday/i/2027-01-02-pm-03.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../friday.svg">
+<link rel="alternate" type="application/rss+xml" title="AI营每日情报" href="../feed.xml">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#070b0a;color:#e9f2ed;font:15px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8bf3c1;text-decoration:none}
+a:hover{text-decoration:underline}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#070b0aee;border-bottom:1px solid #1a2622;backdrop-filter:blur(8px)}
+.top .brand{display:flex;align-items:center;gap:8px;color:#f3f9f6;font-weight:700;letter-spacing:-.02em}
+.top .brand img{width:26px;height:24px}
+.top .back{font-size:13px;color:#a8c4b9;padding:8px 0}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:#84a89b;font-size:12.5px;letter-spacing:.02em}
+.crumb b{color:#8bf3c1;font-weight:600}
+h1{font-size:clamp(25px,4.4vw,36px);line-height:1.24;letter-spacing:-.035em;margin:12px 0 10px;text-wrap:balance}
+.lead{font-size:17px;line-height:1.65;color:#cfe0d8;margin:0 0 6px}
+.source{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;font-size:13px;color:#8bf3c1;word-break:break-all}
+.sec{margin-top:22px;padding-top:18px;border-top:1px solid #182520}
+.sec h2{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#79d7ae;margin:0 0 7px}
+.sec p{margin:0;font-size:16px;line-height:1.78;color:#d3e0d9}
+.sec.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sec.two>div+div{padding-left:18px;border-left:1px solid #182520}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+ul.clean li{font-size:15.5px;line-height:1.65;color:#d3e0d9}
+ul.tools li b{color:#fff;font-weight:650}
+ul.tools code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8fd8b8;background:#0b1310;border:1px solid #1d2f28;padding:2px 6px;border-radius:6px;margin:0 4px;word-break:break-all}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:6px 11px;border:1px solid #22362e;border-radius:999px;background:#0b1310;color:#c1e3d5}
+ol.steps{margin:0;padding-left:21px}
+ol.steps li{font-size:16px;line-height:1.75;color:#d3e0d9;margin:6px 0;padding-left:3px}
+ol.steps li::marker{color:#7fd9b0;font-weight:700}
+.score{margin-top:24px;padding:14px 16px;border:1px solid #1c2c26;border-radius:14px;background:#0b1210;color:#93aba1;font-size:12.5px;line-height:1.65}
+.score b{color:#8bf3c1}
+.pager{display:flex;gap:10px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.pager a{flex:1 1 220px;min-width:0;display:block;padding:13px 15px;border:1px solid #1f302a;border-radius:14px;background:#0b1210;color:#d7e7df;font-size:13.5px;line-height:1.5}
+.pager a small{display:block;color:#7f9a8f;font-size:11.5px;margin-bottom:3px;letter-spacing:.04em}
+.pager a:hover{border-color:#356453;text-decoration:none}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;padding:18px;border:1px solid #1f3a30;border-radius:16px;background:linear-gradient(140deg,#0e1a16,#0a100e)}
+.cta b{display:block;font-size:16px;color:#f2faf6}
+.cta span{font-size:13px;color:#9bb5aa}
+.cta a{flex:none;padding:11px 15px;border-radius:11px;background:#8bf0be;color:#06130d;font-weight:700;font-size:14px}
+.cta a:hover{text-decoration:none;background:#a6ffd2}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #16221d;color:#6f867c;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:640px){
+  main{padding:20px 15px 44px}
+  .lead{font-size:16px}
+  .sec p,ol.steps li{font-size:15.5px}
+  .sec.two{grid-template-columns:1fr;gap:14px}
+  .sec.two>div+div{padding-left:0;border-left:0;border-top:1px solid #182520;padding-top:14px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "技术顾问可围绕人工智能许可限制为研发团队做依赖清查", "description": "把代码许可与团队实际使用的编程工具逐项对照。", "datePublished": "2027-01-02T19:52:01+08:00", "dateModified": "2027-01-02T19:52:01+08:00", "inLanguage": "zh-CN", "articleSection": "风险提示", "author": {"@type": "Organization", "name": "Crazy Friday · AI营"}, "publisher": {"@type": "Organization", "name": "Crazy Friday"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://shiming-ai.github.io/crazy-friday/i/2027-01-02-pm-03.html"}, "isPartOf": {"@type": "WebSite", "name": "Crazy Friday · AI营", "url": "https://shiming-ai.github.io/crazy-friday/"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html"><img src="../friday.svg" alt="">Crazy Friday</a>
+  <a class="back" href="../index.html?date=2027-01-02&amp;slot=pm#studio26">← 回到 AI 营情报</a>
+</header>
+<main>
+<article>
+  <div class="crumb"><span>01.02 晚报 19:30</span><span>·</span><b>风险提示</b><span>·</span><span>AI营评分 8.5</span></div>
+  <h1>技术顾问可围绕人工智能许可限制为研发团队做依赖清查</h1>
+  <p class="lead">把代码许可与团队实际使用的编程工具逐项对照。</p>
+  <div class="sec"><h2>发生了什么</h2><p>2026年12月30日，Hacker News 收录了一篇关于“No Claude”许可证的更新报道，标题称该许可证在10天内获得25000个 GitHub 星标。</p><a class="source" href="https://thenewstack.io/no-claude-license-mitnc/" target="_blank" rel="noopener noreferrer">Hacker News · Claude · 2026-12-30T19:10 · 查看原始来源 ↗</a></div>
+  <div class="sec"><h2>信息差与商业价值</h2><p>仓库公开可见与允许任意人工智能工具处理代码是两个需要分别核实的问题。团队可以自行阅读许可证，但逐个核对依赖版本、原始条款及实际开发工具使用方式需要时间。小团队可以出售证据整理和待确认事项清单，不代替律师作法律判断。</p></div>
+  <div class="sec"><h2>目标客户与真实需求</h2><p>正在使用 Claude 辅助编程的软件外包公司、准备向企业交付代码的研发工作室和开源项目维护者。他们需要向客户解释代码来源、适用许可及尚未确认的使用限制，避免在交付前临时返工。</p></div>
+  <div class="sec"><h2>工具与入口</h2><ul class="clean tools"><li><b>GitHub</b> <code>github.com</code> — 查找客户授权范围内的项目仓库、许可证原文及对应版本。</li><li><b>No Claude 许可证</b> <code>GitHub 内搜索 No Claude License</code> — 核对具体条款、适用对象和版本差异，不凭许可证名称判断。</li><li><b>Claude</b> <code>平台内搜索 Claude</code> — 作为客户工具使用情况的核对对象，不向其提交许可尚未确认的代码。</li></ul></div>
+  <div class="sec two"><div><h2>启动成本</h2><p>人工清查预计新增现金成本0元起，使用公开许可文本和客户提供的依赖清单；专业法律咨询费用不包含在内。</p></div><div><h2>上手时间</h2><p>预计3—5小时完成首份小型项目清查样表。 · 专业</p></div></div>
+  <div class="sec"><h2>可测试的收费方式</h2><p>建议试报价599元/项目，含最多20项依赖的许可证证据表、工具使用核对表和待确认问题清单；月付1499元，含每月两次依赖变动复查，不含法律意见。</p></div>
+  <div class="sec"><h2>获客渠道</h2><ul class="chips"><li>GitHub：搜索 No Claude License，查看公开讨论中维护者提出的许可适用问题，在允许交流的讨论区提供清查模板。</li><li>LinkedIn：搜索软件外包技术负责人、研发交付经理，发送脱敏的许可证证据表样例。</li></ul></div>
+  <div class="sec"><h2>今天就能做</h2><ol class="steps"><li>搜索许可证原文，用30分钟记录版本、限制对象、适用行为和仍存在歧义的条款。</li><li>制作清查表，设置项目名称、依赖版本、许可原文、工具使用方式和待确认事项等字段。</li><li>挑选公开项目做样表，逐项保留许可证原文出处，不将未经许可的代码上传给模型。</li><li>向目标团队索取经授权的依赖清单和工具使用说明，免费示范少量条目的核对方式。</li><li>交付脱敏样表并测试付费意愿，将需要法律解释的条款单独标注。</li></ol></div>
+  <div class="sec"><h2>风险与验证</h2><p>风险：星标热度不代表企业付费需求，许可证的具体效力和适用范围也不能仅凭报道判断。最小验证：先核对原始许可文本，邀请一家研发团队提供小规模依赖清单试查；若找不到实际待确认事项，不推销持续复查服务。</p></div>
+  <div class="sec"><h2>关键数据</h2><p>报道标题称“No Claude”许可证在10天内获得25000个 GitHub 星标；星标数量不等于实际采用该许可的项目数量。</p></div>
+  <div class="score"><b>说明：</b>AI营评分与「可测试收费」是编辑判断和待验证假设，不是收益承诺；动手前请自行核对原始来源与平台规则。</div>
+  <div class="pager"><a href="2027-01-02-pm-04.html"><small>← 上一条</small>独立开发者可用编程智能体为小企业定制轻量客户管理工具</a><a href="2027-01-02-pm-02.html"><small>下一条 →</small>地图开发者可用免绑卡原型工具给旅游商家制作智能导览样板</a></div>
+  <div class="cta"><div><b>每天 08:00 / 12:30 / 19:30 三批，每批 10 条</b><span>具体事件 · 信息差 · 客户 · 工具入口 · 成本 · 收费 · 获客 · 今天就能做</span></div><a href="../subscribe.html?from=item&amp;ref=2027-01-02-pm-03">开通年度订阅 ¥299/年 →</a></div>
+</article>
+<footer>
+  <span>© Crazy Friday · AI 营每日商业情报</span>
+  <a href="../index.html?from=item&amp;ref=2027-01-02-pm-03#contact43">联系时铭 →</a>
+</footer>
+</main>
+</body>
+</html>
